@@ -1,0 +1,26 @@
+{
+  "updatedAt": null,
+  "currency": "USD",
+  "budget": {
+    "total": 25000,
+    "safetyBuffer": 5000,
+    "availableToDeploy": 20000
+  },
+  "positions": [],
+  "tranches": {
+    "completed": [],
+    "open": []
+  },
+  "watchlist": {
+    "technology": [
+      "AVGO",
+      "GOOGL",
+      "MU"
+    ],
+    "finance": [
+      "GS",
+      "IBKR"
+    ]
+  },
+  "notes": "Max. 2% Depot-Risiko pro Trade; Einstiege gestaffelt in 2-3 Tranchen."
+}
