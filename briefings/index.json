@@ -1,4 +1,46 @@
 {
-  "latest": null,
-  "items": []
+  "latest": {
+    "id": "2026-12-15_14-56",
+    "filename": "2026-12-15_14-56.html",
+    "path": "briefings/archive/2026-12-15_14-56.html",
+    "createdAt": "2026-12-15T13:56:07+00:00",
+    "todayIso": "2026-12-15",
+    "sectors": [
+      "technology",
+      "finance"
+    ],
+    "tickers": [
+      "AVGO",
+      "GOOG",
+      "MU",
+      "STX",
+      "IBKR",
+      "GS",
+      "JPM",
+      "MS"
+    ]
+  },
+  "items": [
+    {
+      "id": "2026-12-15_14-56",
+      "filename": "2026-12-15_14-56.html",
+      "path": "briefings/archive/2026-12-15_14-56.html",
+      "createdAt": "2026-12-15T13:56:07+00:00",
+      "todayIso": "2026-12-15",
+      "sectors": [
+        "technology",
+        "finance"
+      ],
+      "tickers": [
+        "AVGO",
+        "GOOG",
+        "MU",
+        "STX",
+        "IBKR",
+        "GS",
+        "JPM",
+        "MS"
+      ]
+    }
+  ]
 }
