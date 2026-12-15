@@ -2206,8 +2206,13 @@
                 <stop offset="100%" stop-color="#00D2FF" stop-opacity="0" />
               </linearGradient>
               <linearGradient id="tcBar" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.55" />
-                <stop offset="100%" stop-color="#1D4ED8" stop-opacity="0.15" />
+                <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.52" />
+                <stop offset="100%" stop-color="#1D4ED8" stop-opacity="0.14" />
+              </linearGradient>
+              <linearGradient id="tcLens" x1="60" y1="42" x2="104" y2="86" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#E0F7FF" />
+                <stop offset="45%" stop-color="#00D2FF" />
+                <stop offset="100%" stop-color="#3B82F6" />
               </linearGradient>
             </defs>
             <rect x="12" y="12" width="104" height="104" rx="28" fill="url(#tcBg)" />
@@ -2219,9 +2224,13 @@
             <rect x="71" y="50" width="9" height="42" rx="3" fill="url(#tcBar)" />
             <rect x="90" y="38" width="9" height="54" rx="3" fill="url(#tcBar)" />
             <path d="M 30 80 L 49 62 L 64 70 L 94 38 L 94 92 L 30 92 Z" fill="url(#tcArea)" />
-            <path d="M 30 80 L 49 62 L 64 70 L 94 38" stroke="url(#tcLine)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" />
-            <circle cx="94" cy="38" r="9.5" fill="#00D2FF" fill-opacity="0.22" />
-            <circle cx="94" cy="38" r="5" fill="#E0F7FF" stroke="#00D2FF" stroke-width="2.2" />
+            <path d="M 30 80 L 49 62 L 64 70 L 94 38" stroke="url(#tcLine)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+            <circle cx="94" cy="38" r="7.5" fill="#00D2FF" fill-opacity="0.22" />
+            <circle cx="94" cy="38" r="4" fill="#E0F7FF" stroke="#00D2FF" stroke-width="2" />
+            <circle cx="76" cy="64" r="18" fill="#091326" fill-opacity="0.52" />
+            <path d="M 65.5 55.5 A 13 13 0 0 1 76 50.5" stroke="#E0F7FF" stroke-opacity="0.55" stroke-width="2.2" stroke-linecap="round" />
+            <circle cx="76" cy="64" r="18" stroke="url(#tcLens)" stroke-width="4" />
+            <line x1="89.5" y1="77.5" x2="103" y2="91" stroke="url(#tcLens)" stroke-width="5.5" stroke-linecap="round" />
           </svg>
           <span class="brand-wordmark">Trading<span>Cockpit</span></span>
         </div>
