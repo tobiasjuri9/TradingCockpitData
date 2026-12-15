@@ -1,0 +1,28 @@
+{
+  "updatedAt": "2026-12-15T14:38:00+01:00",
+  "currency": "EUR",
+  "screenerUrl": "https://in.tradingview.com/screener/ngfz5ykF/",
+  "budget": {
+    "total": 28600,
+    "safetyBufferPct": 25,
+    "safetyBuffer": 7150,
+    "availableToDeploy": 21450
+  },
+  "targetAllocations": {
+    "AVGO": { "pct": 20, "amountEur": 5720, "sector": "technology" },
+    "GOOG": { "pct": 15, "amountEur": 4290, "sector": "technology" },
+    "MU":   { "pct": 10, "amountEur": 2860, "sector": "technology" },
+    "IBKR": { "pct": 15, "amountEur": 4290, "sector": "finance" },
+    "GS":   { "pct": 15, "amountEur": 4290, "sector": "finance" }
+  },
+  "positions": [],
+  "tranches": {
+    "completed": [],
+    "open": []
+  },
+  "watchlist": {
+    "technology": ["AVGO", "GOOG", "MU", "STX"],
+    "finance": ["IBKR", "GS", "JPM", "MS"]
+  },
+  "notes": "Gesamtbudget 28.600 EUR; 25% (7.150 EUR) Reserve/Sicherungs-Puffer; Zielgewichtung: AVGO 20%, GOOG 15%, MU 10%, IBKR 15%, GS 15%. STX, JPM, MS aus Screener zur Beobachtung."
+}
