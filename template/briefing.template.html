@@ -1556,6 +1556,46 @@
       flex-wrap: wrap;
     }
 
+    .calendar-right-controls {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .prio-filter-group {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background: var(--bg-canvas);
+      border: 1px solid var(--border-hairline);
+      border-radius: 999px;
+      padding: 3px;
+    }
+
+    .prio-filter-btn {
+      appearance: none;
+      background: transparent;
+      border: none;
+      color: var(--text-muted);
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      font-weight: 700;
+      padding: 5px 11px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .prio-filter-btn:hover {
+      color: var(--text-primary);
+    }
+
+    .prio-filter-btn.is-active {
+      background: var(--cobalt-gradient);
+      color: #FFFFFF;
+    }
+
     .calendar-nav-controls {
       display: inline-flex;
       align-items: center;
@@ -2536,18 +2576,26 @@
       <div class="calendar-topbar">
         <h2 class="section-heading" id="calendarSectionTitle">Kalender</h2>
 
-        <div class="calendar-nav-controls">
-          <button type="button" class="month-step-btn" id="prevMonthBtn" aria-label="Vorheriger Monat">
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <polyline points="15 18 9 12 15 6"></polyline>
-            </svg>
-          </button>
-          <div class="current-month-pill" id="currentMonthLabel">Dezember 2026</div>
-          <button type="button" class="month-step-btn" id="nextMonthBtn" aria-label="Nächster Monat">
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <polyline points="9 18 15 12 9 6"></polyline>
-            </svg>
-          </button>
+        <div class="calendar-right-controls">
+          <div class="prio-filter-group" id="prioFilterGroup" role="group" aria-label="Priorität filtern">
+            <button type="button" class="prio-filter-btn is-active" data-prio="all">Alle</button>
+            <button type="button" class="prio-filter-btn" data-prio="Hoch">Hoch</button>
+            <button type="button" class="prio-filter-btn" data-prio="Mittel">Mittel</button>
+          </div>
+
+          <div class="calendar-nav-controls">
+            <button type="button" class="month-step-btn" id="prevMonthBtn" aria-label="Vorheriger Monat">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <polyline points="15 18 9 12 15 6"></polyline>
+              </svg>
+            </button>
+            <div class="current-month-pill" id="currentMonthLabel">Dezember 2026</div>
+            <button type="button" class="month-step-btn" id="nextMonthBtn" aria-label="Nächster Monat">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
+            </button>
+          </div>
         </div>
       </div>
 
@@ -3577,6 +3625,7 @@
         )
       );
       let selectedDateIso = (dataRoot.meta && dataRoot.meta.defaultSelectedDate) || '';
+      let activePrioFilter = 'all';
       let copyTimer = null;
 
       const expandedTickers = new Set();
@@ -4107,6 +4156,10 @@
       }
 
       function renderCalendar(data) {
+        const filteredEvents = activePrioFilter === 'all'
+          ? data.events
+          : data.events.filter((ev) => String(ev.prio || '').toLowerCase() === activePrioFilter.toLowerCase());
+
         const monthObj = CALENDAR_MONTHS[activeMonthIdx];
         currentMonthLabel.textContent = monthObj.label;
 
@@ -4114,7 +4167,7 @@
         nextMonthBtn.disabled = activeMonthIdx >= CALENDAR_MONTHS.length - 1;
 
         monthTabsStrip.innerHTML = CALENDAR_MONTHS.map((m, idx) => {
-          const count = data.events.filter((ev) => ev.date.startsWith(m.key)).length;
+          const count = filteredEvents.filter((ev) => ev.date.startsWith(m.key)).length;
           return `
             <button
               type="button"
@@ -4142,7 +4195,7 @@
 
         for (let d = 1; d <= daysInMonth; d++) {
           const iso = `${monthObj.year}-${pad2(monthObj.monthIndex + 1)}-${pad2(d)}`;
-          const dayEvents = data.events
+          const dayEvents = filteredEvents
             .filter((ev) => ev.date === iso)
             .sort((a, b) => a.time.localeCompare(b.time));
           cells.push({ dayNum: d, iso, outside: false, events: dayEvents });
@@ -4205,11 +4258,11 @@
           })
           .join('');
 
-        const monthEvents = data.events
+        const monthEvents = filteredEvents
           .filter((ev) => ev.date.startsWith(monthObj.key))
           .sort((a, b) => a.date.localeCompare(b.date) || a.time.localeCompare(b.time));
 
-        const selectedDayEvents = data.events
+        const selectedDayEvents = filteredEvents
           .filter((ev) => ev.date === selectedDateIso)
           .sort((a, b) => a.time.localeCompare(b.time));
 
@@ -4404,6 +4457,19 @@
           renderCalendar(SECTOR_DATA[currentSector]);
         }
       });
+
+      const prioFilterGroup = document.getElementById('prioFilterGroup');
+      if (prioFilterGroup) {
+        prioFilterGroup.addEventListener('click', (e) => {
+          const btn = e.target.closest('.prio-filter-btn');
+          if (!btn) return;
+          activePrioFilter = btn.dataset.prio || 'all';
+          prioFilterGroup.querySelectorAll('.prio-filter-btn').forEach((b) => {
+            b.classList.toggle('is-active', b === btn);
+          });
+          renderCalendar(SECTOR_DATA[currentSector]);
+        });
+      }
 
       monthTabsStrip.addEventListener('click', (e) => {
         const tabBtn = e.target.closest('[data-month-idx]');
