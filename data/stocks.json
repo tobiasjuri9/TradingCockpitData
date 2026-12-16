@@ -46,21 +46,21 @@
       "supports": [
         {
           "price": 340.0,
-          "label": "1D-Basis"
+          "label": "Support-Zone (1D-Nachfrage & EMA 21)"
         },
         {
           "price": 320.0,
-          "label": "1W-Struktur-Support"
+          "label": "Support-Zone (1W-Struktur & SMA 200)"
         }
       ],
       "resistances": [
         {
           "price": 365.0,
-          "label": "Zwischenhoch"
+          "label": "Resistance-Zone (SMA 50 / Ausbruchsmarke)"
         },
         {
           "price": 400.0,
-          "label": "Psychologische Marke"
+          "label": "Resistance-Zone (1W-Angebotszone)"
         }
       ],
       "entryZone": {
@@ -128,22 +128,22 @@
       },
       "supports": [
         {
-          "price": 260.0,
-          "label": "1D-Unterstützung"
+          "price": 258.0,
+          "label": "Support-Zone (52W-Tief $258.81)"
         },
         {
           "price": 248.0,
-          "label": "1W-Value-Zone"
+          "label": "Support-Zone (1W-Value-Basis)"
         }
       ],
       "resistances": [
         {
           "price": 282.0,
-          "label": "1D-Ausbruch"
+          "label": "Resistance-Zone (EMA 21 / 1D-Trendbruch)"
         },
         {
           "price": 305.0,
-          "label": "50-Tage-Bereich"
+          "label": "Resistance-Zone (SMA 50)"
         }
       ],
       "entryZone": {
@@ -212,21 +212,21 @@
       "supports": [
         {
           "price": 700.0,
-          "label": "Psychologischer Support"
+          "label": "Support-Zone (1D-Nachfrage & EMA 21)"
         },
         {
           "price": 650.0,
-          "label": "1W-Korrekturziel"
+          "label": "Support-Zone (1W-Korrekturziel / SMA 200)"
         }
       ],
       "resistances": [
         {
           "price": 785.0,
-          "label": "1D-Widerstand"
+          "label": "Resistance-Zone (SMA 50 / 1D-Deckel)"
         },
         {
           "price": 850.0,
-          "label": "Erholungsziel"
+          "label": "Resistance-Zone (1W-Angebotszone)"
         }
       ],
       "entryZone": {
@@ -295,21 +295,21 @@
       "supports": [
         {
           "price": 500.0,
-          "label": "Runde Marke / 1D-Basis"
+          "label": "Support-Zone (1D-Nachfragezone)"
         },
         {
           "price": 460.0,
-          "label": "1W-Zone"
+          "label": "Support-Zone (1W-Struktur-Support)"
         }
       ],
       "resistances": [
         {
           "price": 560.0,
-          "label": "1D-Trendbruch"
+          "label": "Resistance-Zone (EMA 21 / 1D-Trendbruch)"
         },
         {
           "price": 620.0,
-          "label": "Zwischenhoch"
+          "label": "Resistance-Zone (SMA 50)"
         }
       ],
       "entryZone": {
@@ -377,22 +377,22 @@
       },
       "supports": [
         {
-          "price": 75.5,
-          "label": "1D-Basis"
+          "price": 73.5,
+          "label": "Support-Zone (EMA 21 / 1D-Nachfrage)"
         },
         {
-          "price": 72.0,
-          "label": "1W-Support"
+          "price": 70.0,
+          "label": "Support-Zone (SMA 200 / 1W-Basis)"
         }
       ],
       "resistances": [
         {
-          "price": 81.5,
-          "label": "Zwischenhoch"
+          "price": 80.5,
+          "label": "Resistance-Zone (SMA 50 / Ausbruchsmarke)"
         },
         {
           "price": 86.0,
-          "label": "Ausbruchszone"
+          "label": "Resistance-Zone (1W-Angebotszone)"
         }
       ],
       "entryZone": {
@@ -460,22 +460,22 @@
       },
       "supports": [
         {
-          "price": 772.74,
-          "label": "52W-Tief / Schlüsselzone"
+          "price": 770.0,
+          "label": "Support-Zone (52W-Tief $770.09)"
         },
         {
           "price": 745.0,
-          "label": "Nächste 1W-Marke"
+          "label": "Support-Zone (1W-Struktur-Support)"
         }
       ],
       "resistances": [
         {
           "price": 810.0,
-          "label": "1D-Erholung"
+          "label": "Resistance-Zone (EMA 21 / 1D-Widerstand)"
         },
         {
           "price": 860.0,
-          "label": "Ausbruchszone"
+          "label": "Resistance-Zone (SMA 50)"
         }
       ],
       "entryZone": {
@@ -544,21 +544,21 @@
       "supports": [
         {
           "price": 285.0,
-          "label": "1D-Zone"
+          "label": "Support-Zone (1D-Nachfrage & SMA 200)"
         },
         {
           "price": 279.1,
-          "label": "52W-Tief"
+          "label": "Support-Zone (52W-Tief $279.10)"
         }
       ],
       "resistances": [
         {
           "price": 306.0,
-          "label": "1D-Widerstand"
+          "label": "Resistance-Zone (EMA 21 / 1D-Deckel)"
         },
         {
           "price": 320.0,
-          "label": "Erholungsziel"
+          "label": "Resistance-Zone (SMA 50)"
         }
       ],
       "entryZone": {
@@ -627,21 +627,21 @@
       "supports": [
         {
           "price": 155.0,
-          "label": "1D-Support"
+          "label": "Support-Zone (1D-Nachfragezone)"
         },
         {
           "price": 152.8,
-          "label": "52W-Tief"
+          "label": "Support-Zone (52W-Tief $152.80)"
         }
       ],
       "resistances": [
         {
           "price": 168.0,
-          "label": "1D-Widerstand"
+          "label": "Resistance-Zone (EMA 21 / 1D-Widerstand)"
         },
         {
           "price": 178.0,
-          "label": "50-Tage-Bereich"
+          "label": "Resistance-Zone (SMA 50)"
         }
       ],
       "entryZone": {
