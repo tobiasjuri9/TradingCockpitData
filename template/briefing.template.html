@@ -1,0 +1,4683 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TradingCockpit — 2026-12-15 · v2.0</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-canvas: #070A12;
+      --bg-card: #101626;
+      --bg-card-elevated: #141C30;
+      --bg-table-head: #0C1220;
+      --bg-row-hover: rgba(37, 99, 235, 0.08);
+
+      --border-hairline: rgba(255, 255, 255, 0.075);
+      --border-subtle: rgba(255, 255, 255, 0.045);
+      --top-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.06);
+
+      --cobalt-primary: #1D4ED8;
+      --cyan-accent: #00D2FF;
+      --cobalt-gradient: linear-gradient(135deg, #1E3A8A 0%, #1D4ED8 55%, #2563EB 100%);
+
+      --text-primary: #F8FAFC;
+      --text-secondary: #CBD5E1;
+      --text-muted: #94A3B8;
+      --text-steel: #64748B;
+
+      --val-pos-text: #E0F7FF;
+      --val-pos-bg: rgba(0, 210, 255, 0.12);
+      --val-pos-border: rgba(0, 210, 255, 0.30);
+
+      --val-neg-text: #FCA5A5;
+      --val-neg-bg: rgba(248, 113, 113, 0.12);
+      --val-neg-border: rgba(248, 113, 113, 0.28);
+
+      --val-neutral-text: #94A3B8;
+      --val-neutral-bg: rgba(148, 163, 184, 0.09);
+      --val-neutral-border: rgba(148, 163, 184, 0.20);
+
+      --pe-cheap-text: #38BDF8;
+      --pe-inline-text: #CBD5E1;
+      --pe-expensive-text: #F87171;
+
+      --score-high-text: #E0F7FF;
+      --score-high-bar: linear-gradient(90deg, #00D2FF 0%, #3B82F6 100%);
+      --score-mid-text: #FCD34D;
+      --score-mid-bar: linear-gradient(90deg, #F59E0B 0%, #FBBF24 100%);
+      --score-low-text: #FCA5A5;
+      --score-low-bar: linear-gradient(90deg, #EF4444 0%, #F87171 100%);
+
+      --risk-high-text: #FCA5A5;
+      --risk-high-bg: rgba(239, 68, 68, 0.12);
+      --risk-high-border: rgba(248, 113, 113, 0.28);
+      --risk-med-text: #FCD34D;
+      --risk-med-bg: rgba(245, 158, 11, 0.11);
+      --risk-med-border: rgba(251, 191, 36, 0.26);
+      --risk-low-text: #94A3B8;
+      --risk-low-bg: rgba(148, 163, 184, 0.1);
+      --risk-low-border: rgba(148, 163, 184, 0.22);
+
+      --font-display: 'Plus Jakarta Sans', 'Inter', sans-serif;
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+      --container-max: 1360px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      font-family: var(--font-sans);
+      font-size: 16px;
+      background-color: var(--bg-canvas);
+      color: var(--text-primary);
+      color-scheme: dark;
+      scroll-behavior: smooth;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      min-height: 100vh;
+      background-color: var(--bg-canvas);
+      color: var(--text-primary);
+      overflow-x: hidden;
+      touch-action: pan-y;
+    }
+
+    .briefing-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(7, 10, 18, 0.9);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .header-inner {
+      max-width: var(--container-max);
+      margin: 0 auto;
+      padding: 0 28px;
+      height: 64px;
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .header-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .brand-lockup {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      user-select: none;
+    }
+
+    .brand-logo-svg {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      flex-shrink: 0;
+      display: block;
+      box-shadow: 0 6px 18px rgba(0, 210, 255, 0.16), var(--top-highlight);
+    }
+
+    .brand-wordmark {
+      font-family: var(--font-display);
+      font-size: 0.98rem;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+      color: var(--text-primary);
+    }
+
+    .brand-wordmark span {
+      color: var(--cyan-accent);
+      font-weight: 700;
+    }
+
+    .header-sep {
+      width: 1px;
+      height: 16px;
+      background: rgba(255, 255, 255, 0.1);
+    }
+
+    .sector-etf-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 10px;
+      border-radius: 8px;
+      background: rgba(29, 78, 216, 0.16);
+      border: 1px solid rgba(59, 130, 246, 0.34);
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: #E0F2FE;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: all 0.16s ease;
+    }
+
+    .sector-etf-link:hover {
+      border-color: var(--cyan-accent);
+      color: var(--cyan-accent);
+    }
+
+    .header-center {
+      display: flex;
+      justify-content: center;
+    }
+
+    .pill-switch {
+      position: relative;
+      display: inline-grid;
+      grid-template-columns: repeat(var(--sector-count, 1), minmax(0, 1fr));
+      background: var(--bg-card);
+      border: 1px solid var(--border-hairline);
+      border-radius: 999px;
+      padding: 3px;
+    }
+
+    .pill-thumb {
+      position: absolute;
+      top: 3px;
+      bottom: 3px;
+      left: 3px;
+      width: calc((100% - 6px) / var(--sector-count, 1));
+      border-radius: 999px;
+      background: var(--cobalt-gradient);
+      transform: translateX(calc(var(--active-sector-index, 0) * 100%));
+      transition: transform 0.26s cubic-bezier(0.22, 1, 0.36, 1);
+      pointer-events: none;
+    }
+
+    .pill-switch.is-single .pill-btn {
+      cursor: default;
+    }
+
+    .pill-btn {
+      position: relative;
+      z-index: 1;
+      appearance: none;
+      background: transparent;
+      border: none;
+      padding: 6px 18px;
+      font-family: var(--font-display);
+      font-size: 0.79rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      cursor: pointer;
+      transition: color 0.18s ease;
+      white-space: nowrap;
+    }
+
+    .pill-btn[aria-selected="true"] { color: #FFFFFF; }
+
+    .header-right {
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .watchlist-header-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 12px;
+      border-radius: 9px;
+      background: rgba(16, 22, 38, 0.9);
+      border: 1px solid rgba(0, 210, 255, 0.28);
+      font-family: var(--font-display);
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--cyan-accent);
+      text-decoration: none;
+      white-space: nowrap;
+      transition: all 0.16s ease;
+    }
+
+    .watchlist-header-link:hover {
+      background: rgba(0, 210, 255, 0.12);
+      border-color: var(--cyan-accent);
+      color: #FFFFFF;
+      transform: translateY(-1px);
+    }
+
+    .watchlist-header-link svg {
+      width: 13px;
+      height: 13px;
+      stroke: currentColor;
+      stroke-width: 2;
+      fill: none;
+    }
+
+    .copy-prompt-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      appearance: none;
+      background: var(--cobalt-gradient);
+      color: #FFFFFF;
+      border: 1px solid rgba(96, 165, 250, 0.35);
+      border-radius: 9px;
+      padding: 7px 14px;
+      font-family: var(--font-display);
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: 0 6px 18px rgba(29, 78, 216, 0.32), var(--top-highlight);
+      transition: transform 0.16s ease, filter 0.18s ease;
+      white-space: nowrap;
+    }
+
+    .copy-prompt-btn:hover { transform: translateY(-1px); filter: brightness(1.1); }
+    .copy-prompt-btn.is-copied {
+      background: linear-gradient(135deg, #0284C7 0%, #00D2FF 100%);
+    }
+
+    .copy-prompt-btn svg {
+      width: 14px;
+      height: 14px;
+      stroke: currentColor;
+      stroke-width: 2;
+      fill: none;
+    }
+
+    .dashboard-content {
+      padding: 22px 28px 72px;
+      max-width: var(--container-max);
+      width: 100%;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+
+    .bento-top-grid {
+      display: grid;
+      grid-template-columns: 1.55fr 1fr;
+      gap: 18px;
+      align-items: stretch;
+    }
+
+    .bento-left-col {
+      display: grid;
+      grid-template-columns: 1.25fr 0.85fr;
+      gap: 14px;
+    }
+
+    .cobalt-hero-card {
+      position: relative;
+      background:
+        radial-gradient(circle at 88% 18%, rgba(0, 210, 255, 0.24) 0%, transparent 48%),
+        linear-gradient(145deg, #1E3A8A 0%, #1D4ED8 52%, #172554 100%);
+      border: 1px solid rgba(96, 165, 250, 0.35);
+      border-radius: 18px;
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+      box-shadow: 0 20px 45px rgba(15, 23, 42, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.18);
+    }
+
+    .hero-top-row {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .cobalt-card-title {
+      font-family: var(--font-display);
+      font-size: 1.55rem;
+      font-weight: 800;
+      line-height: 1.15;
+      color: #FFFFFF;
+    }
+
+    .cobalt-card-subtitle {
+      font-family: var(--font-display);
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: #7DD3FC;
+      margin-top: 4px;
+    }
+
+    .sector-weather-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 11px;
+      border-radius: 12px;
+      background: rgba(7, 10, 18, 0.42);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      backdrop-filter: blur(8px);
+      flex-shrink: 0;
+    }
+
+    .sector-weather-pill[data-weather="sunny"] {
+      border-color: rgba(251, 191, 36, 0.45);
+      background: rgba(251, 191, 36, 0.12);
+    }
+
+    .sector-weather-pill[data-weather="partly-cloudy"] {
+      border-color: rgba(0, 210, 255, 0.42);
+      background: rgba(0, 210, 255, 0.11);
+    }
+
+    .sector-weather-pill[data-weather="stormy"] {
+      border-color: rgba(248, 113, 113, 0.48);
+      background: rgba(239, 68, 68, 0.15);
+    }
+
+    .weather-icon {
+      font-size: 1.15rem;
+      line-height: 1;
+    }
+
+    .weather-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 1px;
+    }
+
+    .weather-label {
+      font-family: var(--font-display);
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: #FFFFFF;
+      white-space: nowrap;
+    }
+
+    .weather-detail {
+      font-family: var(--font-mono);
+      font-size: 0.62rem;
+      color: #BAE6FD;
+      white-space: nowrap;
+    }
+
+    .cobalt-card-summary {
+      font-size: 0.82rem;
+      line-height: 1.58;
+      color: rgba(241, 245, 249, 0.9);
+      max-width: 60ch;
+    }
+
+    .cobalt-card-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-top: 12px;
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    .cobalt-stat-pair {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .cobalt-stat-val {
+      font-family: var(--font-mono);
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: #FFFFFF;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .cobalt-stat-lbl {
+      font-size: 0.7rem;
+      color: rgba(224, 242, 254, 0.78);
+    }
+
+    .cobalt-arrow-btn {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: var(--cyan-accent);
+      color: #060911;
+      display: grid;
+      place-items: center;
+      text-decoration: none;
+      box-shadow: 0 6px 18px rgba(0, 210, 255, 0.4);
+      transition: transform 0.18s ease;
+    }
+
+    .cobalt-arrow-btn:hover { transform: scale(1.07); }
+
+    .cobalt-arrow-btn svg {
+      width: 16px;
+      height: 16px;
+      stroke: currentColor;
+      stroke-width: 2.4;
+      fill: none;
+    }
+
+    .kpi-mini-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .kpi-mini-card {
+      flex: 1;
+      background: var(--bg-card);
+      border: 1px solid var(--border-hairline);
+      border-radius: 16px;
+      padding: 16px 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 5px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35), var(--top-highlight);
+    }
+
+    .kpi-mini-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .kpi-mini-value {
+      font-family: var(--font-display);
+      font-size: 1.4rem;
+      font-weight: 800;
+      color: var(--text-primary);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .kpi-mini-pill {
+      font-family: var(--font-mono);
+      font-size: 0.65rem;
+      font-weight: 600;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: rgba(0, 210, 255, 0.1);
+      border: 1px solid rgba(0, 210, 255, 0.25);
+      color: var(--cyan-accent);
+    }
+
+    .kpi-mini-label {
+      font-size: 0.77rem;
+      color: var(--text-muted);
+    }
+
+    .kpi-mini-sub {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      color: var(--text-steel);
+    }
+
+    .bento-right-col {
+      background: var(--bg-card);
+      border: 1px solid var(--border-hairline);
+      border-radius: 18px;
+      padding: 18px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.4), var(--top-highlight);
+    }
+
+    .right-panel-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .right-panel-title {
+      font-family: var(--font-display);
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .right-panel-action {
+      padding: 4px 10px;
+      border-radius: 8px;
+      background: rgba(0, 210, 255, 0.12);
+      border: 1px solid rgba(0, 210, 255, 0.3);
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      font-weight: 600;
+      color: var(--cyan-accent);
+      text-decoration: none;
+    }
+
+    .gauge-cobalt-box {
+      background: linear-gradient(135deg, #1E3A8A 0%, #1D4ED8 100%);
+      border: 1px solid rgba(96, 165, 250, 0.32);
+      border-radius: 14px;
+      padding: 15px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .gauge-big-num {
+      font-family: var(--font-display);
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: #FFFFFF;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .gauge-caption {
+      font-size: 0.73rem;
+      color: #BAE6FD;
+    }
+
+    .semi-gauge-wrap {
+      width: 108px;
+      height: 62px;
+      flex-shrink: 0;
+    }
+
+    .semi-gauge-wrap svg {
+      width: 108px;
+      height: 62px;
+      overflow: visible;
+    }
+
+    .goal-sub-card {
+      background: var(--bg-card-elevated);
+      border: 1px solid var(--border-subtle);
+      border-radius: 13px;
+      padding: 12px 15px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .goal-sub-title {
+      font-family: var(--font-display);
+      font-size: 0.81rem;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .goal-sub-meta {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      color: var(--text-muted);
+    }
+
+    .mini-pie-ring {
+      width: 36px;
+      height: 36px;
+      flex-shrink: 0;
+    }
+
+    .table-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-hairline);
+      border-radius: 18px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5), var(--top-highlight);
+      overflow: hidden;
+      transition: opacity 0.18s ease, transform 0.18s ease;
+    }
+
+    .table-card.is-switching {
+      opacity: 0.55;
+      transform: translateY(3px);
+    }
+
+    .table-card-header {
+      padding: 16px 22px;
+      background: var(--bg-card-elevated);
+      border-bottom: 1px solid var(--border-hairline);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .table-title-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .section-heading {
+      font-family: var(--font-display);
+      font-size: 1.08rem;
+      font-weight: 800;
+      color: var(--text-primary);
+      letter-spacing: -0.01em;
+    }
+
+    .filter-pills {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background: var(--bg-canvas);
+      padding: 3px;
+      border-radius: 9px;
+      border: 1px solid var(--border-subtle);
+      flex-wrap: wrap;
+    }
+
+    .filter-pill-btn {
+      appearance: none;
+      background: transparent;
+      border: none;
+      padding: 4px 10px;
+      border-radius: 7px;
+      font-family: var(--font-display);
+      font-size: 0.71rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      cursor: pointer;
+    }
+
+    .filter-pill-btn:hover { color: var(--text-primary); }
+    .filter-pill-btn.is-active { background: var(--cobalt-primary); color: #FFFFFF; }
+
+    .polarity-legend {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      color: var(--text-muted);
+      background: rgba(7, 10, 18, 0.55);
+      padding: 5px 11px;
+      border-radius: 999px;
+      border: 1px solid var(--border-subtle);
+      flex-wrap: wrap;
+    }
+
+    .legend-pos { color: var(--val-pos-text); font-weight: 600; }
+    .legend-neu { color: var(--val-neutral-text); font-weight: 500; }
+    .legend-neg { color: var(--val-neg-text); font-weight: 600; }
+
+    .equities-table {
+      width: 100%;
+      border-collapse: collapse;
+      table-layout: fixed;
+    }
+
+    .col-ticker   { width: 19.5%; }
+    .col-mcap     { width: 7.4%; }
+    .col-price    { width: 7.4%; }
+    .col-change   { width: 8.0%; }
+    .col-high     { width: 7.6%; }
+    .col-adr      { width: 6.2%; }
+    .col-pe       { width: 5.6%; }
+    .col-score    { width: 10.6%; }
+    .col-phase    { width: 12.2%; }
+    .col-signal   { width: 9.0%; }
+    .col-risk     { width: 6.5%; }
+
+    .equities-table thead th {
+      padding: 12px 8px;
+      background: var(--bg-table-head);
+      border-bottom: 1px solid var(--border-hairline);
+      font-family: var(--font-display);
+      font-size: 0.67rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-steel);
+      white-space: nowrap;
+    }
+
+    .equities-table thead th:first-child { padding-left: 22px; }
+    .equities-table thead th:last-child  { padding-right: 22px; }
+
+    .align-left { text-align: left; }
+    .align-right { text-align: right; }
+
+    .equities-table tbody tr {
+      border-bottom: 1px solid var(--border-subtle);
+      transition: background-color 0.15s ease;
+    }
+
+    .equities-table tbody tr:last-child { border-bottom: none; }
+    .equities-table tbody tr:hover { background-color: var(--bg-row-hover); }
+
+    .equities-table tbody td {
+      padding: 14px 8px;
+      vertical-align: middle;
+      font-size: 0.83rem;
+      color: var(--text-secondary);
+    }
+
+    .equities-table tbody td:first-child { padding-left: 22px; }
+    .equities-table tbody td:last-child  { padding-right: 22px; }
+
+    .mobile-watchlist-list {
+      display: none;
+      padding: 12px;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .mobile-equity-card {
+      background: var(--bg-card-elevated);
+      border: 1px solid var(--border-hairline);
+      border-radius: 14px;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .mobile-eq-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .mobile-eq-price-col {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 4px;
+      flex-shrink: 0;
+    }
+
+    .mobile-eq-rows {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .mobile-eq-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.78rem;
+      padding: 2px 0;
+    }
+
+    .mobile-eq-lbl {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      color: var(--text-muted);
+    }
+
+    .mobile-eq-val {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      text-align: right;
+    }
+
+    .ticker-cell {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .ticker-monogram {
+      width: 33px;
+      height: 33px;
+      border-radius: 9px;
+      background: linear-gradient(135deg, rgba(29, 78, 216, 0.28) 0%, rgba(0, 210, 255, 0.16) 100%);
+      border: 1px solid rgba(59, 130, 246, 0.36);
+      color: var(--cyan-accent);
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 700;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .ticker-info {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      min-width: 0;
+      flex: 1;
+    }
+
+    .ticker-top-line {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .ticker-symbol-link {
+      font-family: var(--font-display);
+      font-size: 0.89rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      text-decoration: none;
+    }
+
+    .ticker-symbol-link:hover { color: var(--cyan-accent); }
+
+    .tv-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+      padding: 1px 6px;
+      border-radius: 5px;
+      background: rgba(59, 130, 246, 0.14);
+      border: 1px solid rgba(59, 130, 246, 0.3);
+      font-family: var(--font-mono);
+      font-size: 0.63rem;
+      font-weight: 600;
+      color: #93C5FD;
+      text-decoration: none;
+    }
+
+    .tv-link:hover {
+      color: var(--cyan-accent);
+      border-color: var(--cyan-accent);
+    }
+
+    .tv-link svg {
+      width: 9px;
+      height: 9px;
+      stroke: currentColor;
+      stroke-width: 2;
+      fill: none;
+    }
+
+    .company-name {
+      font-size: 0.74rem;
+      color: var(--text-muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .isin-copy-btn {
+      appearance: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 2px 6px;
+      margin-left: -6px;
+      border-radius: 5px;
+      background: transparent;
+      border: 1px solid transparent;
+      font-family: var(--font-mono);
+      font-size: 0.65rem;
+      color: var(--text-steel);
+      cursor: pointer;
+      width: fit-content;
+    }
+
+    .isin-copy-btn:hover {
+      color: var(--text-secondary);
+      background: rgba(255, 255, 255, 0.04);
+    }
+
+    .isin-copy-btn.is-copied {
+      color: var(--cyan-accent);
+      background: rgba(0, 210, 255, 0.1);
+    }
+
+    .isin-copy-btn svg {
+      width: 10px;
+      height: 10px;
+      stroke: currentColor;
+      stroke-width: 2;
+      fill: none;
+    }
+
+    .num-cell {
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      font-variant-numeric: tabular-nums;
+      text-align: right;
+      white-space: nowrap;
+      color: var(--text-secondary);
+    }
+
+    .num-price { font-weight: 600; color: var(--text-primary); }
+
+    .metric-chip {
+      display: inline-flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 4px;
+      padding: 3px 7px;
+      border-radius: 6px;
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+      border: 1px solid transparent;
+    }
+
+    .metric-chip .dir-arrow { font-size: 0.6rem; }
+
+    .val-pos {
+      color: var(--val-pos-text);
+      background: var(--val-pos-bg);
+      border-color: var(--val-pos-border);
+    }
+
+    .val-neg {
+      color: var(--val-neg-text);
+      background: var(--val-neg-bg);
+      border-color: var(--val-neg-border);
+    }
+
+    .val-neutral {
+      color: var(--val-neutral-text);
+      background: var(--val-neutral-bg);
+      border-color: var(--val-neutral-border);
+      font-weight: 500;
+    }
+
+    .pe-value {
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .pe-cheap { color: var(--pe-cheap-text); }
+    .pe-inline { color: var(--pe-inline-text); font-weight: 500; }
+    .pe-expensive { color: var(--pe-expensive-text); }
+
+    .score-cell {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 5px;
+    }
+
+    .score-text {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .score-text span { font-weight: 400; color: var(--text-steel); font-size: 0.7rem; }
+    .score-text.score-high { color: var(--score-high-text); }
+    .score-text.score-mid  { color: var(--score-mid-text); }
+    .score-text.score-low  { color: var(--score-low-text); }
+
+    .score-bar-track {
+      width: 66px;
+      height: 5px;
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .score-bar-fill { height: 100%; border-radius: 999px; }
+    .score-bar-fill.score-high { background: var(--score-high-bar); }
+    .score-bar-fill.score-mid  { background: var(--score-mid-bar); }
+    .score-bar-fill.score-low  { background: var(--score-low-bar); }
+
+    .phase-label { font-size: 0.78rem; color: var(--text-secondary); white-space: nowrap; }
+
+    .signal-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 9px;
+      border-radius: 999px;
+      font-size: 0.73rem;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .signal-dot { width: 6px; height: 6px; border-radius: 50%; }
+    .signal-ready { background: rgba(0, 210, 255, 0.12); color: #E0F2FE; border: 1px solid rgba(0, 210, 255, 0.35); }
+    .signal-ready .signal-dot { background: var(--cyan-accent); }
+    .signal-watch { background: rgba(148, 163, 184, 0.1); color: #CBD5E1; border: 1px solid rgba(148, 163, 184, 0.24); }
+    .signal-watch .signal-dot { background: #94A3B8; }
+    .signal-wait { background: rgba(255, 255, 255, 0.03); color: var(--text-steel); border: 1px solid var(--border-hairline); }
+    .signal-wait .signal-dot { background: var(--text-steel); }
+
+    .risk-badge {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      font-weight: 600;
+      padding: 3px 8px;
+      border-radius: 6px;
+      white-space: nowrap;
+    }
+
+    .risk-high { color: var(--risk-high-text); background: var(--risk-high-bg); border: 1px solid var(--risk-high-border); }
+    .risk-medium { color: var(--risk-med-text); background: var(--risk-med-bg); border: 1px solid var(--risk-med-border); }
+    .risk-low { color: var(--risk-low-text); background: var(--risk-low-bg); border: 1px solid var(--risk-low-border); }
+
+    .detail-section {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .detail-cards-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .equity-detail-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-hairline);
+      border-radius: 16px;
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.38), var(--top-highlight);
+      overflow: hidden;
+      scroll-margin-top: 80px;
+    }
+
+    .equity-detail-card.is-open { border-color: rgba(59, 130, 246, 0.42); }
+
+    .detail-card-toggle {
+      appearance: none;
+      width: 100%;
+      padding: 15px 22px;
+      background: linear-gradient(135deg, rgba(20, 28, 48, 0.96) 0%, rgba(16, 22, 38, 0.96) 100%);
+      border: none;
+      color: var(--text-primary);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      text-align: left;
+    }
+
+    .detail-card-toggle:hover {
+      background: linear-gradient(135deg, rgba(24, 34, 58, 0.98) 0%, rgba(19, 27, 47, 0.98) 100%);
+    }
+
+    .detail-identity {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      min-width: 0;
+    }
+
+    .detail-monogram {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: var(--cobalt-gradient);
+      color: #FFFFFF;
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      font-weight: 700;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .detail-title-block {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      min-width: 0;
+    }
+
+    .detail-title-row {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      flex-wrap: wrap;
+    }
+
+    .detail-ticker {
+      font-family: var(--font-display);
+      font-size: 1.12rem;
+      font-weight: 800;
+      color: var(--text-primary);
+    }
+
+    .detail-company {
+      font-size: 0.86rem;
+      color: var(--text-secondary);
+    }
+
+    .detail-subsector {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      color: var(--text-muted);
+    }
+
+    .detail-toggle-right {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      flex-shrink: 0;
+    }
+
+    .detail-tv-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 6px 10px;
+      border-radius: 8px;
+      background: rgba(29, 78, 216, 0.22);
+      border: 1px solid rgba(59, 130, 246, 0.38);
+      font-family: var(--font-mono);
+      font-size: 0.69rem;
+      font-weight: 600;
+      color: #E0F2FE;
+      text-decoration: none;
+    }
+
+    .detail-tv-btn:hover {
+      background: rgba(0, 210, 255, 0.16);
+      border-color: var(--cyan-accent);
+      color: #FFFFFF;
+    }
+
+    .chevron-icon-box {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border-hairline);
+      display: grid;
+      place-items: center;
+      color: var(--text-muted);
+      transition: transform 0.22s ease, color 0.15s ease;
+    }
+
+    .equity-detail-card.is-open .chevron-icon-box {
+      transform: rotate(180deg);
+      color: var(--cyan-accent);
+    }
+
+    .chevron-icon-box svg {
+      width: 14px;
+      height: 14px;
+      stroke: currentColor;
+      stroke-width: 2.2;
+      fill: none;
+    }
+
+    .detail-card-collapse {
+      display: none;
+      border-top: 1px solid var(--border-hairline);
+    }
+
+    .equity-detail-card.is-open .detail-card-collapse { display: block; }
+
+    .detail-metrics-strip {
+      display: grid;
+      grid-template-columns: repeat(9, minmax(0, 1fr));
+      background: var(--bg-table-head);
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .detail-metric-box {
+      padding: 12px 13px;
+      border-right: 1px solid var(--border-subtle);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 5px;
+    }
+
+    .detail-metric-box:last-child { border-right: none; }
+
+    .detail-metric-label {
+      font-family: var(--font-mono);
+      font-size: 0.62rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      color: var(--text-steel);
+    }
+
+    .detail-metric-val {
+      font-family: var(--font-mono);
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .detail-analysis-grid {
+      padding: 18px 22px;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .analysis-block {
+      background: var(--bg-card-elevated);
+      border: 1px solid var(--border-subtle);
+      border-radius: 13px;
+      padding: 15px 17px;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .analysis-block-title {
+      font-family: var(--font-display);
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .analysis-text {
+      font-size: 0.81rem;
+      line-height: 1.55;
+      color: var(--text-secondary);
+    }
+
+    .analysis-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .analysis-list li {
+      position: relative;
+      padding-left: 13px;
+      font-size: 0.8rem;
+      line-height: 1.5;
+      color: var(--text-secondary);
+    }
+
+    .analysis-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.55em;
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--cyan-accent);
+    }
+
+    .analysis-list.risk-list li::before { background: #F87171; }
+
+    .fund-kpis-row {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 8px;
+    }
+
+    .fund-kpi-mini {
+      background: rgba(7, 10, 18, 0.5);
+      border: 1px solid var(--border-subtle);
+      border-radius: 8px;
+      padding: 8px 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .fund-kpi-lbl {
+      font-family: var(--font-mono);
+      font-size: 0.61rem;
+      color: var(--text-steel);
+      text-transform: uppercase;
+    }
+
+    .fund-kpi-val {
+      font-family: var(--font-mono);
+      font-size: 0.79rem;
+      font-weight: 700;
+      color: var(--val-pos-text);
+    }
+
+    .detail-levels-bar {
+      padding: 13px 22px;
+      background: rgba(12, 18, 32, 0.9);
+      border-top: 1px solid var(--border-hairline);
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .level-item { display: flex; flex-direction: column; gap: 2px; }
+    .level-label { font-family: var(--font-mono); font-size: 0.63rem; text-transform: uppercase; color: var(--text-steel); }
+    .level-value { font-family: var(--font-mono); font-size: 0.79rem; font-weight: 600; color: var(--text-primary); }
+    .level-value.trigger { color: var(--cyan-accent); }
+    .level-value.stop    { color: var(--val-neg-text); }
+
+    /* ==========================================================================
+       MARKT- & SEKTOR-KONTEXT (GESAMTMARKT + SEKTOR-ANALYSE)
+       ========================================================================== */
+    .market-sector-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+      align-items: stretch;
+    }
+
+    .context-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-hairline);
+      border-radius: 18px;
+      padding: 18px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.38), var(--top-highlight);
+    }
+
+    .context-card-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .context-card-title {
+      font-family: var(--font-display);
+      font-size: 0.96rem;
+      font-weight: 800;
+      color: var(--text-primary);
+      letter-spacing: -0.01em;
+    }
+
+    .context-regime-pill {
+      font-family: var(--font-mono);
+      font-size: 0.67rem;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: rgba(0, 210, 255, 0.11);
+      border: 1px solid rgba(0, 210, 255, 0.30);
+      color: var(--cyan-accent);
+      white-space: nowrap;
+    }
+
+    .context-rows {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .context-item {
+      background: var(--bg-card-elevated);
+      border: 1px solid var(--border-subtle);
+      border-radius: 11px;
+      padding: 11px 13px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .context-item.is-full {
+      grid-column: 1 / -1;
+    }
+
+    .context-item-label {
+      font-family: var(--font-mono);
+      font-size: 0.62rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--cyan-accent);
+    }
+
+    .context-item-text {
+      font-size: 0.79rem;
+      line-height: 1.5;
+      color: var(--text-secondary);
+    }
+
+    .driver-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 2px;
+    }
+
+    .driver-tag {
+      font-family: var(--font-mono);
+      font-size: 0.66rem;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 7px;
+      background: rgba(29, 78, 216, 0.18);
+      border: 1px solid rgba(59, 130, 246, 0.32);
+      color: #E0F2FE;
+    }
+
+    /* ==========================================================================
+       DETAIL-CARD: CHART-STRUKTUR (1W / 1D), ZONEN & URSACHEN-CHECK
+       ========================================================================== */
+    .detail-chart-section {
+      padding: 0 22px 18px;
+      display: grid;
+      grid-template-columns: 1.45fr 1fr;
+      gap: 14px;
+    }
+
+    .chart-tf-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .chart-tf-box {
+      background: rgba(7, 10, 18, 0.55);
+      border: 1px solid var(--border-subtle);
+      border-radius: 9px;
+      padding: 10px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .chart-tf-badge {
+      font-family: var(--font-mono);
+      font-size: 0.63rem;
+      font-weight: 700;
+      color: var(--cyan-accent);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .zone-pills-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 2px;
+    }
+
+    .zone-pill {
+      font-family: var(--font-mono);
+      font-size: 0.66rem;
+      font-weight: 600;
+      padding: 3px 8px;
+      border-radius: 6px;
+    }
+
+    .zone-pill.is-support {
+      background: rgba(0, 210, 255, 0.10);
+      border: 1px solid rgba(0, 210, 255, 0.28);
+      color: var(--val-pos-text);
+    }
+
+    .zone-pill.is-resistance {
+      background: rgba(248, 113, 113, 0.10);
+      border: 1px solid rgba(248, 113, 113, 0.28);
+      color: var(--val-neg-text);
+    }
+
+    .analysis-block.is-cause {
+      background: linear-gradient(160deg, rgba(29, 78, 216, 0.14) 0%, var(--bg-card-elevated) 100%);
+      border-color: rgba(59, 130, 246, 0.28);
+    }
+
+    .calendar-section {
+      background: var(--bg-card);
+      border: 1px solid var(--border-hairline);
+      border-radius: 18px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5), var(--top-highlight);
+      overflow: hidden;
+    }
+
+    .calendar-topbar {
+      padding: 16px 22px;
+      background: var(--bg-card-elevated);
+      border-bottom: 1px solid var(--border-hairline);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .calendar-nav-controls {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 4px;
+      border-radius: 12px;
+      background: var(--bg-canvas);
+      border: 1px solid var(--border-hairline);
+      box-shadow: var(--top-highlight);
+    }
+
+    .month-step-btn {
+      appearance: none;
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--text-muted);
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+
+    .month-step-btn:hover:not(:disabled) {
+      background: rgba(255, 255, 255, 0.05);
+      border-color: rgba(0, 210, 255, 0.28);
+      color: var(--cyan-accent);
+    }
+
+    .month-step-btn:disabled {
+      opacity: 0.25;
+      cursor: not-allowed;
+    }
+
+    .month-step-btn svg {
+      width: 15px;
+      height: 15px;
+      stroke: currentColor;
+      stroke-width: 2.2;
+      fill: none;
+    }
+
+    .current-month-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 7px 18px;
+      border-radius: 9px;
+      background: var(--cobalt-gradient);
+      border: 1px solid rgba(96, 165, 250, 0.35);
+      font-family: var(--font-display);
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: #FFFFFF;
+      min-width: 156px;
+      box-shadow: 0 4px 14px rgba(29, 78, 216, 0.35);
+    }
+
+    .month-tabs-strip {
+      display: grid;
+      grid-template-columns: repeat(7, minmax(0, 1fr));
+      background: var(--bg-table-head);
+      border-bottom: 1px solid var(--border-hairline);
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+
+    .month-tabs-strip::-webkit-scrollbar { display: none; }
+
+    .month-tab-item {
+      appearance: none;
+      background: transparent;
+      border: none;
+      border-right: 1px solid var(--border-subtle);
+      padding: 11px 6px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      min-width: 0;
+      transition: background-color 0.15s ease;
+    }
+
+    .month-tab-item:last-child { border-right: none; }
+    .month-tab-item:hover { background: rgba(255, 255, 255, 0.03); }
+
+    .month-tab-item.is-selected {
+      background: rgba(29, 78, 216, 0.22);
+      box-shadow: inset 0 -2px 0 var(--cyan-accent);
+    }
+
+    .m-tab-name {
+      font-family: var(--font-display);
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--text-secondary);
+      white-space: nowrap;
+    }
+
+    .month-tab-item.is-selected .m-tab-name { color: #FFFFFF; }
+
+    .m-tab-count {
+      font-family: var(--font-mono);
+      font-size: 0.62rem;
+      font-weight: 700;
+      padding: 1px 5px;
+      border-radius: 999px;
+      background: rgba(0, 210, 255, 0.14);
+      color: var(--cyan-accent);
+      flex-shrink: 0;
+    }
+
+    .calendar-grid-wrapper {
+      padding: 18px 22px 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .weekday-header-row {
+      display: grid;
+      grid-template-columns: repeat(7, minmax(0, 1fr));
+      gap: 8px;
+      margin-bottom: -8px;
+    }
+
+    .weekday-cell {
+      text-align: center;
+      font-family: var(--font-mono);
+      font-size: 0.67rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-steel);
+    }
+
+    .days-grid {
+      display: grid;
+      grid-template-columns: repeat(7, minmax(0, 1fr));
+      gap: 8px;
+    }
+
+    .day-cell {
+      min-height: 124px;
+      background: var(--bg-card-elevated);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .day-cell.is-outside {
+      background: rgba(7, 10, 18, 0.45);
+      opacity: 0.42;
+    }
+
+    .day-cell.has-events {
+      border-color: rgba(59, 130, 246, 0.36);
+      cursor: pointer;
+    }
+
+    .day-cell.is-selected-day {
+      border-color: var(--cyan-accent);
+      box-shadow: 0 0 0 1px rgba(0, 210, 255, 0.35);
+    }
+
+    .day-cell.is-today .day-num {
+      background: var(--cobalt-primary);
+      color: #FFFFFF;
+      border-radius: 6px;
+      padding: 1px 6px;
+    }
+
+    .day-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 4px;
+    }
+
+    .day-num {
+      font-family: var(--font-mono);
+      font-size: 0.73rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .day-count-badge {
+      font-family: var(--font-mono);
+      font-size: 0.6rem;
+      font-weight: 700;
+      color: var(--cyan-accent);
+      background: rgba(0, 210, 255, 0.12);
+      border: 1px solid rgba(0, 210, 255, 0.25);
+      border-radius: 5px;
+      padding: 0 5px;
+    }
+
+    .day-events-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .day-event-chip {
+      appearance: none;
+      width: 100%;
+      text-align: left;
+      padding: 5px 6px;
+      border-radius: 7px;
+      background: rgba(7, 10, 18, 0.82);
+      border: 1px solid var(--border-hairline);
+      color: var(--text-primary);
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+
+    .day-event-chip:hover {
+      border-color: var(--cyan-accent);
+      background: rgba(29, 78, 216, 0.22);
+    }
+
+    .day-chip-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 4px;
+    }
+
+    .day-chip-time {
+      font-family: var(--font-mono);
+      font-size: 0.6rem;
+      font-weight: 700;
+      color: var(--cyan-accent);
+    }
+
+    .day-chip-prio {
+      font-family: var(--font-mono);
+      font-size: 0.58rem;
+      font-weight: 700;
+      color: var(--text-muted);
+    }
+
+    .day-chip-title {
+      font-family: var(--font-display);
+      font-size: 0.67rem;
+      font-weight: 700;
+      line-height: 1.22;
+      color: var(--text-primary);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .day-chip-swings {
+      font-family: var(--font-mono);
+      font-size: 0.6rem;
+      color: var(--text-secondary);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .event-inspector-box {
+      background: var(--bg-table-head);
+      border: 1px solid var(--border-hairline);
+      border-radius: 14px;
+      padding: 16px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .inspector-header-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .inspector-title {
+      font-family: var(--font-display);
+      font-size: 0.92rem;
+      font-weight: 800;
+      color: var(--text-primary);
+    }
+
+    .inspector-event-card {
+      background: var(--bg-card-elevated);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 15px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+    }
+
+    .inspector-ev-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .inspector-ev-left {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .event-time-pill {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 6px;
+      background: rgba(7, 10, 18, 0.9);
+      border: 1px solid var(--border-hairline);
+      color: var(--cyan-accent);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .inspector-ev-title {
+      font-family: var(--font-display);
+      font-size: 0.94rem;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .prio-badge {
+      font-family: var(--font-mono);
+      font-size: 0.65rem;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 6px;
+      text-transform: uppercase;
+    }
+
+    .prio-high { color: var(--risk-high-text); background: var(--risk-high-bg); border: 1px solid var(--risk-high-border); }
+    .prio-med  { color: var(--risk-med-text); background: var(--risk-med-bg); border: 1px solid var(--risk-med-border); }
+    .prio-low  { color: var(--risk-low-text); background: var(--risk-low-bg); border: 1px solid var(--risk-low-border); }
+
+    /* ==========================================================================
+       ZUSATZINFOS IM EVENT-INSPECTOR (WORUM ES GEHT & WAS PASSIERT IST / WIRD)
+       ========================================================================== */
+    .inspector-info-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 9px;
+    }
+
+    .inspector-info-box {
+      background: rgba(7, 10, 18, 0.65);
+      border: 1px solid var(--border-subtle);
+      border-radius: 9px;
+      padding: 10px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .inspector-info-box.is-impact {
+      background: rgba(29, 78, 216, 0.14);
+      border-color: rgba(59, 130, 246, 0.28);
+    }
+
+    .inspector-info-box.is-corner {
+      grid-column: 1 / -1;
+      background: rgba(0, 210, 255, 0.07);
+      border-color: rgba(0, 210, 255, 0.26);
+    }
+
+    .inspector-ev-right {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .impact-type-badge {
+      font-family: var(--font-mono);
+      font-size: 0.64rem;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 6px;
+      text-transform: uppercase;
+    }
+
+    .impact-type-badge.is-direct {
+      color: #E0F2FE;
+      background: rgba(29, 78, 216, 0.28);
+      border: 1px solid rgba(96, 165, 250, 0.35);
+    }
+
+    .impact-type-badge.is-indirect {
+      color: #FCD34D;
+      background: rgba(245, 158, 11, 0.14);
+      border: 1px solid rgba(251, 191, 36, 0.34);
+    }
+
+    .source-entity-pill {
+      font-family: var(--font-mono);
+      font-size: 0.64rem;
+      font-weight: 600;
+      padding: 3px 8px;
+      border-radius: 6px;
+      background: rgba(7, 10, 18, 0.78);
+      border: 1px solid var(--border-hairline);
+      color: var(--text-secondary);
+    }
+
+    .day-chip-impact {
+      font-family: var(--font-mono);
+      font-size: 0.54rem;
+      font-weight: 700;
+      color: #FCD34D;
+    }
+
+    .inspector-info-lbl {
+      font-family: var(--font-mono);
+      font-size: 0.62rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--cyan-accent);
+    }
+
+    .inspector-info-text {
+      font-size: 0.79rem;
+      line-height: 1.5;
+      color: var(--text-secondary);
+    }
+
+    .swings-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 9px;
+    }
+
+    .swing-detail-card {
+      background: rgba(7, 10, 18, 0.78);
+      border: 1px solid var(--border-hairline);
+      border-radius: 10px;
+      padding: 10px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .swing-card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .swing-card-ticker {
+      font-family: var(--font-display);
+      font-size: 0.86rem;
+      font-weight: 800;
+      color: var(--text-primary);
+    }
+
+    .swing-card-type {
+      font-family: var(--font-mono);
+      font-size: 0.6rem;
+      padding: 2px 6px;
+      border-radius: 5px;
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--text-steel);
+      text-transform: uppercase;
+    }
+
+    .swing-scenarios {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      flex-wrap: wrap;
+    }
+
+    .scenario-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 3px 8px;
+      border-radius: 6px;
+      font-family: var(--font-mono);
+      font-size: 0.73rem;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .scenario-pill.up {
+      background: rgba(0, 210, 255, 0.13);
+      border: 1px solid rgba(0, 210, 255, 0.32);
+      color: var(--cyan-accent);
+    }
+
+    .scenario-pill.down {
+      background: rgba(248, 113, 113, 0.13);
+      border: 1px solid rgba(248, 113, 113, 0.30);
+      color: var(--val-neg-text);
+    }
+
+    .swing-range-bar {
+      position: relative;
+      height: 6px;
+      background: rgba(255, 255, 255, 0.07);
+      border-radius: 999px;
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+    }
+
+    .swing-bar-left { display: flex; justify-content: flex-end; border-right: 1px solid rgba(255, 255, 255, 0.25); }
+    .swing-bar-right { display: flex; justify-content: flex-start; }
+
+    .swing-fill-neg { height: 100%; background: linear-gradient(90deg, #EF4444 0%, #F87171 100%); border-radius: 999px 0 0 999px; }
+    .swing-fill-pos { height: 100%; background: linear-gradient(90deg, #3B82F6 0%, #00D2FF 100%); border-radius: 0 999px 999px 0; }
+
+    .swing-card-note {
+      font-size: 0.72rem;
+      line-height: 1.4;
+      color: var(--text-muted);
+    }
+
+    @media (max-width: 1320px) {
+      .detail-metrics-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .detail-metric-box:nth-child(3n) { border-right: none; }
+      .detail-metric-box:nth-child(-n+6) { border-bottom: 1px solid var(--border-subtle); }
+    }
+
+    @media (max-width: 1260px) {
+      .bento-top-grid { grid-template-columns: 1fr; }
+      .table-card-scroll { overflow-x: auto; }
+      .equities-table { table-layout: auto; min-width: 1080px; }
+    }
+
+    @media (max-width: 960px) {
+      .header-inner { padding: 0 18px; }
+      .header-sep { display: none; }
+      .dashboard-content { padding: 16px 18px 56px; }
+      .market-sector-grid, .context-rows, .detail-analysis-grid, .detail-chart-section, .chart-tf-grid, .detail-levels-bar, .fund-kpis-row, .inspector-info-grid { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 768px) {
+      .header-inner {
+        padding: 0 12px;
+        height: 58px;
+        gap: 8px;
+        grid-template-columns: auto 1fr auto;
+      }
+      .brand-wordmark { display: none; }
+      .sector-etf-link { padding: 4px 7px; font-size: 0.68rem; }
+      .pill-btn { padding: 5px 11px; font-size: 0.73rem; }
+      .watchlist-header-link span,
+      .copy-prompt-btn span { display: none; }
+      .watchlist-header-link,
+      .copy-prompt-btn { padding: 6px 9px; }
+
+      .dashboard-content { padding: 12px 10px 48px; gap: 14px; }
+      .bento-left-col { grid-template-columns: 1fr; gap: 10px; }
+      .cobalt-hero-card, .bento-right-col, .kpi-mini-card { padding: 14px; border-radius: 14px; }
+      .hero-top-row { flex-direction: column; gap: 8px; }
+      .cobalt-card-title { font-size: 1.28rem; }
+      .cobalt-card-summary { font-size: 0.78rem; }
+      .kpi-mini-value, .gauge-big-num { font-size: 1.25rem; }
+
+      .table-card-header { padding: 12px 14px; gap: 10px; }
+      .table-card-scroll { display: none; }
+      .mobile-watchlist-list { display: flex; }
+
+      .detail-card-toggle { padding: 12px 14px; flex-direction: column; align-items: stretch; gap: 10px; }
+      .detail-toggle-right { justify-content: space-between; }
+      .detail-metrics-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .detail-metric-box:nth-child(odd) { border-right: 1px solid var(--border-subtle); }
+      .detail-metric-box:nth-child(even) { border-right: none; }
+      .detail-metric-box { border-bottom: 1px solid var(--border-subtle); }
+      .detail-analysis-grid { padding: 12px 14px; gap: 10px; }
+      .detail-chart-section { padding: 0 14px 12px; gap: 10px; }
+      .detail-levels-bar { padding: 12px 14px; gap: 10px; }
+      .context-card { padding: 14px; border-radius: 14px; }
+
+      .calendar-topbar { padding: 10px 12px; }
+      .current-month-pill { min-width: 112px; padding: 5px 10px; font-size: 0.72rem; }
+      .month-tabs-strip { grid-template-columns: repeat(7, minmax(68px, 1fr)); }
+      .month-tab-item { padding: 8px 3px; gap: 3px; }
+      .m-tab-name { font-size: 0.64rem; }
+      .m-tab-count { font-size: 0.56rem; padding: 1px 4px; }
+
+      .calendar-grid-wrapper { padding: 8px; gap: 10px; overflow-x: visible; }
+      .weekday-header-row { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 3px; margin-bottom: -4px; }
+      .weekday-cell { font-size: 0.56rem; letter-spacing: 0; }
+      .days-grid { grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 3px; }
+      .day-cell { min-height: 62px; padding: 3px; border-radius: 7px; gap: 2px; }
+      .day-num { font-size: 0.6rem; }
+      .day-count-badge { font-size: 0.5rem; padding: 0 3px; }
+      .day-event-chip { padding: 2px 3px; border-radius: 4px; gap: 1px; }
+      .day-chip-head { flex-direction: column; align-items: flex-start; gap: 0; }
+      .day-chip-time { font-size: 0.48rem; }
+      .day-chip-prio { display: none; }
+      .day-chip-title { font-size: 0.5rem; line-height: 1.1; }
+      .day-chip-swings { display: none; }
+
+      .event-inspector-box { padding: 12px; }
+      .inspector-info-grid { grid-template-columns: 1fr; }
+      .swings-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="briefing-header" role="banner">
+    <div class="header-inner">
+      <div class="header-left">
+        <div class="brand-lockup">
+          <svg class="brand-logo-svg" width="48" height="48" viewBox="0 0 128 128" fill="none" shape-rendering="geometricPrecision" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="tcBg" x1="12" y1="12" x2="116" y2="116" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#1E3A8A" />
+                <stop offset="48%" stop-color="#111C3D" />
+                <stop offset="100%" stop-color="#070B14" />
+              </linearGradient>
+              <linearGradient id="tcBorder" x1="12" y1="12" x2="116" y2="116" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.7" />
+                <stop offset="50%" stop-color="#1D4ED8" stop-opacity="0.35" />
+                <stop offset="100%" stop-color="#00D2FF" stop-opacity="0.6" />
+              </linearGradient>
+              <linearGradient id="tcLine" x1="28" y1="84" x2="96" y2="36" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#38BDF8" />
+                <stop offset="55%" stop-color="#00D2FF" />
+                <stop offset="100%" stop-color="#E0F7FF" />
+              </linearGradient>
+              <linearGradient id="tcArea" x1="64" y1="38" x2="64" y2="96" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#00D2FF" stop-opacity="0.28" />
+                <stop offset="100%" stop-color="#00D2FF" stop-opacity="0" />
+              </linearGradient>
+              <linearGradient id="tcBar" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.52" />
+                <stop offset="100%" stop-color="#1D4ED8" stop-opacity="0.14" />
+              </linearGradient>
+              <linearGradient id="tcLens" x1="60" y1="42" x2="104" y2="86" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#E0F7FF" />
+                <stop offset="45%" stop-color="#00D2FF" />
+                <stop offset="100%" stop-color="#3B82F6" />
+              </linearGradient>
+            </defs>
+            <rect x="12" y="12" width="104" height="104" rx="28" fill="url(#tcBg)" />
+            <rect x="12.75" y="12.75" width="102.5" height="102.5" rx="27.25" stroke="url(#tcBorder)" stroke-width="1.5" />
+            <path d="M 30 88 A 38 38 0 0 1 98 88" stroke="#38BDF8" stroke-opacity="0.18" stroke-width="1.5" stroke-linecap="round" />
+            <line x1="28" y1="92" x2="100" y2="92" stroke="#94A3B8" stroke-opacity="0.18" stroke-width="1.5" stroke-linecap="round" />
+            <rect x="33" y="74" width="9" height="18" rx="3" fill="url(#tcBar)" />
+            <rect x="52" y="60" width="9" height="32" rx="3" fill="url(#tcBar)" />
+            <rect x="71" y="50" width="9" height="42" rx="3" fill="url(#tcBar)" />
+            <rect x="90" y="38" width="9" height="54" rx="3" fill="url(#tcBar)" />
+            <path d="M 30 80 L 49 62 L 64 70 L 94 38 L 94 92 L 30 92 Z" fill="url(#tcArea)" />
+            <path d="M 30 80 L 49 62 L 64 70 L 94 38" stroke="url(#tcLine)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+            <circle cx="94" cy="38" r="7.5" fill="#00D2FF" fill-opacity="0.22" />
+            <circle cx="94" cy="38" r="4" fill="#E0F7FF" stroke="#00D2FF" stroke-width="2" />
+            <circle cx="76" cy="64" r="18" fill="#091326" fill-opacity="0.52" />
+            <path d="M 65.5 55.5 A 13 13 0 0 1 76 50.5" stroke="#E0F7FF" stroke-opacity="0.55" stroke-width="2.2" stroke-linecap="round" />
+            <circle cx="76" cy="64" r="18" stroke="url(#tcLens)" stroke-width="4" />
+            <line x1="89.5" y1="77.5" x2="103" y2="91" stroke="url(#tcLens)" stroke-width="5.5" stroke-linecap="round" />
+          </svg>
+          <span class="brand-wordmark">Trading<span>Cockpit</span></span>
+        </div>
+
+        <span class="header-sep" aria-hidden="true"></span>
+
+        <a
+          id="headerEtfLink"
+          class="sector-etf-link"
+          href="https://www.tradingview.com/symbols/AMEX-XLK/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span id="headerEtfLabel">XLK ↗</span>
+        </a>
+      </div>
+
+      <div class="header-center">
+        <div class="pill-switch" id="sectorPillSwitch" role="tablist" aria-label="Sektor wechseln">
+          <div class="pill-thumb" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <div class="header-right">
+        <a
+          class="watchlist-header-link"
+          href="https://in.tradingview.com/screener/ngfz5ykF/"
+          target="_blank"
+          rel="noopener noreferrer"
+          title="TradingView Screener öffnen"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <line x1="8" y1="6" x2="21" y2="6"></line>
+            <line x1="8" y1="12" x2="21" y2="12"></line>
+            <line x1="8" y1="18" x2="21" y2="18"></line>
+            <circle cx="4" cy="6" r="1"></circle>
+            <circle cx="4" cy="12" r="1"></circle>
+            <circle cx="4" cy="18" r="1"></circle>
+          </svg>
+          <span>Screener ↗</span>
+        </a>
+
+        <button type="button" class="copy-prompt-btn" id="copyPromptBtn" aria-label="Prompt kopieren">
+          <svg id="copyIcon" viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+            <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+          </svg>
+          <svg id="checkIcon" viewBox="0 0 24 24" style="display:none;" aria-hidden="true">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+          <span id="copyBtnLabel">Copy Prompt</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="dashboard-content">
+    <section class="bento-top-grid" aria-labelledby="heroHeadline">
+      <div class="bento-left-col">
+        <article class="cobalt-hero-card">
+          <div class="hero-top-row">
+            <div>
+              <h1 class="cobalt-card-title" id="heroHeadline">Technology</h1>
+              <p class="cobalt-card-subtitle" id="heroSubtitle">AI Semiconductors &amp; Cloud</p>
+            </div>
+
+            <div class="sector-weather-pill" id="sectorWeatherPill" data-weather="partly-cloudy" aria-label="Sektor-Wetter">
+              <span class="weather-icon" id="weatherIcon" aria-hidden="true">⛅</span>
+              <div class="weather-meta">
+                <span class="weather-label" id="weatherLabel">Wechselhaft &amp; windig</span>
+                <span class="weather-detail" id="weatherDetail">Rückenwind KI · Böen vor FOMC</span>
+              </div>
+            </div>
+          </div>
+
+          <p class="cobalt-card-summary" id="heroSummary">
+            Fokus auf profitable KI-Infrastruktur, Netzwerkspezialisten mit relativer Stärke nahe Hochs und zyklische Speicherwerte in der Bodenbildung.
+          </p>
+
+          <div class="cobalt-card-footer">
+            <div class="cobalt-stat-pair">
+              <span class="cobalt-stat-val" id="cobaltStatVal">-9.7% v. Hoch</span>
+              <span class="cobalt-stat-lbl" id="cobaltStatLbl">3.5% Ø ADR</span>
+            </div>
+            <a
+              id="cobaltEtfArrow"
+              class="cobalt-arrow-btn"
+              href="https://www.tradingview.com/symbols/AMEX-XLK/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="ETF Chart öffnen"
+            >
+              <svg viewBox="0 0 24 24">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </a>
+          </div>
+        </article>
+
+        <div class="kpi-mini-stack">
+          <article class="kpi-mini-card">
+            <div class="kpi-mini-top">
+              <span class="kpi-mini-value" id="kpiScoreVal">89.0 / 100</span>
+              <span class="kpi-mini-pill" id="kpiScoreTag">TOP QUARTILE</span>
+            </div>
+            <span class="kpi-mini-label">Ø Fund.-Score</span>
+            <span class="kpi-mini-sub" id="kpiScoreSub">Bilanz &amp; Margen</span>
+          </article>
+
+          <article class="kpi-mini-card">
+            <div class="kpi-mini-top">
+              <span class="kpi-mini-value" id="kpiPeVal">21.5x</span>
+              <span class="kpi-mini-pill" id="kpiPeTag">SEKTOR-Ø</span>
+            </div>
+            <span class="kpi-mini-label">Ø Forward KGV</span>
+            <span class="kpi-mini-sub" id="kpiPeSub">13.2x – 29.4x</span>
+          </article>
+        </div>
+      </div>
+
+      <aside class="bento-right-col" aria-label="Benchmark und Setup">
+        <div class="right-panel-header">
+          <h2 class="right-panel-title">Setup &amp; Benchmark</h2>
+          <a
+            id="rightEtfLink"
+            class="right-panel-action"
+            href="https://www.tradingview.com/symbols/AMEX-XLK/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >XLK ↗</a>
+        </div>
+
+        <div class="gauge-cobalt-box">
+          <div>
+            <div class="gauge-big-num" id="gaugeBigNum">89%</div>
+            <div class="gauge-caption" id="gaugeCaption">Qualitätsindex</div>
+          </div>
+
+          <div class="semi-gauge-wrap" aria-hidden="true">
+            <svg viewBox="0 0 120 68">
+              <defs>
+                <linearGradient id="semiGaugeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#38BDF8" />
+                  <stop offset="100%" stop-color="#00D2FF" />
+                </linearGradient>
+              </defs>
+              <path
+                d="M 14 58 A 46 46 0 0 1 106 58"
+                fill="none"
+                stroke="rgba(255,255,255,0.16)"
+                stroke-width="8"
+                stroke-linecap="round"
+              />
+              <path
+                id="semiGaugeArc"
+                d="M 14 58 A 46 46 0 0 1 106 58"
+                fill="none"
+                stroke="url(#semiGaugeGrad)"
+                stroke-width="8"
+                stroke-linecap="round"
+                stroke-dasharray="144.51"
+                stroke-dashoffset="15.90"
+              />
+            </svg>
+          </div>
+        </div>
+
+        <div class="goal-sub-card">
+          <div>
+            <div class="goal-sub-title" id="setupCardTitle">1 Kaufbereit · AVGO</div>
+            <div class="goal-sub-meta" id="setupCardMeta">2 / 3 in Watchlist-Zone</div>
+          </div>
+          <svg class="mini-pie-ring" viewBox="0 0 40 40" aria-hidden="true">
+            <circle cx="20" cy="20" r="16" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="4" />
+            <circle
+              id="miniPieArc"
+              cx="20"
+              cy="20"
+              r="16"
+              fill="none"
+              stroke="#00D2FF"
+              stroke-width="4"
+              stroke-linecap="round"
+              transform="rotate(-90 20 20)"
+              stroke-dasharray="100.53"
+              stroke-dashoffset="33.51"
+            />
+          </svg>
+        </div>
+      </aside>
+    </section>
+
+    <section class="market-sector-grid" id="marketSectorContext" aria-label="Markt- und Sektor-Analyse">
+      <article class="context-card">
+        <div class="context-card-head">
+          <h2 class="context-card-title" data-i18n="marketContextTitle">Gesamtmarkt-Kontext</h2>
+          <span class="context-regime-pill" id="marketRegimeBadge">—</span>
+        </div>
+        <div class="context-rows">
+          <div class="context-item">
+            <span class="context-item-label" data-i18n="macroLiquidityLabel">Makro, Zinsen &amp; Liquidität</span>
+            <p class="context-item-text" id="marketMacroText"></p>
+          </div>
+          <div class="context-item">
+            <span class="context-item-label" data-i18n="riskAppetiteLabel">Risikobereitschaft &amp; Breite</span>
+            <p class="context-item-text" id="marketRiskText"></p>
+          </div>
+          <div class="context-item is-full">
+            <span class="context-item-label" data-i18n="marketSummaryLabel">Einordnung</span>
+            <p class="context-item-text" id="marketSummaryText"></p>
+          </div>
+        </div>
+      </article>
+
+      <article class="context-card">
+        <div class="context-card-head">
+          <h2 class="context-card-title" data-i18n="sectorAnalysisTitle">Sektor-Analyse</h2>
+          <span class="context-regime-pill" id="sectorAnalysisBadge">—</span>
+        </div>
+        <div class="context-rows">
+          <div class="context-item">
+            <span class="context-item-label" data-i18n="relativeStrengthLabel">Relative Stärke</span>
+            <p class="context-item-text" id="sectorRelStrengthText"></p>
+          </div>
+          <div class="context-item">
+            <span class="context-item-label" data-i18n="typicalSwingsLabel">Typische Ausschläge</span>
+            <p class="context-item-text" id="sectorSwingsText"></p>
+          </div>
+          <div class="context-item is-full">
+            <span class="context-item-label" data-i18n="sectorDriversLabel">Sektor-Treiber</span>
+            <div class="driver-tags" id="sectorDriversList"></div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="table-card" id="tableCard" aria-labelledby="tableSectionTitle">
+      <div class="table-card-header">
+        <div class="table-title-left">
+          <h2 class="section-heading" id="tableSectionTitle">Watchlist</h2>
+
+          <div class="filter-pills" role="group" aria-label="Tabellen-Filter">
+            <button type="button" class="filter-pill-btn is-active" data-signal-filter="all">Alle</button>
+            <button type="button" class="filter-pill-btn" data-signal-filter="ready">Kaufbereit</button>
+            <button type="button" class="filter-pill-btn" data-signal-filter="watch">Beobachten</button>
+            <button type="button" class="filter-pill-btn" data-signal-filter="wait">Warten</button>
+          </div>
+        </div>
+
+        <div class="polarity-legend" aria-label="Farblegende">
+          <span class="legend-item legend-pos">▲ Positiv / Günstig</span>
+          <span>·</span>
+          <span class="legend-item legend-neu">• Neutral / Ø</span>
+          <span>·</span>
+          <span class="legend-item legend-neg">▼ Negativ / Hoch</span>
+        </div>
+      </div>
+
+      <div class="table-card-scroll">
+        <table class="equities-table">
+          <colgroup>
+            <col class="col-ticker" />
+            <col class="col-mcap" />
+            <col class="col-price" />
+            <col class="col-change" />
+            <col class="col-high" />
+            <col class="col-adr" />
+            <col class="col-pe" />
+            <col class="col-score" />
+            <col class="col-phase" />
+            <col class="col-signal" />
+            <col class="col-risk" />
+          </colgroup>
+          <thead>
+            <tr>
+              <th scope="col" class="align-left">Ticker, ISIN &amp; Name</th>
+              <th scope="col" class="align-right">Market Cap</th>
+              <th scope="col" class="align-right">Kurs</th>
+              <th scope="col" class="align-right">24h</th>
+              <th scope="col" class="align-right">v. Hoch</th>
+              <th scope="col" class="align-right">ADR</th>
+              <th scope="col" class="align-right">KGV</th>
+              <th scope="col" class="align-right">Fund.-Score</th>
+              <th scope="col" class="align-left">Chart-Phase</th>
+              <th scope="col" class="align-left">Signal</th>
+              <th scope="col" class="align-left">Risk</th>
+            </tr>
+          </thead>
+          <tbody id="equitiesTableBody"></tbody>
+        </table>
+      </div>
+
+      <div class="mobile-watchlist-list" id="mobileWatchlistList"></div>
+    </section>
+
+    <section class="detail-section" aria-labelledby="detailSectionTitle">
+      <h2 class="section-heading" id="detailSectionTitle">Details</h2>
+      <div class="detail-cards-stack" id="detailCardsStack"></div>
+    </section>
+
+    <section class="calendar-section" id="sectorCalendarSection" aria-labelledby="calendarSectionTitle">
+      <div class="calendar-topbar">
+        <h2 class="section-heading" id="calendarSectionTitle">Kalender</h2>
+
+        <div class="calendar-nav-controls">
+          <button type="button" class="month-step-btn" id="prevMonthBtn" aria-label="Vorheriger Monat">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+          </button>
+          <div class="current-month-pill" id="currentMonthLabel">Dezember 2026</div>
+          <button type="button" class="month-step-btn" id="nextMonthBtn" aria-label="Nächster Monat">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="month-tabs-strip" id="monthTabsStrip" role="tablist" aria-label="Monat wählen"></div>
+
+      <div class="calendar-grid-wrapper">
+        <div class="weekday-header-row" aria-hidden="true">
+          <div class="weekday-cell">Mo</div>
+          <div class="weekday-cell">Di</div>
+          <div class="weekday-cell">Mi</div>
+          <div class="weekday-cell">Do</div>
+          <div class="weekday-cell">Fr</div>
+          <div class="weekday-cell">Sa</div>
+          <div class="weekday-cell">So</div>
+        </div>
+
+        <div class="days-grid" id="calendarDaysGrid" role="grid" aria-label="Monatsübersicht"></div>
+
+        <div class="event-inspector-box" id="eventInspectorBox" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <script id="htmlLabels" type="application/json">
+    {
+      "mcap": "Market Cap",
+      "price": "Kurs",
+      "change24h": "24h",
+      "fromHigh": "v. Hoch",
+      "adr": "ADR",
+      "pe": "KGV ({avg}x)",
+      "score": "Fund.-Score",
+      "phase": "Chart-Phase",
+      "signal": "Signal",
+      "risk": "Risk",
+      "isin": "ISIN",
+      "marketContextTitle": "Gesamtmarkt-Kontext",
+      "macroLiquidityLabel": "Makro, Zinsen & Liquidität",
+      "riskAppetiteLabel": "Risikobereitschaft & Breite",
+      "marketSummaryLabel": "Einordnung",
+      "sectorAnalysisTitle": "Sektor-Analyse",
+      "relativeStrengthLabel": "Relative Stärke",
+      "typicalSwingsLabel": "Typische Ausschläge",
+      "sectorDriversLabel": "Sektor-Treiber",
+      "businessModel": "Geschäftsmodell",
+      "fundamentalStrength": "Fundamentale Stärke",
+      "opportunities": "Chancen & Setup",
+      "risks": "Risiken",
+      "chartStructureTitle": "Chart-Struktur & Preiszonen",
+      "chartWeeklyLabel": "1W · Übergeordneter Trend & Zonen",
+      "chartDailyLabel": "1D · Timing, Bodenbildung & Ausbruch",
+      "supportsLabel": "Supports",
+      "resistancesLabel": "Resistances",
+      "causeCheckTitle": "Ursachen-Check (Fundament vs. Event)",
+      "entryZone": "Einstiegszone",
+      "stopLevel": "Stop",
+      "catalyst": "Katalysator",
+      "expected": "Erwartet",
+      "realized": "Realisiert",
+      "prioPrefix": "Prio: {prio}",
+      "impactDirect": "Direkt",
+      "impactIndirect": "↪ Indirekt · Um die Ecke",
+      "eventAbout": "Worum es geht",
+      "eventOutcomePast": "Was passiert ist",
+      "eventOutcomeFuture": "Was passieren kann",
+      "eventCornerThought": "Um die Ecke gedacht (Zusammenhang & Kettenreaktion)"
+    }
+  </script>
+
+  <script id="cockpitData" type="application/json">
+    {
+      "meta": {
+        "todayIso": "2026-12-15",
+        "defaultSector": "technology",
+        "defaultMonthIndex": 3,
+        "defaultSelectedDate": "2026-12-16"
+      },
+      "marketContext": {
+        "regime": "Selektives Risk-On · Zins-Vorsicht",
+        "macroLiquidity": "Fed vor Dez.-Zinsentscheid (16.12.); 10J-US-Renditen um ~4.25% bremsen hoch bewertete Zykliker, während bilanzstarke Qualitätswerte stabil bleiben.",
+        "riskAppetite": "Konstruktive Risikobereitschaft mit Fokus auf Profitabilität; Marktbreite moderat (Kapital konzentriert sich in AI-Infrastruktur & Kapitalmarkt-Gewinnern).",
+        "summary": "Kein blinder Risiko-Modus: Qualitätswerte nahe Hochs werden gekauft, während hochvolatile Nachzügler vor FOMC und Triple Witching selektiv gemieden werden."
+      },
+      "portfolioPlaceholder": {
+        "isPopulated": false,
+        "totalBudget": "[PLATZHALTER: Gesamtbudget]",
+        "safetyBuffer": "[PLATZHALTER: Sicherungs-Puffer / Cash-Reserve]",
+        "completedTranches": "[PLATZHALTER: Erledigte Tranchen & bisherige Einstiege]",
+        "openTranches": "[PLATZHALTER: Offene / geplante Tranchen]",
+        "notes": "[PLATZHALTER: Persönliche Positionsregeln / Max-Risk pro Trade]"
+      },
+      "calendarMonths": [
+        { "key": "2026-09", "year": 2026, "monthIndex": 8, "label": "September 2026", "short": "Sep 26" },
+        { "key": "2026-10", "year": 2026, "monthIndex": 9, "label": "Oktober 2026", "short": "Okt 26" },
+        { "key": "2026-11", "year": 2026, "monthIndex": 10, "label": "November 2026", "short": "Nov 26" },
+        { "key": "2026-12", "year": 2026, "monthIndex": 11, "label": "Dezember 2026", "short": "Dez 26" },
+        { "key": "2027-01", "year": 2027, "monthIndex": 0, "label": "Januar 2027", "short": "Jan 27" },
+        { "key": "2027-02", "year": 2027, "monthIndex": 1, "label": "Februar 2027", "short": "Feb 27" },
+        { "key": "2027-03", "year": 2027, "monthIndex": 2, "label": "März 2027", "short": "Mär 27" }
+      ],
+      "sectors": {
+        "technology": {
+          "badge": "TECHNOLOGY",
+          "etfTicker": "XLK",
+          "etfUrl": "https://www.tradingview.com/symbols/AMEX-XLK/",
+          "headline": "Technology",
+          "subtitle": "AI Semiconductors & Cloud",
+          "weather": {
+            "state": "partly-cloudy",
+            "icon": "⛅",
+            "label": "Wechselhaft & windig",
+            "detail": "Rückenwind KI · Böen vor FOMC"
+          },
+          "summary": "Fokus auf profitable KI-Infrastruktur, Netzwerkspezialisten mit relativer Stärke nahe Hochs und zyklische Speicherwerte in der Bodenbildung.",
+          "sectorAnalysis": {
+            "badge": "XLK · KI & Halbleiter",
+            "relativeStrength": "XLK nahe Jahreshoch (-4% bis -7% bei Leadern). Netzwerk-/ASIC-Werte (AVGO) und Mega-Cap-Cloud (GOOGL) führen; Speicherzykliker (MU) hinken deutlich hinterher.",
+            "typicalSwings": "Ø Sektor-ADR 3.5%. Makro-Termine (FOMC, CPI) und Hyperscaler-CapEx-Signale bewegen Einzeltitel oft um ±4% bis ±8%.",
+            "drivers": [
+              "Hyperscaler AI-CapEx 2027",
+              "Custom ASICs & Ethernet-Cluster",
+              "HBM3E vs. Standard-DRAM-Margen",
+              "US-Zinspfad & 10J-Renditen"
+            ]
+          },
+          "sectorAvgPe": 21.5,
+          "cobaltStatVal": "-9.7% v. Hoch",
+          "cobaltStatLbl": "3.5% Ø ADR",
+          "scoreVal": "89.0 / 100",
+          "scoreTag": "TOP QUARTILE",
+          "scoreSub": "Bilanz & Margen",
+          "peVal": "21.5x",
+          "peTag": "SEKTOR-Ø",
+          "peSub": "13.2x – 29.4x",
+          "gaugePct": 89,
+          "gaugeCaption": "Qualitätsindex",
+          "setupTitle": "1 Kaufbereit · AVGO",
+          "setupMeta": "2 / 3 in Watchlist-Zone",
+          "setupPct": 67,
+          "equities": [
+            {
+              "ticker": "AVGO",
+              "isin": "US11135F1012",
+              "tvUrl": "https://www.tradingview.com/symbols/NASDAQ-AVGO/",
+              "monogram": "AV",
+              "name": "Broadcom Inc.",
+              "subsector": "Custom AI Accelerators & Networking",
+              "marketCap": "$862B",
+              "price": "$184.60",
+              "change24h": "+2.14%",
+              "fromHigh": "-4.2%",
+              "adr": "3.8%",
+              "pe": "29.4",
+              "fundScore": 91,
+              "chartPhase": "Ende Bodenbildung",
+              "signal": "Kaufbereit",
+              "signalType": "ready",
+              "risk": "Mittel",
+              "riskType": "medium",
+              "details": {
+                "businessModel": "Custom XPUs/ASICs, Ethernet-Switches & Infrastructure Software.",
+                "fundamentalStrength": "Hohe FCF- und Bruttomargen mit wiederkehrenden Umsätzen.",
+                "fundKpis": [
+                  { "label": "FCF-Marge", "value": "~44%" },
+                  { "label": "Bruttomarge", "value": "~76%" },
+                  { "label": "AI YoY", "value": "+65%" }
+                ],
+                "opportunities": [
+                  "Hyperscaler Custom-AI-Pipeline",
+                  "Nahe Jahreshoch (-4.2%) nach Bodenbildung"
+                ],
+                "risks": [
+                  "KGV 29.4 über Sektor-Ø (21.5x)",
+                  "Kundenkonzentration bei Hyperscalern"
+                ],
+                "chartAnalysis": {
+                  "weekly1W": "Primärer Aufwärtstrend intakt; höhere Tiefs seit Q2 über $168–$172. Ausbruchszone Richtung Allzeithoch bei $186–$193.",
+                  "daily1D": "Saubere Konsolidierungsbasis am 50-Tage-EMA ($180.50); steigendes Volumen an Up-Days signalisiert Ende der Bodenbildung.",
+                  "supports": ["$180.50 (EMA50 / Basis)", "$172.80 (1W-Struktur-Tief)"],
+                  "resistances": ["$188.50 (Zwischenhoch)", "$192.70 (Allzeithoch)"]
+                },
+                "causeCheck": "Zusammenspiel: Starke Custom-AI-Auftragsbücher (Fundament) treffen auf institutionelle Positionierung vor den Q4-Earnings am 17.12. (Event).",
+                "entryZone": "$181.50 – $185.00",
+                "stopLevel": "$172.80",
+                "catalyst": "Q4-Earnings 17.12."
+              }
+            },
+            {
+              "ticker": "GOOGL",
+              "isin": "US02079K3059",
+              "tvUrl": "https://www.tradingview.com/symbols/NASDAQ-GOOGL/",
+              "monogram": "GO",
+              "name": "Alphabet Inc.",
+              "subsector": "Search, Cloud & TPU AI",
+              "marketCap": "$2.16T",
+              "price": "$176.25",
+              "change24h": "+0.68%",
+              "fromHigh": "-6.5%",
+              "adr": "2.1%",
+              "pe": "21.8",
+              "fundScore": 94,
+              "chartPhase": "Mitte Bodenbildung",
+              "signal": "Beobachten",
+              "signalType": "watch",
+              "risk": "Niedrig",
+              "riskType": "low",
+              "details": {
+                "businessModel": "Such-/YouTube-Plattform, Google Cloud & eigene TPU-Infrastruktur.",
+                "fundamentalStrength": "Net-Cash-Bilanz, hoher ROIC und steigende Cloud-Margen.",
+                "fundKpis": [
+                  { "label": "ROIC", "value": "~31%" },
+                  { "label": "Cloud-Marge", "value": ">17%" },
+                  { "label": "Net Cash", "value": ">$75B" }
+                ],
+                "opportunities": [
+                  "KGV 21.8 nahe Sektor-Ø (21.5x)",
+                  "Ruhige ADR (2.1%) für Tranchen-Aufbau"
+                ],
+                "risks": [
+                  "Regulatorische Kartellverfahren",
+                  "Hohe CapEx-Belastung"
+                ],
+                "chartAnalysis": {
+                  "weekly1W": "Übergeordneter Aufwärtstrend stabil in breiter Range ($164–$189); mittelfristige Unterstützung im Bereich $168–$171.",
+                  "daily1D": "Geordneter Pullback in der Mitte der Bodenbildung; Käufer verteidigen bisher den Bereich um $173–$175 ohne Verkaufsdruck.",
+                  "supports": ["$171.00 (Range-Support)", "$164.20 (1W-Trend-Tief)"],
+                  "resistances": ["$180.50 (EMA20/50-Cluster)", "$188.50 (Jahreshoch)"]
+                },
+                "causeCheck": "Fundamental getrieben: Cloud-Margen (>17%) und moderates KGV (21.8x) federn Makro-Zinsrisiken sowie Kartell-Schlagzeilen ab.",
+                "entryZone": "$171.00 – $174.50",
+                "stopLevel": "$164.20",
+                "catalyst": "Cloud-Margen & Q4-Bericht"
+              }
+            },
+            {
+              "ticker": "MU",
+              "isin": "US5951121038",
+              "tvUrl": "https://www.tradingview.com/symbols/NASDAQ-MU/",
+              "monogram": "MU",
+              "name": "Micron Technology",
+              "subsector": "HBM3E, DRAM & NAND",
+              "marketCap": "$116B",
+              "price": "$104.80",
+              "change24h": "-1.42%",
+              "fromHigh": "-18.4%",
+              "adr": "4.6%",
+              "pe": "13.2",
+              "fundScore": 82,
+              "chartPhase": "Anfang Bodenbildung",
+              "signal": "Warten",
+              "signalType": "wait",
+              "risk": "Hoch",
+              "riskType": "high",
+              "details": {
+                "businessModel": "DRAM-, HBM3E- und Enterprise-NAND-Speicherhersteller.",
+                "fundamentalStrength": "Starker HBM-Hebel, aber ausgeprägte Speicher-Zyklizität.",
+                "fundKpis": [
+                  { "label": "HBM-Share", "value": "~20%+" },
+                  { "label": "Fwd KGV", "value": "13.2x" },
+                  { "label": "ADR", "value": "4.6%" }
+                ],
+                "opportunities": [
+                  "Günstiges KGV (13.2x vs. 21.5x)",
+                  "Rebound-Potenzial nach Bodenbildung"
+                ],
+                "risks": [
+                  "Hohe Volatilität (ADR 4.6%, -18.4% v. Hoch)",
+                  "Frühe Bodenbildungsphase"
+                ],
+                "chartAnalysis": {
+                  "weekly1W": "Korrekturphase im Wochenchart nach Abverkauf vom Hoch (-18.4%); zentrale Nachfragezone liegt erst zwischen $96 und $100.",
+                  "daily1D": "Anfang einer Bodenbildung mit niedrigeren Hochs; noch kein bestätigter Reclaim über den fallenden 50-Tage-EMA ($111.50).",
+                  "supports": ["$100.00 (Psych. Marke)", "$96.40 (1W-Vorausbruchszone)"],
+                  "resistances": ["$111.50 (Reclaim-Trigger)", "$118.00 (Gap-Kante)"]
+                },
+                "causeCheck": "Event- & Zyklus-getrieben: HBM3E-Fantasie kollidierte mit schwächeren Standard-DRAM-Margen (Event 24.09.) und Zinsgegenwind.",
+                "entryZone": "Reclaim >$111.50",
+                "stopLevel": "$96.40",
+                "catalyst": "DRAM-Preise & HBM-Ausblick"
+              }
+            }
+          ],
+          "events": [
+            {
+              "date": "2026-09-18",
+              "time": "15:30 CET",
+              "shortLabel": "Triple Witching",
+              "title": "Triple Witching & XLK-Rebalancing",
+              "prio": "Hoch",
+              "impactType": "indirect",
+              "sourceEntity": "Derivate / XLK-Index",
+              "about": "Quartalsweiser dreifacher Verfallstag von Aktienoptionen, Indexoptionen und Index-Futures inklusive Gewichtungsanpassung im Tech-Sektor-ETF XLK.",
+              "outcome": "Institutionelle Umschichtungen sorgten für sprunghaftes Handelsvolumen: Kapital floss in KI-Netzwerkwerte wie AVGO, während nach starken Läufen in Speicherwerten (MU) Gewinne mitgenommen wurden.",
+              "cornerThought": "Index- und Options-Flows zwingen passive Fonds zu mechanischen Käufen/Verkäufen – starke Titel wie AVGO werden automatisch weiter hochgekauft, während schwächere Zykliker wie MU als Liquiditätsquelle dienen.",
+              "swings": [
+                { "ticker": "AVGO", "isFuture": false, "realized": "+5.4%", "direction": "up", "barPct": 54, "note": "Index- & Rebalancing-Zufluss" },
+                { "ticker": "MU", "isFuture": false, "realized": "-7.8%", "direction": "down", "barPct": 78, "note": "Gewinnmitnahmen vor Quartalsbericht" }
+              ]
+            },
+            {
+              "date": "2026-09-24",
+              "time": "22:05 CET",
+              "shortLabel": "MU Earnings",
+              "title": "Micron Q4-Earnings & HBM3E",
+              "prio": "Hoch",
+              "impactType": "direct",
+              "sourceEntity": "Micron (MU)",
+              "about": "Quartalszahlen von Micron Technology mit Fokus auf HBM3E-Auslieferungen für KI-Beschleuniger sowie Preis- und Margenprognose für klassisches DRAM.",
+              "outcome": "Zwar meldete Micron eine ausverkaufte HBM3E-Produktion, doch gedämpfte Margen bei Standard-DRAM-Speichern lösten einen Abverkauf aus und starteten die laufende Bodenbildungsphase.",
+              "cornerThought": "Direkter Earnings-Trigger für MU; indirekt zeigte die starke HBM3E-Nachfrage aber, dass der KI-Server-Ausbau (positiv für AVGO) intakt bleibt, nur klassische PC-/Smartphone-Speicher schwächeln.",
+              "swings": [
+                { "ticker": "MU", "isFuture": false, "realized": "-9.6%", "direction": "down", "barPct": 92, "note": "Abverkauf trotz HBM-Nachfrage" },
+                { "ticker": "XLK", "isFuture": false, "realized": "-1.5%", "direction": "down", "barPct": 24, "note": "Kurzfristige Chip-Belastung" }
+              ]
+            },
+            {
+              "date": "2026-10-29",
+              "time": "22:00 CET",
+              "shortLabel": "GOOGL Q3",
+              "title": "Alphabet Q3-Zahlen & Cloud",
+              "prio": "Hoch",
+              "impactType": "direct",
+              "sourceEntity": "Alphabet (GOOGL)",
+              "about": "Q3-Ergebnisbericht von Alphabet zu Werbeerlösen, Google-Cloud-Profitabilität und dem Investitionsbudget (CapEx) für KI-Rechenzentren.",
+              "outcome": "Google Cloud übertraf die Gewinnerwartungen deutlich und die angehobenen KI-CapEx-Pläne bestätigten hohe Bestellungen für Chip-Zulieferer wie Broadcom.",
+              "cornerThought": "Direkt für GOOGL – und um die Ecke gedacht ein direkter Auftragseingang-Indikator für AVGO, da Alphabet zu den wichtigsten Custom-TPU-Partnern von Broadcom zählt.",
+              "swings": [
+                { "ticker": "GOOGL", "isFuture": false, "realized": "+4.1%", "direction": "up", "barPct": 45, "note": "Cloud-Margen schlagen Erwartung" },
+                { "ticker": "AVGO", "isFuture": false, "realized": "+3.2%", "direction": "up", "barPct": 36, "note": "Rückenwind durch Cloud-CapEx" }
+              ]
+            },
+            {
+              "date": "2026-11-05",
+              "time": "14:30 CET",
+              "shortLabel": "US-Arbeitsmarkt",
+              "title": "US-Arbeitsmarktbericht & Renditen",
+              "prio": "Mittel",
+              "impactType": "indirect",
+              "sourceEntity": "US-Makro / BLS",
+              "about": "Veröffentlichung der monatlichen US-Beschäftigungszahlen (Non-Farm Payrolls) und Lohnentwicklung als Taktgeber für US-Staatsanleiherenditen.",
+              "outcome": "Robuste Arbeitsmarktdaten trieben die 10-jährigen Treasury-Renditen kurzzeitig nach oben, was bewertungssensitive Tech- und Speicheraktien unter Druck setzte.",
+              "cornerThought": "Starke Jobdaten verschieben Zinssenkungsfantasie nach hinten -> steigende 10J-Renditen drücken zuerst High-ADR-Zykliker (MU) und hohe Multiples.",
+              "swings": [
+                { "ticker": "GOOGL", "isFuture": false, "realized": "-2.7%", "direction": "down", "barPct": 32, "note": "Zinsbedingter Rücksetzer" },
+                { "ticker": "MU", "isFuture": false, "realized": "-5.9%", "direction": "down", "barPct": 60, "note": "Stärkerer Ausschlag wegen hoher ADR" }
+              ]
+            },
+            {
+              "date": "2026-12-03",
+              "time": "16:00 CET",
+              "shortLabel": "AI-Networking",
+              "title": "AI-Networking & Custom-Silicon-Panel",
+              "prio": "Mittel",
+              "impactType": "indirect",
+              "sourceEntity": "Cloud-Architekten / Branche",
+              "about": "Branchenkonferenz großer Cloud-Architekten zum Ausbau von Ethernet-KI-Clustern und kundenspezifischen KI-Beschleunigern (ASICs).",
+              "outcome": "Hyperscaler betonten den Bedarf an hochskalierbaren Ethernet-Switches und eigenen XPUs, was AVGO direkt in die Kaufzone nahe Jahreshoch schob.",
+              "cornerThought": "Kunden-Signale ohne eigene Unternehmensmeldung: Wenn Hyperscaler offene Ethernet-Standards statt proprietärer Netze betonen, gewinnt Broadcom Preismacht und Marktanteile.",
+              "swings": [
+                { "ticker": "AVGO", "isFuture": false, "realized": "+3.6%", "direction": "up", "barPct": 40, "note": "Ausbruch aus der Konsolidierung" }
+              ]
+            },
+            {
+              "date": "2026-12-10",
+              "time": "14:30 CET",
+              "shortLabel": "US-CPI",
+              "title": "US-Verbraucherpreise (CPI)",
+              "prio": "Hoch",
+              "impactType": "indirect",
+              "sourceEntity": "US-Makro / Inflation",
+              "about": "US-Inflationsdaten (Gesamt- und Kernrate) als letzter wichtiger Makro-Indikator vor dem Dezember-Zinsentscheid der Federal Reserve.",
+              "outcome": "Leicht zähe Kerninflation führte zu einer Rotation in bilanzstarke Mega-Caps (GOOGL), während hochvolatile Zykliker wie MU abgaben.",
+              "cornerThought": "Zähe Inflation zwingt Kapital aus spekulativen Zyklikern in Cash-starke Mega-Caps mit Preissetzungsmacht (GOOGL als Qualitäts-Hafen).",
+              "swings": [
+                { "ticker": "GOOGL", "isFuture": false, "realized": "+1.9%", "direction": "up", "barPct": 26, "note": "Umschichtung in Quality-Cashflows" },
+                { "ticker": "MU", "isFuture": false, "realized": "-3.4%", "direction": "down", "barPct": 38, "note": "Zins-Gegenwind vor Fed-Sitzung" }
+              ]
+            },
+            {
+              "date": "2026-12-11",
+              "time": "08:00 CET",
+              "shortLabel": "TSMC Umsatz",
+              "title": "TSMC Monatsumsatz & CoWoS-Check",
+              "prio": "Hoch",
+              "impactType": "indirect",
+              "sourceEntity": "TSMC (Zulieferer)",
+              "about": "Monatlicher Umsatzbericht von Taiwan Semiconductor (TSMC) inklusive Hinweisen zur Auslastung der CoWoS-Advanced-Packaging-Kapazitäten.",
+              "outcome": "Starke November-Erlöse bestätigten volle Auslastung bei KI-Wafern und Packaging – ein vorlaufender Beleg für die Auslieferungen von Broadcom und HBM-Bedarf bei Micron.",
+              "cornerThought": "Um die Ecke gedacht über den Fertiger: TSMC fertigt sowohl AVGOs Custom-ASICs als auch das Packaging, das MUs HBM3E-Speicher mit KI-Chips verbindet. Engpässe oder Rekordumsätze bei TSMC laufen den Chip-Designern 1–2 Quartale voraus.",
+              "swings": [
+                { "ticker": "AVGO", "isFuture": false, "realized": "+2.3%", "direction": "up", "barPct": 30, "note": "Bestätigung der ASIC-Fertigung" },
+                { "ticker": "MU", "isFuture": false, "realized": "+1.8%", "direction": "up", "barPct": 24, "note": "HBM-Packaging-Nachfrage stabil" }
+              ]
+            },
+            {
+              "date": "2026-12-16",
+              "time": "20:00 CET",
+              "shortLabel": "FOMC Zinsentscheid",
+              "title": "FOMC Zinsentscheid & Dot-Plot",
+              "prio": "Hoch",
+              "impactType": "indirect",
+              "sourceEntity": "Federal Reserve (FOMC)",
+              "about": "Leitzinsentscheidung der US-Notenbank Fed und Veröffentlichung der neuen Zinsprojektionen (Dot-Plot) für das Jahr 2027.",
+              "outcome": "Signalisiert der Dot-Plot weitere Zinsschritte nach unten, dürfte das Wachstums-Multiples (AVGO) und zyklische Werte (MU) anschieben; ein restriktiver Ausblick birgt Rückschlagrisiko.",
+              "cornerThought": "Entscheidend ist weniger der heutige Zinsschritt, sondern der 2027er Dot-Plot: Höhere Langfristzinsen treffen hoch bewertete Titel (AVGO KGV 29.4x) und zyklische Beta-Werte (MU) deutlich stärker als Cash-Maschinen (GOOGL).",
+              "swings": [
+                { "ticker": "AVGO", "isFuture": true, "up": "+4.8%", "down": "-4.2%", "barPct": 50, "note": "Sensibel auf 2027er Zinspfad" },
+                { "ticker": "MU", "isFuture": true, "up": "+6.5%", "down": "-6.0%", "barPct": 68, "note": "Hohe Hebelwirkung bei Zins-Relief" },
+                { "ticker": "GOOGL", "isFuture": true, "up": "+2.8%", "down": "-2.4%", "barPct": 32, "note": "Moderater Ausschlag dank Net-Cash" }
+              ]
+            },
+            {
+              "date": "2026-12-16",
+              "time": "20:30 CET",
+              "shortLabel": "Powell PK",
+              "title": "Fed-Pressekonferenz (Powell)",
+              "prio": "Hoch",
+              "impactType": "indirect",
+              "sourceEntity": "Jerome Powell / Fed",
+              "about": "Live-Pressekonferenz und Fragerunde mit Fed-Chef Jerome Powell zur Bewertung von Inflation, Arbeitsmarkt und neutralem Zinsniveau.",
+              "outcome": "Oft dreht der Markt erst im Q&A: Jede Andeutung auf eine Zinspause 2027 kann anfängliche Kursgewinne direkt wieder abverkaufen.",
+              "cornerThought": "Whipsaw-Falle vor AVGO-Zahlen: Ein hawkischer Ton in der Q&A-Runde kann kurz vor dem AVGO-Bericht am Folgetag die Risikobereitschaft im gesamten Halbleitersektor abkühlen.",
+              "swings": [
+                { "ticker": "AVGO", "isFuture": true, "up": "+3.6%", "down": "-3.8%", "barPct": 44, "note": "Intraday-Richtungswechsel im Q&A" },
+                { "ticker": "GOOGL", "isFuture": true, "up": "+2.2%", "down": "-2.0%", "barPct": 28, "note": "Reaktion auf Konjunktur-Tonlage" }
+              ]
+            },
+            {
+              "date": "2026-12-17",
+              "time": "15:30 CET",
+              "shortLabel": "Chip-Flow",
+              "title": "Chip-Flow & Block-Trades",
+              "prio": "Mittel",
+              "impactType": "indirect",
+              "sourceEntity": "Optionsmarkt / Dealer-Hedging",
+              "about": "Institutionelle Absicherungs- und Block-Order-Ströme im Halbleitersektor unmittelbar vor den Broadcom-Zahlen und dem Quartalsverfall.",
+              "outcome": "Erhöhte Intraday-Schwankungen möglich, wenn Optionshändler ihre Absicherungen (Delta-Hedging) vor dem Abendtermin anpassen.",
+              "cornerThought": "Mechanischer Effekt ohne Fundamental-News: Hohe Call-/Put-Positionierung zwingt Market Maker zum Hedging, was Intraday-Fehlausbrüche vor 22:05 CET erzeugen kann.",
+              "swings": [
+                { "ticker": "AVGO", "isFuture": true, "up": "+3.9%", "down": "-3.4%", "barPct": 42, "note": "Positionierung vor Q4-Bericht" },
+                { "ticker": "MU", "isFuture": true, "up": "+5.1%", "down": "-4.8%", "barPct": 54, "note": "Sektor-Mitbewegung im Chip-Handel" }
+              ]
+            },
+            {
+              "date": "2026-12-17",
+              "time": "22:05 CET",
+              "shortLabel": "AVGO Earnings",
+              "title": "Broadcom Q4-Earnings",
+              "prio": "Hoch",
+              "impactType": "direct",
+              "sourceEntity": "Broadcom (AVGO)",
+              "about": "Quartalsbericht von Broadcom nach US-Börsenschluss mit Fokus auf Custom-AI-Chip-Umsatz, VMware-Margen und Ausblick auf das Geschäftsjahr 2027.",
+              "outcome": "Liefert AVGO eine starke AI-Guidance über den Konsensschätzungen, ist ein Ausbruch auf neue Allzeithochs möglich; bei vorsichtigem Ausblick droht ein Rücksetzer Richtung $173.",
+              "cornerThought": "Direkter Katalysator für AVGO – und indirekter Stimmungstest für MU (KI-Server-Nachfrage) sowie GOOGL (Custom-TPU-Ausbau).",
+              "swings": [
+                { "ticker": "AVGO", "isFuture": true, "up": "+8.5%", "down": "-7.5%", "barPct": 86, "note": "Hauptkatalysator für das Setup" },
+                { "ticker": "MU", "isFuture": true, "up": "+4.2%", "down": "-3.8%", "barPct": 46, "note": "Indirektes Signal für KI-Serverbau" }
+              ]
+            },
+            {
+              "date": "2026-12-18",
+              "time": "15:30 CET",
+              "shortLabel": "Triple Witching",
+              "title": "Dezember Triple Witching / OpEx",
+              "prio": "Hoch",
+              "impactType": "indirect",
+              "sourceEntity": "Derivate / OpEx-Verfall",
+              "about": "Letzter großer quartalsweiser Verfallstag des Jahres für Aktien- und Indexderivate mit extrem hohem Handelsvolumen zur Eröffnung und Schlussauktion.",
+              "outcome": "Das Auslaufen großer Open-Interest-Positionen kann zu abrupten Kursausschlägen und Fehlausbrüchen führen – ideal für gestaffelte Tranchen statt Market-Orders.",
+              "cornerThought": "Kombination aus Post-Earnings-Repricing (AVGO) und Gamma-Unwind zum Verfall: Überzogene Intraday-Spikes können Einstiegschancen über Limit-Orders bieten.",
+              "swings": [
+                { "ticker": "AVGO", "isFuture": true, "up": "+5.5%", "down": "-5.0%", "barPct": 56, "note": "Hohes Volumen nach Earnings" },
+                { "ticker": "MU", "isFuture": true, "up": "+7.2%", "down": "-6.8%", "barPct": 74, "note": "Starke OpEx-Tagesspanne" },
+                { "ticker": "GOOGL", "isFuture": true, "up": "+3.2%", "down": "-2.9%", "barPct": 35, "note": "Index-Schlussauktions-Flows" }
+              ]
+            },
+            {
+              "date": "2026-12-23",
+              "time": "14:30 CET",
+              "shortLabel": "US-PCE Kernrate",
+              "title": "US-PCE Kerninflationsrate",
+              "prio": "Mittel",
+              "impactType": "indirect",
+              "sourceEntity": "US-Makro / BEA",
+              "about": "Bevorzugtes Inflationsmaß der US-Notenbank (Core PCE) samt Konsumausgaben kurz vor den Weihnachtsfeiertagen.",
+              "outcome": "Durch dünnere Feiertags-Liquidität können Überraschungen bei den Inflationsdaten überproportional starke Bewegungen im dünnen Orderbuch auslösen.",
+              "cornerThought": "Dünnes Vorweihnachts-Orderbuch verstärkt Zinsreaktionen: Selbst kleine Abweichungen vom Konsens erzeugen bei High-ADR-Werten (MU) überproportionale Ausschläge.",
+              "swings": [
+                { "ticker": "AVGO", "isFuture": true, "up": "+3.4%", "down": "-3.1%", "barPct": 38, "note": "Feiertags-Liquidität" },
+                { "ticker": "MU", "isFuture": true, "up": "+4.8%", "down": "-4.5%", "barPct": 50, "note": "Erhöhte Ausschläge bei wenig Volumen" }
+              ]
+            },
+            {
+              "date": "2026-12-30",
+              "time": "15:30 CET",
+              "shortLabel": "Jahresend-Flows",
+              "title": "Jahresend-Flows & Rebalancing",
+              "prio": "Mittel",
+              "impactType": "indirect",
+              "sourceEntity": "Fonds / Tax-Loss & Window Dressing",
+              "about": "Steuerlich motivierte Jahresendverkäufe (Tax-Loss-Selling) bei Verliereraktien und Portfolio-Aufhübschung (Window Dressing) bei Jahresgewinnern.",
+              "outcome": "Gewinner wie AVGO und GOOGL erhalten oft späte Zuflüsse, während Nachzügler wie MU erst ab Januar von nachlassendem Steuerverkaufsdruck profitieren.",
+              "cornerThought": "Saisonaler Mechanismus: Schwache Titel (MU, -18.4% v. Hoch) werden vor dem 31.12. oft aus Steuergründen abgeladen – der Rebound startet häufig erst in der ersten Januarwoche.",
+              "swings": [
+                { "ticker": "AVGO", "isFuture": true, "up": "+2.9%", "down": "-2.2%", "barPct": 32, "note": "Window-Dressing-Nachfrage" },
+                { "ticker": "MU", "isFuture": true, "up": "+3.5%", "down": "-4.9%", "barPct": 48, "note": "Möglicher Steuerverkaufsdruck" }
+              ]
+            },
+            {
+              "date": "2027-01-09",
+              "time": "18:00 CET",
+              "shortLabel": "CES Keynote",
+              "title": "CES — Edge-AI & Chips",
+              "prio": "Mittel",
+              "impactType": "indirect",
+              "sourceEntity": "NVDA / AMD / Hardware-Partner",
+              "about": "Technologiemesse CES in Las Vegas mit Keynotes zu neuen KI-Chip-Generationen, Rechenzentrums-Bandbreite und On-Device-AI.",
+              "outcome": "Neue Produkt-Roadmaps und Partner-Ankündigungen können frische Impulse für KI-Netzwerke (AVGO) und KI-Plattformen (GOOGL) liefern.",
+              "cornerThought": "Wettbewerber- & Ökosystem-Read-Through: Höhere Speicherbandbreiten und neue AI-Server-Racks auf der CES sind ein indirekter Bedarfstreiber für Ethernet-Switches (AVGO) und HBM (MU).",
+              "swings": [
+                { "ticker": "AVGO", "isFuture": true, "up": "+4.0%", "down": "-3.5%", "barPct": 42, "note": "Impuls durch Infrastruktur-Roadmaps" },
+                { "ticker": "GOOGL", "isFuture": true, "up": "+3.0%", "down": "-2.5%", "barPct": 32, "note": "KI-Ökosystem-News" }
+              ]
+            },
+            {
+              "date": "2027-01-27",
+              "time": "22:05 CET",
+              "shortLabel": "MSFT/META CapEx",
+              "title": "Microsoft & Meta Q4-CapEx-Signal",
+              "prio": "Hoch",
+              "impactType": "indirect",
+              "sourceEntity": "Microsoft / Meta (Hyperscaler-Kunden)",
+              "about": "Quartalsberichte der größten KI-Kunden Microsoft und Meta mit Fokus auf deren Investitionsbudgets (CapEx) für Rechenzentren 2027.",
+              "outcome": "Bestätigen oder erhöhen beide Hyperscaler ihre KI-Ausgaben, springen Zulieferer wie Broadcom und Speicherwerte wie Micron oft stärker als die Kunden selbst.",
+              "cornerThought": "Klassischer „Schaufelverkäufer“-Effekt um die Ecke gedacht: CapEx-Ausgaben von MSFT/META sind direktes Umsatzpotenzial für AVGO (Netzwerk/ASICs) und Drucktest für GOOGLs eigene Cloud-Investitionen.",
+              "swings": [
+                { "ticker": "AVGO", "isFuture": true, "up": "+6.2%", "down": "-5.5%", "barPct": 64, "note": "Direkter Hyperscaler-CapEx-Hebel" },
+                { "ticker": "GOOGL", "isFuture": true, "up": "+4.1%", "down": "-3.8%", "barPct": 44, "note": "Cloud- & CapEx-Vergleich" },
+                { "ticker": "MU", "isFuture": true, "up": "+5.4%", "down": "-4.8%", "barPct": 56, "note": "Server-Memory-Nachfrage-Signal" }
+              ]
+            },
+            {
+              "date": "2027-01-29",
+              "time": "14:30 CET",
+              "shortLabel": "Mega-Cap Q4",
+              "title": "Mega-Cap & Cloud Q4-Earnings",
+              "prio": "Hoch",
+              "impactType": "indirect",
+              "sourceEntity": "Cloud-Sektor / Peers",
+              "about": "Fortsetzung der Q4-Berichtssaison der großen US-Cloud-Konzerne mit Fokus auf Cloud-Wachstumsraten und KI-Monetarisierung.",
+              "outcome": "Steigen die Cloud-Margen und Auftragsbestände weiter an, profitieren Plattformen wie GOOGL und Infrastruktur-Partner wie AVGO im Gleichschritt.",
+              "cornerThought": "Peer-Group-Vorlauf für Alphabet: Starke Cloud-Zahlen bei Wettbewerbern setzen die Messlatte für GOOGL am 04.02., nehmen aber das Risiko einer Branchen-Abkühlung vom Tisch.",
+              "swings": [
+                { "ticker": "GOOGL", "isFuture": true, "up": "+6.5%", "down": "-6.0%", "barPct": 68, "note": "Cloud-Wachstum im Fokus" },
+                { "ticker": "AVGO", "isFuture": true, "up": "+7.0%", "down": "-6.5%", "barPct": 72, "note": "Direkter CapEx-Hebel" }
+              ]
+            },
+            {
+              "date": "2027-02-04",
+              "time": "22:00 CET",
+              "shortLabel": "GOOGL Q4",
+              "title": "Alphabet Q4-Zahlen",
+              "prio": "Hoch",
+              "impactType": "direct",
+              "sourceEntity": "Alphabet (GOOGL)",
+              "about": "Jahresabschlussbericht von Alphabet zu Suchmaschinen-Werbung, YouTube, Google-Cloud-Margen und KI-Monetarisierung.",
+              "outcome": "Starke Cloud-Margen und stabile Sucherlöse würden das moderate KGV (21.8x) stützen und einen Ausbruch über die Einstiegszone einleiten.",
+              "cornerThought": "Direkter Termin für GOOGL; ein erneuter Anstieg des Google-CapEx für eigene TPUs wirkt zudem als Nachlauf-Katalysator für Broadcom.",
+              "swings": [
+                { "ticker": "GOOGL", "isFuture": true, "up": "+5.8%", "down": "-5.2%", "barPct": 60, "note": "Quartals- & Jahresausblick" }
+              ]
+            },
+            {
+              "date": "2027-02-26",
+              "time": "15:30 CET",
+              "shortLabel": "Memory & Infra",
+              "title": "Speicher- & Infrastruktur-Check",
+              "prio": "Mittel",
+              "impactType": "indirect",
+              "sourceEntity": "SK Hynix / Samsung / DRAM-Spot",
+              "about": "Branchen-Update zu DRAM-/NAND-Lagerbeständen, HBM-Vertragspreisen und Server-Auslastung zur Mitte des ersten Quartals.",
+              "outcome": "Entscheidender Meilenstein für Micron (MU): Drehen die Spotpreise nach oben, bestätigt das den Abschluss der Bodenbildung.",
+              "cornerThought": "Wettbewerber- & Spotmarkt-Signal: Da SK Hynix und Samsung den globalen DRAM-Markt dominieren, dreht MU bei steigenden Vertragspreisen oft schon Wochen vor den eigenen Zahlen.",
+              "swings": [
+                { "ticker": "MU", "isFuture": true, "up": "+8.5%", "down": "-8.0%", "barPct": 86, "note": "Trendwende-Test im Speicherzyklus" },
+                { "ticker": "AVGO", "isFuture": true, "up": "+5.0%", "down": "-4.5%", "barPct": 52, "note": "Nachfrage-Check Rechenzentren" }
+              ]
+            },
+            {
+              "date": "2027-03-19",
+              "time": "15:30 CET",
+              "shortLabel": "Triple Witching",
+              "title": "März Triple Witching / Q1-OpEx",
+              "prio": "Hoch",
+              "impactType": "indirect",
+              "sourceEntity": "Derivate / Q1-OpEx",
+              "about": "Erster quartalsweiser großer Verfallstag 2027 inklusive Quartals-Rebalancing institutioneller Fonds.",
+              "outcome": "Erhöhte Volatilität und hohe Umsätze zum Quartalsende mit möglichen Trendbeschleunigungen in führenden Tech-Titeln.",
+              "cornerThought": "Quartalsende + OpEx erzeugt oft Trendfortsetzungen bei Q1-Gewinnern und scharfe Reversals an runden Options-Strikes.",
+              "swings": [
+                { "ticker": "AVGO", "isFuture": true, "up": "+6.5%", "down": "-6.0%", "barPct": 68, "note": "Q1-OpEx-Bewegung" },
+                { "ticker": "MU", "isFuture": true, "up": "+9.0%", "down": "-8.5%", "barPct": 90, "note": "Hohe Quartalsverfalls-Spanne" },
+                { "ticker": "GOOGL", "isFuture": true, "up": "+3.8%", "down": "-3.5%", "barPct": 40, "note": "Index-Rebalancing" }
+              ]
+            }
+          ]
+        },
+        "finance": {
+          "badge": "FINANCE",
+          "etfTicker": "XLF",
+          "etfUrl": "https://www.tradingview.com/symbols/AMEX-XLF/",
+          "headline": "Finance",
+          "subtitle": "Investment Banking & Brokerage",
+          "weather": {
+            "state": "sunny",
+            "icon": "☀️",
+            "label": "Sonnenschein",
+            "detail": "Steile Zinskurve · Ruhige ADR 2.2%"
+          },
+          "summary": "Steilere Zinsstruktur, anziehendes Deal-Making bei Investmentbanken und stabile Handelsaktivität bei automatisierten Brokern.",
+          "sectorAnalysis": {
+            "badge": "XLF · Banken & Broker",
+            "relativeStrength": "XLF sehr stabil nahe Jahreshoch (-2.1% bei GS). Investmentbanken profitieren von steilerer Zinskurve und M&A-Fantasie; Broker konsolidieren geordnet.",
+            "typicalSwings": "Ø Sektor-ADR 2.2% – deutlich ruhiger als Tech. Größere Ausschläge (±3% bis ±5%) entstehen primär bei FOMC, Banken-Earnings und Verfallstagen.",
+            "drivers": [
+              "Steilere US-Zinskurve (2s10s)",
+              "M&A- & IPO-Pipeline 2027",
+              "Handels- & Optionsvolumen (DARTs)",
+              "Kreditspreads & Kapitalregeln"
+            ]
+          },
+          "sectorAvgPe": 18.9,
+          "cobaltStatVal": "-3.7% v. Hoch",
+          "cobaltStatLbl": "2.2% Ø ADR",
+          "scoreVal": "90.0 / 100",
+          "scoreTag": "CAPITAL STRENGTH",
+          "scoreSub": "ROE & CET1",
+          "peVal": "18.9x",
+          "peTag": "SEKTOR-Ø",
+          "peSub": "14.6x – 23.1x",
+          "gaugePct": 90,
+          "gaugeCaption": "Qualitätsindex",
+          "setupTitle": "1 Kaufbereit · GS",
+          "setupMeta": "2 / 2 in Watchlist-Zone",
+          "setupPct": 100,
+          "equities": [
+            {
+              "ticker": "GS",
+              "isin": "US38141G1040",
+              "tvUrl": "https://www.tradingview.com/symbols/NYSE-GS/",
+              "monogram": "GS",
+              "name": "Goldman Sachs Group",
+              "subsector": "Investment Banking, Trading & Wealth Management",
+              "marketCap": "$186B",
+              "price": "$588.40",
+              "change24h": "+1.12%",
+              "fromHigh": "-2.1%",
+              "adr": "1.9%",
+              "pe": "14.6",
+              "fundScore": 88,
+              "chartPhase": "Ende Bodenbildung",
+              "signal": "Kaufbereit",
+              "signalType": "ready",
+              "risk": "Niedrig",
+              "riskType": "low",
+              "details": {
+                "businessModel": "M&A, Emissionen, institutionelles Trading & Wealth Management.",
+                "fundamentalStrength": "Starke CET1-Kapitalquote, steigende ROE und schlankeres Profil.",
+                "fundKpis": [
+                  { "label": "CET1", "value": "~14.8%" },
+                  { "label": "Fwd KGV", "value": "14.6x" },
+                  { "label": "v. Hoch", "value": "-2.1%" }
+                ],
+                "opportunities": [
+                  "KGV 14.6x unter Sektor-Ø (18.9x)",
+                  "Nahe Hoch (-2.1%) bei ruhiger ADR (1.9%)"
+                ],
+                "risks": [
+                  "IPO-/M&A-Verzögerungen oder Spread-Ausweitung",
+                  "Kapitalregeln (Basel III)"
+                ],
+                "chartAnalysis": {
+                  "weekly1W": "Klarer übergeordneter Aufwärtstrend; stetige Serie höherer Tiefs über $550–$565 mit Ausbruchsdruck nahe Allzeithoch.",
+                  "daily1D": "Enge Seitwärtskonsolidierung direkt unter $590 bei niedriger ADR (1.9%) – typisches Ende einer Bodenbildung vor Ausbruch.",
+                  "supports": ["$580.00 (EMA20 / Basis)", "$564.50 (1W-Swing-Tief)"],
+                  "resistances": ["$592.00 (Ausbruchsmarke)", "$605.00 (Projektionsziel)"]
+                },
+                "causeCheck": "Fundamental & Makro im Einklang: Steilere Zinskurve und volle M&A-Pipeline stützen den Kurs ohne Event-Überhitzung.",
+                "entryZone": "$582.00 – $590.00",
+                "stopLevel": "$564.50",
+                "catalyst": "M&A-Pipeline & Kapitalmärkte"
+              }
+            },
+            {
+              "ticker": "IBKR",
+              "isin": "US45841N1072",
+              "tvUrl": "https://www.tradingview.com/symbols/NASDAQ-IBKR/",
+              "monogram": "IB",
+              "name": "Interactive Brokers",
+              "subsector": "Electronic Brokerage & Clearing",
+              "marketCap": "$76B",
+              "price": "$178.90",
+              "change24h": "-0.45%",
+              "fromHigh": "-5.3%",
+              "adr": "2.4%",
+              "pe": "23.1",
+              "fundScore": 92,
+              "chartPhase": "Mitte Bodenbildung",
+              "signal": "Beobachten",
+              "signalType": "watch",
+              "risk": "Mittel",
+              "riskType": "medium",
+              "details": {
+                "businessModel": "Automatisierter globaler Broker für Trader und Institutionelle.",
+                "fundamentalStrength": "Hohe Vorsteuermarge (>70%) und starkes Kontowachstum.",
+                "fundKpis": [
+                  { "label": "Pretax", "value": "~72%" },
+                  { "label": "Konten YoY", "value": "+28%" },
+                  { "label": "Score", "value": "92/100" }
+                ],
+                "opportunities": [
+                  "Kontowachstum & Marktanteile",
+                  "Pullback (-5.3% v. Hoch)"
+                ],
+                "risks": [
+                  "Zinssenkungen auf Kundenguthaben",
+                  "KGV 23.1x über Sektor-Ø (18.9x)"
+                ],
+                "chartAnalysis": {
+                  "weekly1W": "Starker langfristiger Aufwärtstrend; gesunder Rücksetzer in die mittelfristige Unterstützungszone um $172–$176.",
+                  "daily1D": "Mitte der Bodenbildung bei ruhiger Volatilität; Abwarten auf Bestätigung oberhalb der lokalen Abwärtstrendlinie.",
+                  "supports": ["$173.50 (EMA50 / Einstiegszone)", "$166.00 (1W-Struktur-Tief)"],
+                  "resistances": ["$183.00 (Zwischenhoch)", "$188.90 (Jahreshoch)"]
+                },
+                "causeCheck": "Zusammenspiel: Starkes Kontenwachstum (+28% YoY, Fundament) steht vor dem FOMC-Zinspfad-Check (Event) für die Nettozinserträge.",
+                "entryZone": "$173.50 – $176.50",
+                "stopLevel": "$166.00",
+                "catalyst": "Monatliche DARTs-KPIs"
+              }
+            }
+          ],
+          "events": [
+            {
+              "date": "2026-09-18",
+              "time": "15:30 CET",
+              "shortLabel": "Triple Witching",
+              "title": "Triple Witching & Zinskurve",
+              "prio": "Hoch",
+              "impactType": "indirect",
+              "sourceEntity": "Derivate / US-Zinskurve",
+              "about": "Quartalsweiser Verfallstag von Index- und Aktienoptionen kombiniert mit einer Versteilerung der US-Zinsstrukturkurve.",
+              "outcome": "Steilere Zinskurven stärkten die Ertragsaussichten im Investmentbanking (GS), während Zinssenkungsfantasie bei Brokern (IBKR) leichte Gewinnmitnahmen auslöste.",
+              "cornerThought": "Gegenläufiger Zinseffekt im selben Sektor: Steilere Kurven helfen Deal-Makern (GS), während sinkende Kurzfristzinsen die Zinserträge auf Kundenguthaben bei Brokern (IBKR) drücken.",
+              "swings": [
+                { "ticker": "GS", "isFuture": false, "realized": "+3.9%", "direction": "up", "barPct": 44, "note": "Rückenwind durch steilere Kurve" },
+                { "ticker": "IBKR", "isFuture": false, "realized": "-2.2%", "direction": "down", "barPct": 28, "note": "Zins-Sensitivität auf Cash-Salden" }
+              ]
+            },
+            {
+              "date": "2026-10-15",
+              "time": "13:00 CET",
+              "shortLabel": "Großbanken Q3",
+              "title": "Großbanken Q3-Earnings & M&A",
+              "prio": "Hoch",
+              "impactType": "direct",
+              "sourceEntity": "Goldman Sachs (GS) & Peers",
+              "about": "Q3-Quartalszahlen der großen US-Investmentbanken mit Fokus auf M&A-Beratungsgebühren, Anleiheemissionen und Eigenkapitalrendite (ROE).",
+              "outcome": "Goldman Sachs meldete einen deutlichen Sprung bei den Investmentbanking-Gebühren und hob den Ausblick für die Deal-Pipeline an.",
+              "cornerThought": "Direkter Zahlen-Impuls für GS; steigende IPO- und M&A-Aktivität signalisiert zudem höhere institutionelle Marktaktivität (positiv für IBKR-Clearing).",
+              "swings": [
+                { "ticker": "GS", "isFuture": false, "realized": "+4.6%", "direction": "up", "barPct": 52, "note": "Starker M&A- und Trading-Beat" },
+                { "ticker": "XLF", "isFuture": false, "realized": "+1.8%", "direction": "up", "barPct": 24, "note": "Breite Sektor-Unterstützung" }
+              ]
+            },
+            {
+              "date": "2026-11-17",
+              "time": "15:30 CET",
+              "shortLabel": "DARTs-Volumen",
+              "title": "Handelsvolumen & DARTs-Aktivität",
+              "prio": "Mittel",
+              "impactType": "indirect",
+              "sourceEntity": "US-Börsen / Optionsmarkt",
+              "about": "Anstieg der täglichen Kunden-Trades (Daily Average Revenue Trades) und Optionsumsätze an den US-Börsen.",
+              "outcome": "Höhere Handelsaktivität internationaler Privatanleger trieb die Provisionserlöse von Interactive Brokers nach oben.",
+              "cornerThought": "Volatilität in anderen Sektoren (z. B. Tech-Schwankungen) erhöht die Handelsumsätze an den Börsen – davon profitiert IBKR als Infrastruktur-Broker unabhängig von der Marktrichtung.",
+              "swings": [
+                { "ticker": "IBKR", "isFuture": false, "realized": "+3.7%", "direction": "up", "barPct": 42, "note": "Hohe Order- & Optionsumsätze" },
+                { "ticker": "GS", "isFuture": false, "realized": "-1.6%", "direction": "down", "barPct": 22, "note": "Ruhige Konsolidierung" }
+              ]
+            },
+            {
+              "date": "2026-12-02",
+              "time": "14:00 CET",
+              "shortLabel": "IBKR Nov-KPIs",
+              "title": "Interactive Brokers Nov-KPIs",
+              "prio": "Hoch",
+              "impactType": "direct",
+              "sourceEntity": "Interactive Brokers (IBKR)",
+              "about": "Monatlicher Kennzahlenbericht von IBKR zu aktiven Kundenkonten (+28% YoY), Kundenguthaben und Margin-Kreditvolumen.",
+              "outcome": "Das ungebrochene Neukundenwachstum und steigende Margin-Salden kompensierten Zinssorgen und stützten den Kurs.",
+              "cornerThought": "Direkter monatlicher Transparenz-Check: Solange Konten und Margin-Salden zweistellig wachsen, federt das Volumen eventuelle Zinssenkungen bei der Fed ab.",
+              "swings": [
+                { "ticker": "IBKR", "isFuture": false, "realized": "+2.8%", "direction": "up", "barPct": 34, "note": "Starkes Konten- & Margin-Plus" }
+              ]
+            },
+            {
+              "date": "2026-12-09",
+              "time": "16:30 CET",
+              "shortLabel": "Financial Conf.",
+              "title": "Financial Services Conference",
+              "prio": "Hoch",
+              "impactType": "direct",
+              "sourceEntity": "GS Management / Branche",
+              "about": "US-Finanzkonferenz mit Zwischen-Updates der Bankvorstände zu den Q4-Handelserträgen und dem IPO-Kalender für 2027.",
+              "outcome": "Das Management von Goldman Sachs bestätigte eine volle Emissions-Pipeline für Q1 2027 und schob GS direkt in die Kaufzone.",
+              "cornerThought": "Vorlauf auf die Januar-Zahlen: Zwischen-Updates der Bankvorstände nehmen oft die Überraschung aus den Q4-Handelserlösen vorweg.",
+              "swings": [
+                { "ticker": "GS", "isFuture": false, "realized": "+2.4%", "direction": "up", "barPct": 30, "note": "Positives Q4-Trading-Update" },
+                { "ticker": "XLF", "isFuture": false, "realized": "+1.1%", "direction": "up", "barPct": 18, "note": "Sektor-Rückenwind" }
+              ]
+            },
+            {
+              "date": "2026-12-11",
+              "time": "14:30 CET",
+              "shortLabel": "SCHW Monats-KPIs",
+              "title": "Charles Schwab (SCHW) Monatsdaten",
+              "prio": "Mittel",
+              "impactType": "indirect",
+              "sourceEntity": "Charles Schwab (Wettbewerber)",
+              "about": "Monatsbericht des US-Wettbewerbers Charles Schwab zu Netto-Neugeldern, Cash-Sorting-Verhalten und Retail-Handelsaktivität.",
+              "outcome": "Stabile Retail-Guthaben und steigende Margin-Nutzung bei Schwab bestätigten den positiven Branchen-Trend für elektronische Broker.",
+              "cornerThought": "Um die Ecke gedacht über den Wettbewerber: SCHW liefert einen Branchen-Check zur Risikobereitschaft der US-Privatanleger und zum Abfluss von unverzinsten Cash-Beständen – direkt relevant für IBKR.",
+              "swings": [
+                { "ticker": "IBKR", "isFuture": false, "realized": "+1.4%", "direction": "up", "barPct": 22, "note": "Positiver Peer-Read-Through" }
+              ]
+            },
+            {
+              "date": "2026-12-16",
+              "time": "20:00 CET",
+              "shortLabel": "FOMC Zinsentscheid",
+              "title": "FOMC Zinsentscheid & Dot-Plot",
+              "prio": "Hoch",
+              "impactType": "indirect",
+              "sourceEntity": "Federal Reserve (FOMC)",
+              "about": "Leitzinsentscheidung der US-Notenbank Fed und Zinsprojektionen für 2027 mit direkter Wirkung auf Zinskurve und Nettozinserträge.",
+              "outcome": "Ein moderater Zinssenkungspfad stützt das M&A-Umfeld für GS; fallen die Zinssenkungen aggressiver aus als erwartet, geraten die Zinsmargen von IBKR kurzfristig unter Druck.",
+              "cornerThought": "Zwei gegenläufige Hebel im selben Sektor: GS profitiert von günstigerer Unternehmensfinanzierung (mehr M&A/IPOs), während IBKR bei zu schnellen Zinssenkungen Nettozinserträge verliert.",
+              "swings": [
+                { "ticker": "GS", "isFuture": true, "up": "+3.2%", "down": "-2.6%", "barPct": 38, "note": "Profitiert von steiler Zinskurve" },
+                { "ticker": "IBKR", "isFuture": true, "up": "+2.8%", "down": "-3.6%", "barPct": 42, "note": "Reagiert auf 2027er Zinsniveau" }
+              ]
+            },
+            {
+              "date": "2026-12-16",
+              "time": "20:30 CET",
+              "shortLabel": "Powell PK",
+              "title": "Fed-Pressekonferenz (Powell)",
+              "prio": "Hoch",
+              "impactType": "indirect",
+              "sourceEntity": "Jerome Powell / Fed",
+              "about": "Einordnung der Konjunktur- und Bankenstabilität durch Fed-Chef Jerome Powell im Anschluss an den Zinsentscheid.",
+              "outcome": "Signale für ein stabiles US-Wachstum ohne Rezession („Soft Landing“) sind der beste Treibstoff für Investmentbanken und Kapitalmärkte.",
+              "cornerThought": "Konjunktur-Tonlage ist für Banken wichtiger als 25 Basispunkte: Warnt Powell vor Kreditrisiken, weiten sich Credit-Spreads aus und bremsen das Emissionsgeschäft von GS.",
+              "swings": [
+                { "ticker": "GS", "isFuture": true, "up": "+2.4%", "down": "-2.2%", "barPct": 30, "note": "Soft-Landing-Bestätigung" },
+                { "ticker": "IBKR", "isFuture": true, "up": "+2.6%", "down": "-3.0%", "barPct": 34, "note": "Intraday-Zinsanpassung" }
+              ]
+            },
+            {
+              "date": "2026-12-18",
+              "time": "15:30 CET",
+              "shortLabel": "Triple Witching",
+              "title": "Dezember Triple Witching / OpEx",
+              "prio": "Hoch",
+              "impactType": "indirect",
+              "sourceEntity": "Derivate / OpEx-Verfall",
+              "about": "Quartalsweiser Verfall von Futures und Optionen mit erhöhten Handelsvolumina an den US-Terminbörsen.",
+              "outcome": "Steigende Derivate-Umsätze zum Verfallstag spielen elektronischen Brokern wie IBKR in die Karten und sorgen für breitere Intraday-Spannen.",
+              "cornerThought": "Rekord-Optionsvolumen zum Jahresverfall bedeutet direkte Provisions-Einnahmen für IBKR, unabhängig davon, ob der Gesamtmarkt steigt oder fällt.",
+              "swings": [
+                { "ticker": "GS", "isFuture": true, "up": "+3.1%", "down": "-2.8%", "barPct": 35, "note": "Institutionelles OpEx-Volumen" },
+                { "ticker": "IBKR", "isFuture": true, "up": "+4.4%", "down": "-4.0%", "barPct": 48, "note": "Hohe Options- & Futures-Aktivität" }
+              ]
+            },
+            {
+              "date": "2026-12-22",
+              "time": "14:30 CET",
+              "shortLabel": "US-BIP",
+              "title": "US-BIP-Revision & Spreads",
+              "prio": "Mittel",
+              "impactType": "indirect",
+              "sourceEntity": "US-Makro / Kreditmarkt",
+              "about": "Finale Veröffentlichung des US-Bruttoinlandsprodukts für Q3 sowie Entwicklung der Unternehmensanleihe-Spreads.",
+              "outcome": "Solide Wachstumsdaten halten Kreditausfälle niedrig und sichern das ruhige Marktumfeld für Finanztitel ab.",
+              "cornerThought": "Niedrige High-Yield-Spreads halten das Fenster für Unternehmensanleihen und Übernahmen offen – stiller Rückenwind für GS.",
+              "swings": [
+                { "ticker": "GS", "isFuture": true, "up": "+2.1%", "down": "-1.9%", "barPct": 26, "note": "Kredit- & Emissionsklima" },
+                { "ticker": "IBKR", "isFuture": true, "up": "+1.8%", "down": "-1.7%", "barPct": 22, "note": "Geringe Feiertags-Schwankung" }
+              ]
+            },
+            {
+              "date": "2026-12-30",
+              "time": "15:30 CET",
+              "shortLabel": "Jahresultimo",
+              "title": "Jahresend-Rebalancing",
+              "prio": "Mittel",
+              "impactType": "indirect",
+              "sourceEntity": "Fonds / Sektor-Rotation",
+              "about": "Portfolio-Anpassungen institutioneller Anleger zwischen Wachstumswerten und günstig bewerteten Finanztiteln zum Jahreswechsel.",
+              "outcome": "Die günstige Bewertung von Goldman Sachs (KGV 14.6x) bietet Unterstützung auf der Unterseite vor den Januar-Zahlen.",
+              "cornerThought": "Pensionskassen und Multi-Asset-Fonds schichten nach starken Tech-Jahren oft mechanisch in günstigere Value-/Finanzwerte (GS) um.",
+              "swings": [
+                { "ticker": "GS", "isFuture": true, "up": "+2.3%", "down": "-1.8%", "barPct": 28, "note": "Value-Allokation zum Jahresende" },
+                { "ticker": "IBKR", "isFuture": true, "up": "+2.5%", "down": "-2.3%", "barPct": 30, "note": "Positionierung vor Q4-Bericht" }
+              ]
+            },
+            {
+              "date": "2027-01-14",
+              "time": "13:00 CET",
+              "shortLabel": "JPM & Citi Q4",
+              "title": "JPMorgan & Citi Q4-Auftakt",
+              "prio": "Hoch",
+              "impactType": "indirect",
+              "sourceEntity": "JPMorgan / Citigroup (Wettbewerber)",
+              "about": "Auftakt der US-Banken-Berichtssaison durch JPMorgan Chase und Citigroup einen Tag vor Goldman Sachs.",
+              "outcome": "Melden JPM und Citi starke FICC-/Equity-Trading-Erträge und anziehende M&A-Gebühren, preist der Markt dies oft sofort bei GS ein.",
+              "cornerThought": "Um die Ecke gedacht über den Branchenführer: JPMorgan setzt die Erwartungshaltung für Investmentbanking-Gebühren und Kreditrückstellungen – ein starker JPM-Beat kann GS schon am Vortag Richtung Ausbruch ziehen.",
+              "swings": [
+                { "ticker": "GS", "isFuture": true, "up": "+3.6%", "down": "-3.2%", "barPct": 42, "note": "Direkter Peer-Vorlauf vor eigenen Zahlen" },
+                { "ticker": "XLF", "isFuture": true, "up": "+2.0%", "down": "-1.8%", "barPct": 25, "note": "Sektor-Taktgeber" }
+              ]
+            },
+            {
+              "date": "2027-01-15",
+              "time": "13:00 CET",
+              "shortLabel": "Banken Q4",
+              "title": "US-Investmentbanken Q4 (GS)",
+              "prio": "Hoch",
+              "impactType": "direct",
+              "sourceEntity": "Goldman Sachs (GS)",
+              "about": "Jahresabschlusszahlen von Goldman Sachs inklusive Ausblick auf M&A-Gebühren, Aktienrückkäufe und Eigenkapitalrendite 2027.",
+              "outcome": "Bestätigt GS die anziehende IPO- und Fusionswelle für 2027, ist der nächste Aufwärtsimpuls über die $590-Marke wahrscheinlich.",
+              "cornerThought": "Direkter Haupttermin für GS; starke Kapitalmarkt-Prognosen stützen zudem die Risikobereitschaft bei institutionellen IBKR-Kunden.",
+              "swings": [
+                { "ticker": "GS", "isFuture": true, "up": "+4.8%", "down": "-4.2%", "barPct": 54, "note": "Wichtigster Quartalstermin" }
+              ]
+            },
+            {
+              "date": "2027-01-21",
+              "time": "22:05 CET",
+              "shortLabel": "IBKR Q4",
+              "title": "Interactive Brokers Q4",
+              "prio": "Mittel",
+              "impactType": "direct",
+              "sourceEntity": "Interactive Brokers (IBKR)",
+              "about": "Q4-Ergebnisbericht von Interactive Brokers zu Vorsteuermarge (>70%), Nettozinserträgen und internationaler Kontoeröffnung.",
+              "outcome": "Starke Provisionszuwächse können sinkende Zinserträge ausgleichen und den Pullback bei IBKR beenden.",
+              "cornerThought": "Direkter Check, ob das Wachstum bei aktiven Konten (+28% YoY) die Zinssensitivität auf Kundenguthaben überkompensiert.",
+              "swings": [
+                { "ticker": "IBKR", "isFuture": true, "up": "+5.5%", "down": "-5.0%", "barPct": 60, "note": "Earnings-Reaktion" }
+              ]
+            },
+            {
+              "date": "2027-02-18",
+              "time": "14:30 CET",
+              "shortLabel": "Zins & Spreads",
+              "title": "Zinspfad & Kreditspreads",
+              "prio": "Mittel",
+              "impactType": "indirect",
+              "sourceEntity": "US-Anleihemarkt / Fed-Protokoll",
+              "about": "Zwischenbilanz zur Zinsstrukturkurve und Kreditvergabe zur Mitte des ersten Quartals.",
+              "outcome": "Zeigt, ob sich die Nettozinsmargen stabilisieren und das Emissionsgeschäft im Frühjahr weiter anzieht.",
+              "cornerThought": "Reale Kreditnachfrage und 2s10s-Steilheit entscheiden, ob der Finanzsektor seine Outperformance ins Frühjahr hinein hält.",
+              "swings": [
+                { "ticker": "GS", "isFuture": true, "up": "+3.2%", "down": "-3.0%", "barPct": 36, "note": "Emissions- & Spread-Check" },
+                { "ticker": "IBKR", "isFuture": true, "up": "+3.8%", "down": "-4.2%", "barPct": 44, "note": "Zins- & Margin-Check" }
+              ]
+            },
+            {
+              "date": "2027-03-19",
+              "time": "15:30 CET",
+              "shortLabel": "Triple Witching",
+              "title": "März Triple Witching / Q1-OpEx",
+              "prio": "Hoch",
+              "impactType": "indirect",
+              "sourceEntity": "Derivate / Q1-OpEx",
+              "about": "Quartalsweiser großer Verfallstag für Optionen und Futures zum Abschluss des ersten Quartals 2027.",
+              "outcome": "Hohe Handelsvolumina zum Quartalsende mit erweiterten Tagesschwankungen in beiden Finanztiteln.",
+              "cornerThought": "Hohe Derivate-Umsätze zum Quartalsverfall liefern IBKR zusätzliche Provisionserlöse und testen bei GS institutionelle Positionierungen.",
+              "swings": [
+                { "ticker": "GS", "isFuture": true, "up": "+4.2%", "down": "-3.8%", "barPct": 46, "note": "Q1-OpEx-Spanne" },
+                { "ticker": "IBKR", "isFuture": true, "up": "+5.4%", "down": "-5.0%", "barPct": 58, "note": "Hohes Options-Volumen zum Verfall" }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  </script>
+
+  <script>
+    (function () {
+      const dataEl = document.getElementById('cockpitData');
+      const labelEl = document.getElementById('htmlLabels');
+      const dataRoot = dataEl ? JSON.parse(dataEl.textContent) : null;
+      const labels = labelEl ? JSON.parse(labelEl.textContent) : {};
+      if (!dataRoot || !dataRoot.sectors) return;
+
+      const SEMI_ARC_LEN = 144.51;
+      const MINI_PIE_LEN = 100.53;
+      const TODAY_ISO = (dataRoot.meta && dataRoot.meta.todayIso) || new Date().toISOString().slice(0, 10);
+      const CALENDAR_MONTHS = Array.isArray(dataRoot.calendarMonths) ? dataRoot.calendarMonths : [];
+      const SECTOR_DATA = dataRoot.sectors;
+      const SECTORS = Object.keys(SECTOR_DATA);
+      if (SECTORS.length === 0) return;
+
+      let currentSector =
+        dataRoot.meta && SECTOR_DATA[dataRoot.meta.defaultSector]
+          ? dataRoot.meta.defaultSector
+          : SECTORS[0];
+      let tableSignalFilter = 'all';
+      let activeMonthIdx = Math.max(
+        0,
+        Math.min(
+          Math.max(0, CALENDAR_MONTHS.length - 1),
+          Number(dataRoot.meta && dataRoot.meta.defaultMonthIndex) || 0
+        )
+      );
+      let selectedDateIso = (dataRoot.meta && dataRoot.meta.defaultSelectedDate) || '';
+      let copyTimer = null;
+
+      const expandedTickers = new Set();
+
+      const sectorPillSwitch = document.getElementById('sectorPillSwitch');
+
+      const headerEtfLink = document.getElementById('headerEtfLink');
+      const headerEtfLabel = document.getElementById('headerEtfLabel');
+      const cobaltEtfArrow = document.getElementById('cobaltEtfArrow');
+      const rightEtfLink = document.getElementById('rightEtfLink');
+
+      const heroHeadline = document.getElementById('heroHeadline');
+      const heroSubtitle = document.getElementById('heroSubtitle');
+      const sectorWeatherPill = document.getElementById('sectorWeatherPill');
+      const weatherIcon = document.getElementById('weatherIcon');
+      const weatherLabel = document.getElementById('weatherLabel');
+      const weatherDetail = document.getElementById('weatherDetail');
+      const heroSummary = document.getElementById('heroSummary');
+      const cobaltStatVal = document.getElementById('cobaltStatVal');
+      const cobaltStatLbl = document.getElementById('cobaltStatLbl');
+
+      const kpiScoreVal = document.getElementById('kpiScoreVal');
+      const kpiScoreTag = document.getElementById('kpiScoreTag');
+      const kpiScoreSub = document.getElementById('kpiScoreSub');
+      const kpiPeVal = document.getElementById('kpiPeVal');
+      const kpiPeTag = document.getElementById('kpiPeTag');
+      const kpiPeSub = document.getElementById('kpiPeSub');
+
+      const gaugeBigNum = document.getElementById('gaugeBigNum');
+      const gaugeCaption = document.getElementById('gaugeCaption');
+      const semiGaugeArc = document.getElementById('semiGaugeArc');
+      const setupCardTitle = document.getElementById('setupCardTitle');
+      const setupCardMeta = document.getElementById('setupCardMeta');
+      const miniPieArc = document.getElementById('miniPieArc');
+
+      const marketRegimeBadge = document.getElementById('marketRegimeBadge');
+      const marketMacroText = document.getElementById('marketMacroText');
+      const marketRiskText = document.getElementById('marketRiskText');
+      const marketSummaryText = document.getElementById('marketSummaryText');
+      const sectorAnalysisBadge = document.getElementById('sectorAnalysisBadge');
+      const sectorRelStrengthText = document.getElementById('sectorRelStrengthText');
+      const sectorSwingsText = document.getElementById('sectorSwingsText');
+      const sectorDriversList = document.getElementById('sectorDriversList');
+
+      const tableCard = document.getElementById('tableCard');
+      const equitiesTableBody = document.getElementById('equitiesTableBody');
+      const mobileWatchlistList = document.getElementById('mobileWatchlistList');
+      const filterPillBtns = document.querySelectorAll('.filter-pill-btn');
+
+      const detailCardsStack = document.getElementById('detailCardsStack');
+
+      const currentMonthLabel = document.getElementById('currentMonthLabel');
+      const prevMonthBtn = document.getElementById('prevMonthBtn');
+      const nextMonthBtn = document.getElementById('nextMonthBtn');
+      const monthTabsStrip = document.getElementById('monthTabsStrip');
+      const calendarDaysGrid = document.getElementById('calendarDaysGrid');
+      const eventInspectorBox = document.getElementById('eventInspectorBox');
+
+      const copyPromptBtn = document.getElementById('copyPromptBtn');
+      const copyBtnLabel = document.getElementById('copyBtnLabel');
+      const copyIcon = document.getElementById('copyIcon');
+      const checkIcon = document.getElementById('checkIcon');
+
+      function applyHtmlLabels() {
+        document.querySelectorAll('[data-i18n]').forEach((node) => {
+          const key = node.getAttribute('data-i18n');
+          let tpl = labels[key];
+          if (!tpl) return;
+          if (node.hasAttribute('data-avg')) {
+            tpl = tpl.replace('{avg}', node.getAttribute('data-avg'));
+          }
+          if (node.hasAttribute('data-prio')) {
+            tpl = tpl.replace('{prio}', node.getAttribute('data-prio'));
+          }
+          node.textContent = tpl;
+        });
+      }
+
+      function formatMetricBadge(valueStr, forceNeutral) {
+        const numeric = parseFloat(String(valueStr).replace(/[^0-9.-]/g, ''));
+        if (forceNeutral || isNaN(numeric) || numeric === 0) {
+          return `<span class="metric-chip val-neutral"><span class="dir-arrow" aria-hidden="true">•</span>${valueStr}</span>`;
+        }
+        if (numeric > 0) {
+          return `<span class="metric-chip val-pos"><span class="dir-arrow" aria-hidden="true">▲</span>${valueStr}</span>`;
+        }
+        return `<span class="metric-chip val-neg"><span class="dir-arrow" aria-hidden="true">▼</span>${valueStr}</span>`;
+      }
+
+      function formatPeText(peStr, sectorAvgPe) {
+        const pe = parseFloat(peStr);
+        if (isNaN(pe) || !sectorAvgPe) {
+          return `<span class="pe-value pe-inline">${peStr}</span>`;
+        }
+        const diffPct = ((pe - sectorAvgPe) / sectorAvgPe) * 100;
+        if (diffPct <= -10) return `<span class="pe-value pe-cheap">${peStr}</span>`;
+        if (diffPct >= 10) return `<span class="pe-value pe-expensive">${peStr}</span>`;
+        return `<span class="pe-value pe-inline">${peStr}</span>`;
+      }
+
+      function getScoreTierClass(score) {
+        if (score >= 88) return 'score-high';
+        if (score >= 70) return 'score-mid';
+        return 'score-low';
+      }
+
+      function getPrioBadgeClass(prio) {
+        if (prio === 'Hoch') return 'prio-high';
+        if (prio === 'Mittel') return 'prio-med';
+        return 'prio-low';
+      }
+
+      function pad2(n) {
+        return String(n).padStart(2, '0');
+      }
+
+      function formatGermanDate(isoDateStr) {
+        const [y, m, d] = isoDateStr.split('-').map(Number);
+        const monthsShort = ['Jan', 'Feb', 'Mär', 'Apr', 'Mai', 'Jun', 'Jul', 'Aug', 'Sep', 'Okt', 'Nov', 'Dez'];
+        return `${d}. ${monthsShort[m - 1]} ${y}`;
+      }
+
+      function renderContextSection(data) {
+        const mc = dataRoot.marketContext || {};
+        marketRegimeBadge.textContent = mc.regime || '—';
+        marketMacroText.textContent = mc.macroLiquidity || '—';
+        marketRiskText.textContent = mc.riskAppetite || '—';
+        marketSummaryText.textContent = mc.summary || '—';
+
+        const sa = data.sectorAnalysis || {};
+        sectorAnalysisBadge.textContent = sa.badge || data.etfTicker || '—';
+        sectorRelStrengthText.textContent = sa.relativeStrength || '—';
+        sectorSwingsText.textContent = sa.typicalSwings || '—';
+        const drivers = Array.isArray(sa.drivers) ? sa.drivers : [];
+        sectorDriversList.innerHTML = drivers
+          .map((drv) => `<span class="driver-tag">${drv}</span>`)
+          .join('');
+      }
+
+      function renderWatchlist(data) {
+        const rows =
+          tableSignalFilter === 'all'
+            ? data.equities
+            : data.equities.filter((item) => item.signalType === tableSignalFilter);
+
+        equitiesTableBody.innerHTML = rows
+          .map((item) => {
+            const scoreTier = getScoreTierClass(item.fundScore);
+            return `
+              <tr>
+                <td>
+                  <div class="ticker-cell">
+                    <span class="ticker-monogram" aria-hidden="true">${item.monogram}</span>
+                    <div class="ticker-info">
+                      <div class="ticker-top-line">
+                        <a href="#card-${item.ticker}" class="ticker-symbol-link" data-open-ticker="${item.ticker}">${item.ticker}</a>
+                        <a
+                          class="tv-link"
+                          href="${item.tvUrl}"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                        >
+                          <span>TV</span>
+                          <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M7 17L17 7"></path>
+                            <path d="M7 7h10v10"></path>
+                          </svg>
+                        </a>
+                      </div>
+                      <span class="company-name">${item.name}</span>
+                      <button
+                        type="button"
+                        class="isin-copy-btn"
+                        data-isin="${item.isin}"
+                      >
+                        <span class="isin-text">${item.isin}</span>
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                          <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                          <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                        </svg>
+                      </button>
+                    </div>
+                  </div>
+                </td>
+                <td class="num-cell">${item.marketCap}</td>
+                <td class="num-cell num-price">${item.price}</td>
+                <td class="num-cell">${formatMetricBadge(item.change24h)}</td>
+                <td class="num-cell">${formatMetricBadge(item.fromHigh)}</td>
+                <td class="num-cell">${formatMetricBadge(item.adr, true)}</td>
+                <td class="num-cell">${formatPeText(item.pe, data.sectorAvgPe)}</td>
+                <td class="num-cell">
+                  <div class="score-cell">
+                    <span class="score-text ${scoreTier}">${item.fundScore} <span>/ 100</span></span>
+                    <div class="score-bar-track" aria-hidden="true">
+                      <div class="score-bar-fill ${scoreTier}" style="width: ${item.fundScore}%;"></div>
+                    </div>
+                  </div>
+                </td>
+                <td><span class="phase-label">${item.chartPhase}</span></td>
+                <td>
+                  <span class="signal-pill signal-${item.signalType}">
+                    <span class="signal-dot" aria-hidden="true"></span>
+                    ${item.signal}
+                  </span>
+                </td>
+                <td><span class="risk-badge risk-${item.riskType}">${item.risk}</span></td>
+              </tr>
+            `;
+          })
+          .join('');
+
+        mobileWatchlistList.innerHTML = rows
+          .map((item) => {
+            const scoreTier = getScoreTierClass(item.fundScore);
+            return `
+              <article class="mobile-equity-card">
+                <div class="mobile-eq-header">
+                  <div class="ticker-cell">
+                    <span class="ticker-monogram" aria-hidden="true">${item.monogram}</span>
+                    <div class="ticker-info">
+                      <div class="ticker-top-line">
+                        <a href="#card-${item.ticker}" class="ticker-symbol-link" data-open-ticker="${item.ticker}">${item.ticker}</a>
+                        <a
+                          class="tv-link"
+                          href="${item.tvUrl}"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                        >
+                          <span>TV</span>
+                          <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M7 17L17 7"></path>
+                            <path d="M7 7h10v10"></path>
+                          </svg>
+                        </a>
+                      </div>
+                      <span class="company-name">${item.name}</span>
+                    </div>
+                  </div>
+
+                  <div class="mobile-eq-price-col">
+                    <span class="num-price" style="font-family:var(--font-mono); font-size:0.9rem;">${item.price}</span>
+                    ${formatMetricBadge(item.change24h)}
+                  </div>
+                </div>
+
+                <div class="mobile-eq-rows">
+                  <div class="mobile-eq-row">
+                    <span class="mobile-eq-lbl" data-i18n="signal"></span>
+                    <span class="signal-pill signal-${item.signalType}">
+                      <span class="signal-dot" aria-hidden="true"></span>
+                      ${item.signal}
+                    </span>
+                  </div>
+                  <div class="mobile-eq-row">
+                    <span class="mobile-eq-lbl" data-i18n="phase"></span>
+                    <span class="mobile-eq-val">${item.chartPhase}</span>
+                  </div>
+                  <div class="mobile-eq-row">
+                    <span class="mobile-eq-lbl" data-i18n="fromHigh"></span>
+                    <div>${formatMetricBadge(item.fromHigh)}</div>
+                  </div>
+                  <div class="mobile-eq-row">
+                    <span class="mobile-eq-lbl" data-i18n="pe" data-avg="${data.sectorAvgPe}"></span>
+                    <span class="mobile-eq-val">${formatPeText(item.pe, data.sectorAvgPe)}</span>
+                  </div>
+                  <div class="mobile-eq-row">
+                    <span class="mobile-eq-lbl" data-i18n="score"></span>
+                    <span class="score-text ${scoreTier}">${item.fundScore} <span>/ 100</span></span>
+                  </div>
+                  <div class="mobile-eq-row">
+                    <span class="mobile-eq-lbl" data-i18n="risk"></span>
+                    <span class="risk-badge risk-${item.riskType}">${item.risk}</span>
+                  </div>
+                </div>
+              </article>
+            `;
+          })
+          .join('');
+
+        applyHtmlLabels();
+      }
+
+      function renderDetailCards(data) {
+        detailCardsStack.innerHTML = data.equities
+          .map((item) => {
+            const isOpen = expandedTickers.has(item.ticker);
+            const scoreTier = getScoreTierClass(item.fundScore);
+            const d = item.details;
+
+            const fundKpiHtml = d.fundKpis
+              .map(
+                (fk) => `
+                  <div class="fund-kpi-mini">
+                    <span class="fund-kpi-lbl">${fk.label}</span>
+                    <span class="fund-kpi-val">${fk.value}</span>
+                  </div>
+                `
+              )
+              .join('');
+
+            const oppListHtml = d.opportunities.map((opp) => `<li>${opp}</li>`).join('');
+            const riskListHtml = d.risks.map((rk) => `<li>${rk}</li>`).join('');
+            const ca = d.chartAnalysis || {};
+            const supportsHtml = (ca.supports || [])
+              .map((z) => `<span class="zone-pill is-support">S: ${z}</span>`)
+              .join('');
+            const resistancesHtml = (ca.resistances || [])
+              .map((z) => `<span class="zone-pill is-resistance">R: ${z}</span>`)
+              .join('');
+
+            return `
+              <article class="equity-detail-card ${isOpen ? 'is-open' : ''}" id="card-${item.ticker}">
+                <button
+                  type="button"
+                  class="detail-card-toggle"
+                  data-toggle-ticker="${item.ticker}"
+                  aria-expanded="${String(isOpen)}"
+                  aria-controls="collapse-${item.ticker}"
+                >
+                  <div class="detail-identity">
+                    <span class="detail-monogram" aria-hidden="true">${item.monogram}</span>
+                    <div class="detail-title-block">
+                      <div class="detail-title-row">
+                        <span class="detail-ticker">${item.ticker}</span>
+                        <span class="detail-company">${item.name}</span>
+                        <span class="signal-pill signal-${item.signalType}">
+                          <span class="signal-dot" aria-hidden="true"></span>
+                          ${item.signal}
+                        </span>
+                        <span class="risk-badge risk-${item.riskType}">${item.risk}</span>
+                      </div>
+                      <span class="detail-subsector">${item.subsector}</span>
+                    </div>
+                  </div>
+
+                  <div class="detail-toggle-right">
+                    <span class="num-price" style="font-family:var(--font-mono); font-size:0.85rem;">${item.price}</span>
+                    ${formatMetricBadge(item.change24h)}
+                    <a
+                      class="detail-tv-btn"
+                      href="${item.tvUrl}"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      onclick="event.stopPropagation();"
+                    >
+                      <span>TradingView</span>
+                      <span>↗</span>
+                    </a>
+                    <span class="chevron-icon-box" aria-hidden="true">
+                      <svg viewBox="0 0 24 24">
+                        <polyline points="6 9 12 15 18 9"></polyline>
+                      </svg>
+                    </span>
+                  </div>
+                </button>
+
+                <div class="detail-card-collapse" id="collapse-${item.ticker}">
+                  <div class="detail-metrics-strip">
+                    <div class="detail-metric-box">
+                      <span class="detail-metric-label" data-i18n="mcap"></span>
+                      <span class="detail-metric-val">${item.marketCap}</span>
+                    </div>
+                    <div class="detail-metric-box">
+                      <span class="detail-metric-label" data-i18n="price"></span>
+                      <span class="detail-metric-val">${item.price}</span>
+                    </div>
+                    <div class="detail-metric-box">
+                      <span class="detail-metric-label" data-i18n="change24h"></span>
+                      <div>${formatMetricBadge(item.change24h)}</div>
+                    </div>
+                    <div class="detail-metric-box">
+                      <span class="detail-metric-label" data-i18n="fromHigh"></span>
+                      <div>${formatMetricBadge(item.fromHigh)}</div>
+                    </div>
+                    <div class="detail-metric-box">
+                      <span class="detail-metric-label" data-i18n="adr"></span>
+                      <div>${formatMetricBadge(item.adr, true)}</div>
+                    </div>
+                    <div class="detail-metric-box">
+                      <span class="detail-metric-label" data-i18n="pe" data-avg="${data.sectorAvgPe}"></span>
+                      <div>${formatPeText(item.pe, data.sectorAvgPe)}</div>
+                    </div>
+                    <div class="detail-metric-box">
+                      <span class="detail-metric-label" data-i18n="score"></span>
+                      <span class="score-text ${scoreTier}">${item.fundScore} <span>/ 100</span></span>
+                    </div>
+                    <div class="detail-metric-box">
+                      <span class="detail-metric-label" data-i18n="phase"></span>
+                      <span class="phase-label" style="font-weight:600; color:var(--text-primary);">${item.chartPhase}</span>
+                    </div>
+                    <div class="detail-metric-box">
+                      <span class="detail-metric-label" data-i18n="isin"></span>
+                      <button
+                        type="button"
+                        class="isin-copy-btn"
+                        data-isin="${item.isin}"
+                        style="margin-left:0;"
+                      >
+                        <span class="isin-text">${item.isin}</span>
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                          <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                          <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                        </svg>
+                      </button>
+                    </div>
+                  </div>
+
+                  <div class="detail-analysis-grid">
+                    <div class="analysis-block">
+                      <h4 class="analysis-block-title" data-i18n="businessModel"></h4>
+                      <p class="analysis-text">${d.businessModel}</p>
+                    </div>
+
+                    <div class="analysis-block">
+                      <h4 class="analysis-block-title" data-i18n="fundamentalStrength"></h4>
+                      <p class="analysis-text">${d.fundamentalStrength}</p>
+                      <div class="fund-kpis-row">${fundKpiHtml}</div>
+                    </div>
+
+                    <div class="analysis-block">
+                      <h4 class="analysis-block-title" data-i18n="opportunities"></h4>
+                      <ul class="analysis-list">${oppListHtml}</ul>
+                    </div>
+
+                    <div class="analysis-block">
+                      <h4 class="analysis-block-title" data-i18n="risks"></h4>
+                      <ul class="analysis-list risk-list">${riskListHtml}</ul>
+                    </div>
+                  </div>
+
+                  <div class="detail-chart-section">
+                    <div class="analysis-block">
+                      <h4 class="analysis-block-title" data-i18n="chartStructureTitle"></h4>
+                      <div class="chart-tf-grid">
+                        <div class="chart-tf-box">
+                          <span class="chart-tf-badge" data-i18n="chartWeeklyLabel"></span>
+                          <p class="analysis-text">${ca.weekly1W || '—'}</p>
+                        </div>
+                        <div class="chart-tf-box">
+                          <span class="chart-tf-badge" data-i18n="chartDailyLabel"></span>
+                          <p class="analysis-text">${ca.daily1D || '—'}</p>
+                        </div>
+                      </div>
+                      <div class="zone-pills-row">
+                        ${supportsHtml}
+                        ${resistancesHtml}
+                      </div>
+                    </div>
+
+                    <div class="analysis-block is-cause">
+                      <h4 class="analysis-block-title" data-i18n="causeCheckTitle"></h4>
+                      <p class="analysis-text">${d.causeCheck || '—'}</p>
+                    </div>
+                  </div>
+
+                  <div class="detail-levels-bar">
+                    <div class="level-item">
+                      <span class="level-label" data-i18n="entryZone"></span>
+                      <span class="level-value trigger">${d.entryZone}</span>
+                    </div>
+                    <div class="level-item">
+                      <span class="level-label" data-i18n="stopLevel"></span>
+                      <span class="level-value stop">${d.stopLevel}</span>
+                    </div>
+                    <div class="level-item">
+                      <span class="level-label" data-i18n="catalyst"></span>
+                      <span class="level-value">${d.catalyst}</span>
+                    </div>
+                  </div>
+                </div>
+              </article>
+            `;
+          })
+          .join('');
+
+        applyHtmlLabels();
+      }
+
+      function renderSwingCards(swings) {
+        return `
+          <div class="swings-grid">
+            ${swings
+              .map((sw) => {
+                const barWidth = Math.min(100, Math.max(16, sw.barPct || 40));
+                const noteHtml = sw.note ? `<span class="swing-card-note">${sw.note}</span>` : '';
+
+                if (sw.isFuture) {
+                  return `
+                    <div class="swing-detail-card">
+                      <div class="swing-card-top">
+                        <span class="swing-card-ticker">${sw.ticker}</span>
+                        <span class="swing-card-type" data-i18n="expected"></span>
+                      </div>
+                      <div class="swing-scenarios">
+                        <span class="scenario-pill up">▲ ${sw.up}</span>
+                        <span class="scenario-pill down">▼ ${sw.down}</span>
+                      </div>
+                      <div class="swing-range-bar" aria-hidden="true">
+                        <div class="swing-bar-left"><div class="swing-fill-neg" style="width:${barWidth}%;"></div></div>
+                        <div class="swing-bar-right"><div class="swing-fill-pos" style="width:${barWidth}%;"></div></div>
+                      </div>
+                      ${noteHtml}
+                    </div>
+                  `;
+                }
+
+                const isUp = sw.direction === 'up';
+                return `
+                  <div class="swing-detail-card">
+                    <div class="swing-card-top">
+                      <span class="swing-card-ticker">${sw.ticker}</span>
+                      <span class="swing-card-type" data-i18n="realized"></span>
+                    </div>
+                    <div class="swing-scenarios">
+                      <span class="scenario-pill ${isUp ? 'up' : 'down'}">${isUp ? '▲' : '▼'} ${sw.realized}</span>
+                    </div>
+                    <div class="swing-range-bar" aria-hidden="true">
+                      <div class="swing-bar-left">${!isUp ? `<div class="swing-fill-neg" style="width:${barWidth}%;"></div>` : ''}</div>
+                      <div class="swing-bar-right">${isUp ? `<div class="swing-fill-pos" style="width:${barWidth}%;"></div>` : ''}</div>
+                    </div>
+                    ${noteHtml}
+                  </div>
+                `;
+              })
+              .join('')}
+          </div>
+        `;
+      }
+
+      function renderCalendar(data) {
+        const monthObj = CALENDAR_MONTHS[activeMonthIdx];
+        currentMonthLabel.textContent = monthObj.label;
+
+        prevMonthBtn.disabled = activeMonthIdx <= 0;
+        nextMonthBtn.disabled = activeMonthIdx >= CALENDAR_MONTHS.length - 1;
+
+        monthTabsStrip.innerHTML = CALENDAR_MONTHS.map((m, idx) => {
+          const count = data.events.filter((ev) => ev.date.startsWith(m.key)).length;
+          return `
+            <button
+              type="button"
+              class="month-tab-item ${idx === activeMonthIdx ? 'is-selected' : ''}"
+              role="tab"
+              aria-selected="${String(idx === activeMonthIdx)}"
+              data-month-idx="${idx}"
+            >
+              <span class="m-tab-name">${m.short}</span>
+              <span class="m-tab-count">${count}</span>
+            </button>
+          `;
+        }).join('');
+
+        const firstOfMonth = new Date(monthObj.year, monthObj.monthIndex, 1);
+        const startWeekday = (firstOfMonth.getDay() + 6) % 7;
+        const daysInMonth = new Date(monthObj.year, monthObj.monthIndex + 1, 0).getDate();
+        const daysInPrevMonth = new Date(monthObj.year, monthObj.monthIndex, 0).getDate();
+
+        const cells = [];
+
+        for (let i = startWeekday - 1; i >= 0; i--) {
+          cells.push({ dayNum: daysInPrevMonth - i, iso: null, outside: true, events: [] });
+        }
+
+        for (let d = 1; d <= daysInMonth; d++) {
+          const iso = `${monthObj.year}-${pad2(monthObj.monthIndex + 1)}-${pad2(d)}`;
+          const dayEvents = data.events
+            .filter((ev) => ev.date === iso)
+            .sort((a, b) => a.time.localeCompare(b.time));
+          cells.push({ dayNum: d, iso, outside: false, events: dayEvents });
+        }
+
+        let nextDay = 1;
+        while (cells.length % 7 !== 0) {
+          cells.push({ dayNum: nextDay++, iso: null, outside: true, events: [] });
+        }
+
+        calendarDaysGrid.innerHTML = cells
+          .map((c) => {
+            if (c.outside) {
+              return `
+                <div class="day-cell is-outside" aria-hidden="true">
+                  <div class="day-top"><span class="day-num">${c.dayNum}</span></div>
+                </div>
+              `;
+            }
+
+            const hasEv = c.events.length > 0;
+            const isSelected = c.iso === selectedDateIso;
+            const isToday = c.iso === TODAY_ISO;
+
+            const chipsHtml = c.events
+              .map((ev) => {
+                const swingPreview = ev.swings
+                  .map((s) => (s.isFuture ? `${s.ticker} ${s.up}/${s.down}` : `${s.ticker} ${s.realized}`))
+                  .join(' · ');
+                return `
+                  <button
+                    type="button"
+                    class="day-event-chip"
+                    data-select-date="${c.iso}"
+                  >
+                    <div class="day-chip-head">
+                      <span class="day-chip-time">${ev.time}</span>
+                      <span class="day-chip-prio">${ev.prio}</span>
+                    </div>
+                    <span class="day-chip-title">${ev.shortLabel}</span>
+                    ${ev.impactType === 'indirect' ? `<span class="day-chip-impact">↪ Indirekt</span>` : ''}
+                    <span class="day-chip-swings">${swingPreview}</span>
+                  </button>
+                `;
+              })
+              .join('');
+
+            return `
+              <div
+                class="day-cell ${hasEv ? 'has-events' : ''} ${isSelected ? 'is-selected-day' : ''} ${isToday ? 'is-today' : ''}"
+                data-day-iso="${c.iso}"
+              >
+                <div class="day-top">
+                  <span class="day-num">${c.dayNum}</span>
+                  ${c.events.length > 1 ? `<span class="day-count-badge">${c.events.length}</span>` : ''}
+                </div>
+                <div class="day-events-stack">${chipsHtml}</div>
+              </div>
+            `;
+          })
+          .join('');
+
+        const monthEvents = data.events
+          .filter((ev) => ev.date.startsWith(monthObj.key))
+          .sort((a, b) => a.date.localeCompare(b.date) || a.time.localeCompare(b.time));
+
+        const selectedDayEvents = data.events
+          .filter((ev) => ev.date === selectedDateIso)
+          .sort((a, b) => a.time.localeCompare(b.time));
+
+        const displayEvents = selectedDayEvents.length > 0 ? selectedDayEvents : monthEvents;
+        const headerTitle =
+          selectedDayEvents.length > 0
+            ? `${formatGermanDate(selectedDateIso)} (${selectedDayEvents.length})`
+            : `${monthObj.label} (${displayEvents.length})`;
+
+        eventInspectorBox.innerHTML = `
+          <div class="inspector-header-row">
+            <span class="inspector-title">${headerTitle}</span>
+          </div>
+          ${displayEvents
+            .map((ev) => {
+              const isFutureEvent = ev.date > TODAY_ISO || (ev.swings[0] && ev.swings[0].isFuture);
+              const outcomeKey = isFutureEvent ? 'eventOutcomeFuture' : 'eventOutcomePast';
+              const isIndirect = ev.impactType === 'indirect';
+              const impactKey = isIndirect ? 'impactIndirect' : 'impactDirect';
+              return `
+                <article class="inspector-event-card">
+                  <div class="inspector-ev-top">
+                    <div class="inspector-ev-left">
+                      <span class="event-time-pill">${formatGermanDate(ev.date)} · ${ev.time}</span>
+                      <h4 class="inspector-ev-title">${ev.title}</h4>
+                    </div>
+                    <div class="inspector-ev-right">
+                      ${ev.sourceEntity ? `<span class="source-entity-pill">${ev.sourceEntity}</span>` : ''}
+                      <span class="impact-type-badge ${isIndirect ? 'is-indirect' : 'is-direct'}" data-i18n="${impactKey}"></span>
+                      <span class="prio-badge ${getPrioBadgeClass(ev.prio)}" data-i18n="prioPrefix" data-prio="${ev.prio}"></span>
+                    </div>
+                  </div>
+
+                  <div class="inspector-info-grid">
+                    <div class="inspector-info-box">
+                      <span class="inspector-info-lbl" data-i18n="eventAbout"></span>
+                      <p class="inspector-info-text">${ev.about}</p>
+                    </div>
+                    <div class="inspector-info-box is-impact">
+                      <span class="inspector-info-lbl" data-i18n="${outcomeKey}"></span>
+                      <p class="inspector-info-text">${ev.outcome}</p>
+                    </div>
+                    ${ev.cornerThought ? `
+                    <div class="inspector-info-box is-corner">
+                      <span class="inspector-info-lbl" data-i18n="eventCornerThought"></span>
+                      <p class="inspector-info-text">${ev.cornerThought}</p>
+                    </div>` : ''}
+                  </div>
+
+                  ${renderSwingCards(ev.swings)}
+                </article>
+              `;
+            })
+            .join('')}
+        `;
+
+        applyHtmlLabels();
+      }
+
+      function renderSectorTabs() {
+        sectorPillSwitch.style.setProperty('--sector-count', String(SECTORS.length));
+        sectorPillSwitch.classList.toggle('is-single', SECTORS.length <= 1);
+        sectorPillSwitch.querySelectorAll('.pill-btn').forEach((btn) => btn.remove());
+
+        SECTORS.forEach((key) => {
+          const sec = SECTOR_DATA[key] || {};
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'pill-btn';
+          btn.setAttribute('role', 'tab');
+          btn.id = `tab-${key}`;
+          btn.setAttribute('aria-selected', String(key === currentSector));
+          btn.setAttribute('data-sector', key);
+          btn.textContent = sec.headline || sec.badge || key;
+          sectorPillSwitch.appendChild(btn);
+        });
+      }
+
+      function renderBriefing(sectorKey, animate) {
+        const data = SECTOR_DATA[sectorKey];
+        if (!data) return;
+
+        currentSector = sectorKey;
+        tableSignalFilter = 'all';
+        filterPillBtns.forEach((b) => {
+          b.classList.toggle('is-active', b.getAttribute('data-signal-filter') === 'all');
+        });
+
+        const events = Array.isArray(data.events) ? data.events : [];
+        const activeMonthObj = CALENDAR_MONTHS[activeMonthIdx];
+        const hasSelectedInSector = events.some((e) => e.date === selectedDateIso);
+        if (!hasSelectedInSector) {
+          const firstUpcomingInMonth = activeMonthObj
+            ? events.find((e) => e.date.startsWith(activeMonthObj.key) && e.date >= TODAY_ISO) ||
+              events.find((e) => e.date.startsWith(activeMonthObj.key))
+            : null;
+          selectedDateIso = firstUpcomingInMonth ? firstUpcomingInMonth.date : (events[0] ? events[0].date : '');
+        }
+
+        const activeIdx = Math.max(0, SECTORS.indexOf(sectorKey));
+        sectorPillSwitch.setAttribute('data-active', sectorKey);
+        sectorPillSwitch.style.setProperty('--active-sector-index', String(activeIdx));
+        sectorPillSwitch.querySelectorAll('.pill-btn').forEach((btn) => {
+          btn.setAttribute('aria-selected', String(btn.getAttribute('data-sector') === sectorKey));
+        });
+
+        headerEtfLink.href = data.etfUrl;
+        headerEtfLabel.textContent = `${data.etfTicker} ↗`;
+        cobaltEtfArrow.href = data.etfUrl;
+        rightEtfLink.href = data.etfUrl;
+        rightEtfLink.textContent = `${data.etfTicker} ↗`;
+
+        heroHeadline.textContent = data.headline;
+        heroSubtitle.textContent = data.subtitle;
+        if (data.weather) {
+          sectorWeatherPill.setAttribute('data-weather', data.weather.state);
+          weatherIcon.textContent = data.weather.icon;
+          weatherLabel.textContent = data.weather.label;
+          weatherDetail.textContent = data.weather.detail;
+        }
+        heroSummary.textContent = data.summary;
+        cobaltStatVal.textContent = data.cobaltStatVal;
+        cobaltStatLbl.textContent = data.cobaltStatLbl;
+
+        kpiScoreVal.textContent = data.scoreVal;
+        kpiScoreTag.textContent = data.scoreTag;
+        kpiScoreSub.textContent = data.scoreSub;
+
+        kpiPeVal.textContent = data.peVal;
+        kpiPeTag.textContent = data.peTag;
+        kpiPeSub.textContent = data.peSub;
+
+        gaugeBigNum.textContent = `${data.gaugePct}%`;
+        gaugeCaption.textContent = data.gaugeCaption;
+        semiGaugeArc.style.strokeDashoffset = (SEMI_ARC_LEN * (1 - data.gaugePct / 100)).toFixed(2);
+
+        setupCardTitle.textContent = data.setupTitle;
+        setupCardMeta.textContent = data.setupMeta;
+        miniPieArc.style.strokeDashoffset = (MINI_PIE_LEN * (1 - data.setupPct / 100)).toFixed(2);
+
+        renderContextSection(data);
+
+        if (animate) {
+          tableCard.classList.add('is-switching');
+          window.setTimeout(() => {
+            renderWatchlist(data);
+            renderDetailCards(data);
+            renderCalendar(data);
+            tableCard.classList.remove('is-switching');
+          }, 120);
+        } else {
+          renderWatchlist(data);
+          renderDetailCards(data);
+          renderCalendar(data);
+        }
+      }
+
+      sectorPillSwitch.addEventListener('click', (e) => {
+        const btn = e.target.closest('.pill-btn[data-sector]');
+        if (!btn) return;
+        const nextSector = btn.getAttribute('data-sector');
+        if (nextSector && nextSector !== currentSector && SECTOR_DATA[nextSector]) {
+          renderBriefing(nextSector, true);
+        }
+      });
+
+      filterPillBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          filterPillBtns.forEach((b) => b.classList.remove('is-active'));
+          btn.classList.add('is-active');
+          tableSignalFilter = btn.getAttribute('data-signal-filter') || 'all';
+          renderWatchlist(SECTOR_DATA[currentSector]);
+        });
+      });
+
+      prevMonthBtn.addEventListener('click', () => {
+        if (activeMonthIdx > 0) {
+          activeMonthIdx--;
+          const mObj = CALENDAR_MONTHS[activeMonthIdx];
+          const firstEv = SECTOR_DATA[currentSector].events.find((e) => e.date.startsWith(mObj.key));
+          if (firstEv) selectedDateIso = firstEv.date;
+          renderCalendar(SECTOR_DATA[currentSector]);
+        }
+      });
+
+      nextMonthBtn.addEventListener('click', () => {
+        if (activeMonthIdx < CALENDAR_MONTHS.length - 1) {
+          activeMonthIdx++;
+          const mObj = CALENDAR_MONTHS[activeMonthIdx];
+          const firstEv = SECTOR_DATA[currentSector].events.find((e) => e.date.startsWith(mObj.key));
+          if (firstEv) selectedDateIso = firstEv.date;
+          renderCalendar(SECTOR_DATA[currentSector]);
+        }
+      });
+
+      monthTabsStrip.addEventListener('click', (e) => {
+        const tabBtn = e.target.closest('[data-month-idx]');
+        if (!tabBtn) return;
+        activeMonthIdx = Number(tabBtn.getAttribute('data-month-idx'));
+        const mObj = CALENDAR_MONTHS[activeMonthIdx];
+        const firstEv = SECTOR_DATA[currentSector].events.find((e) => e.date.startsWith(mObj.key));
+        if (firstEv) selectedDateIso = firstEv.date;
+        renderCalendar(SECTOR_DATA[currentSector]);
+      });
+
+      calendarDaysGrid.addEventListener('click', (e) => {
+        const chip = e.target.closest('[data-select-date]');
+        const cell = e.target.closest('[data-day-iso]');
+        const iso = chip ? chip.getAttribute('data-select-date') : (cell ? cell.getAttribute('data-day-iso') : null);
+        if (!iso) return;
+        const dayHasEv = SECTOR_DATA[currentSector].events.some((ev) => ev.date === iso);
+        if (dayHasEv) {
+          selectedDateIso = iso;
+          renderCalendar(SECTOR_DATA[currentSector]);
+        }
+      });
+
+      detailCardsStack.addEventListener('click', (e) => {
+        const isinBtn = e.target.closest('.isin-copy-btn');
+        if (isinBtn) {
+          e.stopPropagation();
+          const isin = isinBtn.getAttribute('data-isin');
+          if (!isin) return;
+          fallbackCopyText(isin);
+          const labelEl = isinBtn.querySelector('.isin-text');
+          isinBtn.classList.add('is-copied');
+          if (labelEl) labelEl.textContent = `${isin} · Kopiert`;
+          if (isinBtn._copyTimer) window.clearTimeout(isinBtn._copyTimer);
+          isinBtn._copyTimer = window.setTimeout(() => {
+            isinBtn.classList.remove('is-copied');
+            if (labelEl) labelEl.textContent = isin;
+          }, 1500);
+          return;
+        }
+
+        const toggleBtn = e.target.closest('.detail-card-toggle');
+        if (!toggleBtn) return;
+        const ticker = toggleBtn.getAttribute('data-toggle-ticker');
+        if (!ticker) return;
+
+        const cardEl = toggleBtn.closest('.equity-detail-card');
+        const isCurrentlyOpen = expandedTickers.has(ticker);
+
+        if (isCurrentlyOpen) {
+          expandedTickers.delete(ticker);
+          cardEl.classList.remove('is-open');
+          toggleBtn.setAttribute('aria-expanded', 'false');
+        } else {
+          expandedTickers.add(ticker);
+          cardEl.classList.add('is-open');
+          toggleBtn.setAttribute('aria-expanded', 'true');
+        }
+      });
+
+      function handleWatchlistClick(e) {
+        const openLink = e.target.closest('[data-open-ticker]');
+        if (openLink) {
+          const ticker = openLink.getAttribute('data-open-ticker');
+          if (ticker) {
+            expandedTickers.add(ticker);
+            renderDetailCards(SECTOR_DATA[currentSector]);
+          }
+          return;
+        }
+
+        const isinBtn = e.target.closest('.isin-copy-btn');
+        if (!isinBtn) return;
+        const isin = isinBtn.getAttribute('data-isin');
+        if (!isin) return;
+
+        fallbackCopyText(isin);
+        const labelEl = isinBtn.querySelector('.isin-text');
+        isinBtn.classList.add('is-copied');
+        if (labelEl) labelEl.textContent = `${isin} · Kopiert`;
+
+        if (isinBtn._copyTimer) window.clearTimeout(isinBtn._copyTimer);
+        isinBtn._copyTimer = window.setTimeout(() => {
+          isinBtn.classList.remove('is-copied');
+          if (labelEl) labelEl.textContent = isin;
+        }, 1500);
+      }
+
+      equitiesTableBody.addEventListener('click', handleWatchlistClick);
+      mobileWatchlistList.addEventListener('click', handleWatchlistClick);
+
+      function fallbackCopyText(text) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).catch(() => {});
+        }
+        const el = document.createElement('textarea');
+        el.value = text;
+        el.setAttribute('readonly', '');
+        el.style.position = 'fixed';
+        el.style.opacity = '0';
+        document.body.appendChild(el);
+        el.select();
+        try {
+          document.execCommand('copy');
+        } catch (err) {
+          console.error('Copy failed:', err);
+        }
+        document.body.removeChild(el);
+      }
+
+      document.addEventListener('keydown', (e) => {
+        if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+        const idx = SECTORS.indexOf(currentSector);
+        if (e.key === 'ArrowRight' && idx < SECTORS.length - 1) {
+          renderBriefing(SECTORS[idx + 1], true);
+        } else if (e.key === 'ArrowLeft' && idx > 0) {
+          renderBriefing(SECTORS[idx - 1], true);
+        }
+      });
+
+      let startX = 0;
+      let startY = 0;
+
+      document.addEventListener(
+        'touchstart',
+        (e) => {
+          if (e.touches.length === 1) {
+            startX = e.touches[0].clientX;
+            startY = e.touches[0].clientY;
+          }
+        },
+        { passive: true }
+      );
+
+      document.addEventListener(
+        'touchend',
+        (e) => {
+          if (e.changedTouches.length !== 1) return;
+          const dx = e.changedTouches[0].clientX - startX;
+          const dy = e.changedTouches[0].clientY - startY;
+
+          if (Math.abs(dx) > 55 && Math.abs(dx) > Math.abs(dy) * 1.4) {
+            const idx = SECTORS.indexOf(currentSector);
+            if (dx < 0 && idx < SECTORS.length - 1) {
+              renderBriefing(SECTORS[idx + 1], true);
+            } else if (dx > 0 && idx > 0) {
+              renderBriefing(SECTORS[idx - 1], true);
+            }
+          }
+        },
+        { passive: true }
+      );
+
+      function generateSparringPrompt(sectorKey) {
+        const data = SECTOR_DATA[sectorKey];
+        const mc = dataRoot.marketContext || {};
+        const sa = data.sectorAnalysis || {};
+        const pp = dataRoot.portfolioPlaceholder || {};
+
+        const weatherLine = data.weather
+          ? `${data.weather.icon} ${data.weather.label} (${data.weather.detail})`
+          : '—';
+
+        const driversLine = Array.isArray(sa.drivers) && sa.drivers.length
+          ? sa.drivers.join(' | ')
+          : '—';
+
+        const equityBlocks = data.equities
+          .map((eq) => {
+            const d = eq.details || {};
+            const ca = d.chartAnalysis || {};
+            const kpis = Array.isArray(d.fundKpis)
+              ? d.fundKpis.map((k) => `${k.label}: ${k.value}`).join(' · ')
+              : '—';
+            const supports = Array.isArray(ca.supports) && ca.supports.length ? ca.supports.join(' | ') : '—';
+            const resistances = Array.isArray(ca.resistances) && ca.resistances.length ? ca.resistances.join(' | ') : '—';
+            const opps = Array.isArray(d.opportunities) && d.opportunities.length ? d.opportunities.join('; ') : '—';
+            const risks = Array.isArray(d.risks) && d.risks.length ? d.risks.join('; ') : '—';
+
+            return [
+              `• ${eq.ticker} — ${eq.name} (ISIN ${eq.isin} | ${eq.subsector})`,
+              `  Kennzahlen: Market Cap ${eq.marketCap} | Kurs ${eq.price} | 24h ${eq.change24h} | v. Hoch ${eq.fromHigh} | ADR ${eq.adr} | KGV ${eq.pe}x (Sektor-Ø ${data.sectorAvgPe}x) | Fund.-Score ${eq.fundScore}/100 (${kpis})`,
+              `  Status: Chart-Phase "${eq.chartPhase}" | Signal "${eq.signal}" | Risk "${eq.risk}"`,
+              `  Chart-Struktur 1W (übergeordnet): ${ca.weekly1W || '—'}`,
+              `  Chart-Timing 1D (lokal): ${ca.daily1D || '—'}`,
+              `  Preiszonen: Supports [${supports}] | Resistances [${resistances}]`,
+              `  Ursachen-Check: ${d.causeCheck || '—'}`,
+              `  Setup-Parameter: Einstiegszone ${d.entryZone || '—'} | Stop ${d.stopLevel || '—'} | Katalysator ${d.catalyst || '—'}`,
+              `  Chancen: ${opps} | Risiken: ${risks}`
+            ].join('\n');
+          })
+          .join('\n\n');
+
+        const calLines = data.events
+          .map((ev) => {
+            const impactTag = ev.impactType === 'indirect' ? 'INDIREKT / UM DIE ECKE' : 'DIREKT';
+            const src = ev.sourceEntity ? ` · Quelle: ${ev.sourceEntity}` : '';
+            const swingsStr = ev.swings
+              .map((s) => (s.isFuture ? `${s.ticker} (${s.up} / ${s.down}${s.note ? `, ${s.note}` : ''})` : `${s.ticker} ${s.realized}${s.note ? ` (${s.note})` : ''}`))
+              .join(' | ');
+            return [
+              `• [${ev.date} ${ev.time} · Prio ${ev.prio} · ${impactTag}${src}] ${ev.title}`,
+              `  Worum es geht: ${ev.about}`,
+              `  Wirkung/Szenario: ${ev.outcome}`,
+              `  Um die Ecke gedacht: ${ev.cornerThought || '—'}`,
+              `  Swings: ${swingsStr}`
+            ].join('\n');
+          })
+          .join('\n\n');
+
+        return [
+          `=== ROLLE & ARBEITSWEISE: PERSÖNLICHER TRADING- & INVESTMENT-BERATER ===`,
+          `Agiere ab sofort als mein kritischer, analytischer und strukturierter persönlicher Trading- & Investment-Berater.`,
+          `- Haltung: Kein Ja-Sager, keine FOMO-Bestätigung. Prüfe jedes Setup nüchtern auf Chance/Risiko, Timing-Disziplin und Verlustbegrenzung auf Augenhöhe.`,
+          `- Chart- & Timing-Disziplin: Bewerte IMMER zuerst den übergeordneten Trend & die Zonen im Wochenchart (1W), bevor du das lokale Timing im Tageschart (1D) beurteilst. Berücksichtige Chart-Phase, KGV vs. Sektor-Ø, ADR/Volatilität, Einstiegszone und Stop-Abstand.`,
+          `- „Um die Ecke gedacht“-Event-Analyse: Analysiere nicht nur direkte Unternehmens-Events, sondern auch indirekte Events/Earnings von Zulieferern, Kunden/Hyperscalern, Wettbewerbern, Makro-Daten und Verfallstagen. Zeige konkrete Kettenreaktionen, Chancen und Fallstricke für die Watchlist auf.`,
+          `- Schrittweise Diskussion (WICHTIG): Erschlage mich nicht mit allem auf einmal! Führe das Gespräch Schritt für Schritt:`,
+          `  Schritt 1: Kurze, ehrliche Einordnung von Gesamtmarkt, Sektor-Wetter und Prioritäten-Ranking der Watchlist — dann stoppen und meine Einschätzung/Fragen abholen (oder gezielte Rückfragen stellen).`,
+          `  Schritt 2: Auf Basis meiner Rückmeldung die einzelnen Setups & Szenarien (1W vor 1D, Trigger, Stop, Katalysator) im Detail prüfen.`,
+          `  Schritt 3: Konkrete Entscheidungen zu Positionsgröße, gestaffelten Tranchen und Risikobegrenzung festlegen.`,
+          ``,
+          `=== STICHTAG & KONTEXT (${TODAY_ISO}) ===`,
+          `Gesamtmarkt-Regime: ${mc.regime || '—'}`,
+          `Makro, Zinsen & Liquidität: ${mc.macroLiquidity || '—'}`,
+          `Risikobereitschaft & Marktbreite: ${mc.riskAppetite || '—'}`,
+          `Gesamtmarkt-Einordnung: ${mc.summary || '—'}`,
+          ``,
+          `=== AKTIVER SEKTOR: ${data.badge} (${data.headline} — ${data.subtitle}) · Benchmark ${data.etfTicker} ===`,
+          `Sektor-Wetter: ${weatherLine}`,
+          `Sektor-Fokus: ${data.summary}`,
+          `Relative Stärke: ${sa.relativeStrength || '—'}`,
+          `Typische Ausschläge: ${sa.typicalSwings || '—'}`,
+          `Sektor-Treiber: ${driversLine}`,
+          `Sektor-Kennzahlen: ${data.cobaltStatVal} | ${data.cobaltStatLbl} | Ø Score ${data.scoreVal} | Ø KGV ${data.peVal} (Spanne ${data.peSub}) | Setup: ${data.setupTitle} (${data.setupMeta})`,
+          ``,
+          `=== WATCHLIST (${data.equities.length} Titel) ===`,
+          equityBlocks,
+          ``,
+          `=== KALENDER & „UM DIE ECKE GEDACHT“-EVENTS ===`,
+          calLines,
+          ``,
+          `=== PORTFOLIO- & TRANCHEN-DATEN (PLATZHALTER FÜR PLUGIN / MANUELLE ERGÄNZUNG) ===`,
+          `- Gesamtbudget: ${pp.totalBudget || '[PLATZHALTER: Gesamtbudget]'}`,
+          `- Sicherungs-Puffer / Cash-Reserve: ${pp.safetyBuffer || '[PLATZHALTER: Sicherungs-Puffer / Cash-Reserve]'}`,
+          `- Erledigte Tranchen & bisherige Einstiege: ${pp.completedTranches || '[PLATZHALTER: Erledigte Tranchen & bisherige Einstiege]'}`,
+          `- Offene / geplante Tranchen: ${pp.openTranches || '[PLATZHALTER: Offene / geplante Tranchen]'}`,
+          `- Risikoregeln / Notizen: ${pp.notes || '[PLATZHALTER: Persönliche Positionsregeln / Max-Risk pro Trade]'}`,
+          ``,
+          `Starte jetzt mit Schritt 1 (Gesamtlage, Sektor-Check & Prioritäten-Ranking) und stelle mir danach 2–3 gezielte Fragen zu Budget/Tranchen oder meinem Fokus für den nächsten Schritt.`
+        ].join('\n');
+      }
+
+      copyPromptBtn.addEventListener('click', () => {
+        const prompt = generateSparringPrompt(currentSector);
+        fallbackCopyText(prompt);
+
+        copyPromptBtn.classList.add('is-copied');
+        copyBtnLabel.textContent = 'Kopiert';
+        copyIcon.style.display = 'none';
+        checkIcon.style.display = 'block';
+
+        if (copyTimer) window.clearTimeout(copyTimer);
+        copyTimer = window.setTimeout(() => {
+          copyPromptBtn.classList.remove('is-copied');
+          copyBtnLabel.textContent = 'Copy Prompt';
+          copyIcon.style.display = 'block';
+          checkIcon.style.display = 'none';
+        }, 1800);
+      });
+
+      applyHtmlLabels();
+      renderSectorTabs();
+      renderBriefing(currentSector, false);
+    })();
+  </script>
+</body>
+</html>
