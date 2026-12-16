@@ -2325,57 +2325,57 @@
       "swings": [
         {
           "ticker": "AVGO",
-          "expectedUpPct": 2.2,
-          "expectedDownPct": -2.4,
+          "expectedUpPct": 2.4,
+          "expectedDownPct": -2.6,
           "barPct": 30,
           "note": "Makro-Zins- & Konjunktursignal"
         },
         {
           "ticker": "GOOG",
-          "expectedUpPct": 2.2,
-          "expectedDownPct": -2.4,
+          "expectedUpPct": 1.6,
+          "expectedDownPct": -1.8,
           "barPct": 30,
           "note": "Makro-Zins- & Konjunktursignal"
         },
         {
           "ticker": "MU",
-          "expectedUpPct": 2.2,
-          "expectedDownPct": -2.4,
+          "expectedUpPct": 3.0,
+          "expectedDownPct": -3.3,
           "barPct": 30,
           "note": "Makro-Zins- & Konjunktursignal"
         },
         {
           "ticker": "STX",
-          "expectedUpPct": 2.2,
-          "expectedDownPct": -2.4,
+          "expectedUpPct": 2.8,
+          "expectedDownPct": -3.0,
           "barPct": 30,
           "note": "Makro-Zins- & Konjunktursignal"
         },
         {
           "ticker": "IBKR",
-          "expectedUpPct": 2.2,
-          "expectedDownPct": -2.4,
+          "expectedUpPct": 2.1,
+          "expectedDownPct": -2.3,
           "barPct": 30,
           "note": "Makro-Zins- & Konjunktursignal"
         },
         {
           "ticker": "GS",
-          "expectedUpPct": 2.2,
-          "expectedDownPct": -2.4,
+          "expectedUpPct": 2.7,
+          "expectedDownPct": -2.9,
           "barPct": 30,
           "note": "Makro-Zins- & Konjunktursignal"
         },
         {
           "ticker": "JPM",
-          "expectedUpPct": 2.2,
-          "expectedDownPct": -2.4,
+          "expectedUpPct": 1.7,
+          "expectedDownPct": -1.8,
           "barPct": 30,
           "note": "Makro-Zins- & Konjunktursignal"
         },
         {
           "ticker": "MS",
-          "expectedUpPct": 2.2,
-          "expectedDownPct": -2.4,
+          "expectedUpPct": 3.4,
+          "expectedDownPct": -3.7,
           "barPct": 30,
           "note": "Makro-Zins- & Konjunktursignal"
         }
@@ -2398,29 +2398,29 @@
       "swings": [
         {
           "ticker": "AVGO",
-          "expectedUpPct": 1.8,
-          "expectedDownPct": -1.6,
+          "expectedUpPct": 1.9,
+          "expectedDownPct": -1.7,
           "barPct": 24,
           "note": "Lieferketten- & Hardware-Signal"
         },
         {
           "ticker": "GOOG",
-          "expectedUpPct": 1.8,
-          "expectedDownPct": -1.6,
+          "expectedUpPct": 1.3,
+          "expectedDownPct": -1.2,
           "barPct": 24,
           "note": "Lieferketten- & Hardware-Signal"
         },
         {
           "ticker": "MU",
-          "expectedUpPct": 1.8,
-          "expectedDownPct": -1.6,
+          "expectedUpPct": 2.5,
+          "expectedDownPct": -2.2,
           "barPct": 24,
           "note": "Lieferketten- & Hardware-Signal"
         },
         {
           "ticker": "STX",
-          "expectedUpPct": 1.8,
-          "expectedDownPct": -1.6,
+          "expectedUpPct": 2.3,
+          "expectedDownPct": -2.0,
           "barPct": 24,
           "note": "Lieferketten- & Hardware-Signal"
         }
@@ -2450,19 +2450,19 @@
         },
         {
           "ticker": "GOOG",
-          "realizedPct": 0.6,
+          "realizedPct": 0.4,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "MU",
-          "realizedPct": 0.6,
+          "realizedPct": 0.8,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "STX",
-          "realizedPct": 0.6,
+          "realizedPct": 0.8,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
@@ -2474,19 +2474,19 @@
         },
         {
           "ticker": "GS",
-          "realizedPct": 0.6,
+          "realizedPct": 0.7,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "JPM",
-          "realizedPct": 0.6,
+          "realizedPct": 0.5,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "MS",
-          "realizedPct": 0.6,
+          "realizedPct": 0.7,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         }
@@ -2516,19 +2516,19 @@
         },
         {
           "ticker": "GOOG",
-          "realizedPct": 0.6,
+          "realizedPct": 0.4,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "MU",
-          "realizedPct": 0.6,
+          "realizedPct": 0.8,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "STX",
-          "realizedPct": 0.6,
+          "realizedPct": 0.8,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
@@ -2540,19 +2540,19 @@
         },
         {
           "ticker": "GS",
-          "realizedPct": 0.6,
+          "realizedPct": 0.7,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "JPM",
-          "realizedPct": 0.6,
+          "realizedPct": 0.5,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "MS",
-          "realizedPct": 0.6,
+          "realizedPct": 0.7,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         }
@@ -2582,19 +2582,19 @@
         },
         {
           "ticker": "GOOG",
-          "realizedPct": 0.6,
+          "realizedPct": 0.4,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "MU",
-          "realizedPct": 0.6,
+          "realizedPct": 0.8,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "STX",
-          "realizedPct": 0.6,
+          "realizedPct": 0.8,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
@@ -2606,19 +2606,19 @@
         },
         {
           "ticker": "GS",
-          "realizedPct": 0.6,
+          "realizedPct": 0.7,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "JPM",
-          "realizedPct": 0.6,
+          "realizedPct": 0.5,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "MS",
-          "realizedPct": 0.6,
+          "realizedPct": 0.7,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         }
@@ -2648,19 +2648,19 @@
         },
         {
           "ticker": "GOOG",
-          "realizedPct": 0.6,
+          "realizedPct": 0.4,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "MU",
-          "realizedPct": 0.6,
+          "realizedPct": 0.8,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "STX",
-          "realizedPct": 0.6,
+          "realizedPct": 0.8,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
@@ -2672,19 +2672,19 @@
         },
         {
           "ticker": "GS",
-          "realizedPct": 0.6,
+          "realizedPct": 0.7,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "JPM",
-          "realizedPct": 0.6,
+          "realizedPct": 0.5,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "MS",
-          "realizedPct": 0.6,
+          "realizedPct": 0.7,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         }
@@ -2714,19 +2714,19 @@
         },
         {
           "ticker": "GOOG",
-          "realizedPct": 0.6,
+          "realizedPct": 0.4,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "MU",
-          "realizedPct": 0.6,
+          "realizedPct": 0.8,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "STX",
-          "realizedPct": 0.6,
+          "realizedPct": 0.8,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
@@ -2738,19 +2738,19 @@
         },
         {
           "ticker": "GS",
-          "realizedPct": 0.6,
+          "realizedPct": 0.7,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "JPM",
-          "realizedPct": 0.6,
+          "realizedPct": 0.5,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "MS",
-          "realizedPct": 0.6,
+          "realizedPct": 0.7,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         }
@@ -2780,19 +2780,19 @@
         },
         {
           "ticker": "GOOG",
-          "realizedPct": 0.6,
+          "realizedPct": 0.4,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "MU",
-          "realizedPct": 0.6,
+          "realizedPct": 0.8,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "STX",
-          "realizedPct": 0.6,
+          "realizedPct": 0.8,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
@@ -2804,19 +2804,19 @@
         },
         {
           "ticker": "GS",
-          "realizedPct": 0.6,
+          "realizedPct": 0.7,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "JPM",
-          "realizedPct": 0.6,
+          "realizedPct": 0.5,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "MS",
-          "realizedPct": 0.6,
+          "realizedPct": 0.7,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         }
@@ -2846,19 +2846,19 @@
         },
         {
           "ticker": "GOOG",
-          "realizedPct": 0.6,
+          "realizedPct": 0.4,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "MU",
-          "realizedPct": 0.6,
+          "realizedPct": 0.8,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "STX",
-          "realizedPct": 0.6,
+          "realizedPct": 0.8,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
@@ -2870,19 +2870,19 @@
         },
         {
           "ticker": "GS",
-          "realizedPct": 0.6,
+          "realizedPct": 0.7,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "JPM",
-          "realizedPct": 0.6,
+          "realizedPct": 0.5,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "MS",
-          "realizedPct": 0.6,
+          "realizedPct": 0.7,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         }
@@ -2906,57 +2906,57 @@
       "swings": [
         {
           "ticker": "AVGO",
-          "expectedUpPct": 2.3,
-          "expectedDownPct": -2.3,
+          "expectedUpPct": 2.5,
+          "expectedDownPct": -2.5,
           "barPct": 27,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "GOOG",
-          "expectedUpPct": 2.3,
-          "expectedDownPct": -2.3,
+          "expectedUpPct": 1.7,
+          "expectedDownPct": -1.7,
           "barPct": 27,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "MU",
-          "expectedUpPct": 2.3,
-          "expectedDownPct": -2.3,
+          "expectedUpPct": 3.2,
+          "expectedDownPct": -3.2,
           "barPct": 27,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "STX",
-          "expectedUpPct": 2.3,
-          "expectedDownPct": -2.3,
+          "expectedUpPct": 2.9,
+          "expectedDownPct": -2.9,
           "barPct": 27,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "IBKR",
-          "expectedUpPct": 2.3,
-          "expectedDownPct": -2.3,
+          "expectedUpPct": 2.2,
+          "expectedDownPct": -2.2,
           "barPct": 27,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "GS",
-          "expectedUpPct": 2.3,
-          "expectedDownPct": -2.3,
+          "expectedUpPct": 2.8,
+          "expectedDownPct": -2.8,
           "barPct": 27,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "JPM",
-          "expectedUpPct": 2.3,
-          "expectedDownPct": -2.3,
+          "expectedUpPct": 1.7,
+          "expectedDownPct": -1.7,
           "barPct": 27,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "MS",
-          "expectedUpPct": 2.3,
-          "expectedDownPct": -2.3,
+          "expectedUpPct": 2.6,
+          "expectedDownPct": -2.6,
           "barPct": 27,
           "note": "Sektor-/Ketten-Impuls"
         }
@@ -2980,57 +2980,57 @@
       "swings": [
         {
           "ticker": "AVGO",
-          "expectedUpPct": 2.3,
-          "expectedDownPct": -2.3,
+          "expectedUpPct": 2.5,
+          "expectedDownPct": -2.5,
           "barPct": 27,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "GOOG",
-          "expectedUpPct": 2.3,
-          "expectedDownPct": -2.3,
+          "expectedUpPct": 1.7,
+          "expectedDownPct": -1.7,
           "barPct": 27,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "MU",
-          "expectedUpPct": 2.3,
-          "expectedDownPct": -2.3,
+          "expectedUpPct": 3.2,
+          "expectedDownPct": -3.2,
           "barPct": 27,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "STX",
-          "expectedUpPct": 2.3,
-          "expectedDownPct": -2.3,
+          "expectedUpPct": 2.9,
+          "expectedDownPct": -2.9,
           "barPct": 27,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "IBKR",
-          "expectedUpPct": 2.3,
-          "expectedDownPct": -2.3,
+          "expectedUpPct": 2.2,
+          "expectedDownPct": -2.2,
           "barPct": 27,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "GS",
-          "expectedUpPct": 2.3,
-          "expectedDownPct": -2.3,
+          "expectedUpPct": 2.8,
+          "expectedDownPct": -2.8,
           "barPct": 27,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "JPM",
-          "expectedUpPct": 2.3,
-          "expectedDownPct": -2.3,
+          "expectedUpPct": 1.7,
+          "expectedDownPct": -1.7,
           "barPct": 27,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "MS",
-          "expectedUpPct": 2.3,
-          "expectedDownPct": -2.3,
+          "expectedUpPct": 2.6,
+          "expectedDownPct": -2.6,
           "barPct": 27,
           "note": "Sektor-/Ketten-Impuls"
         }
@@ -3054,57 +3054,57 @@
       "swings": [
         {
           "ticker": "AVGO",
-          "expectedUpPct": 2.3,
-          "expectedDownPct": -2.3,
+          "expectedUpPct": 2.5,
+          "expectedDownPct": -2.5,
           "barPct": 27,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "GOOG",
-          "expectedUpPct": 2.3,
-          "expectedDownPct": -2.3,
+          "expectedUpPct": 1.7,
+          "expectedDownPct": -1.7,
           "barPct": 27,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "MU",
-          "expectedUpPct": 2.3,
-          "expectedDownPct": -2.3,
+          "expectedUpPct": 3.2,
+          "expectedDownPct": -3.2,
           "barPct": 27,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "STX",
-          "expectedUpPct": 2.3,
-          "expectedDownPct": -2.3,
+          "expectedUpPct": 2.9,
+          "expectedDownPct": -2.9,
           "barPct": 27,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "IBKR",
-          "expectedUpPct": 2.3,
-          "expectedDownPct": -2.3,
+          "expectedUpPct": 2.2,
+          "expectedDownPct": -2.2,
           "barPct": 27,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "GS",
-          "expectedUpPct": 2.3,
-          "expectedDownPct": -2.3,
+          "expectedUpPct": 2.8,
+          "expectedDownPct": -2.8,
           "barPct": 27,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "JPM",
-          "expectedUpPct": 2.3,
-          "expectedDownPct": -2.3,
+          "expectedUpPct": 1.7,
+          "expectedDownPct": -1.7,
           "barPct": 27,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "MS",
-          "expectedUpPct": 2.3,
-          "expectedDownPct": -2.3,
+          "expectedUpPct": 2.6,
+          "expectedDownPct": -2.6,
           "barPct": 27,
           "note": "Sektor-/Ketten-Impuls"
         }
@@ -3128,57 +3128,57 @@
       "swings": [
         {
           "ticker": "AVGO",
-          "expectedUpPct": 2.3,
-          "expectedDownPct": -2.3,
+          "expectedUpPct": 2.5,
+          "expectedDownPct": -2.5,
           "barPct": 27,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "GOOG",
-          "expectedUpPct": 2.3,
-          "expectedDownPct": -2.3,
+          "expectedUpPct": 1.7,
+          "expectedDownPct": -1.7,
           "barPct": 27,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "MU",
-          "expectedUpPct": 2.3,
-          "expectedDownPct": -2.3,
+          "expectedUpPct": 3.2,
+          "expectedDownPct": -3.2,
           "barPct": 27,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "STX",
-          "expectedUpPct": 2.3,
-          "expectedDownPct": -2.3,
+          "expectedUpPct": 2.9,
+          "expectedDownPct": -2.9,
           "barPct": 27,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "IBKR",
-          "expectedUpPct": 2.3,
-          "expectedDownPct": -2.3,
+          "expectedUpPct": 2.2,
+          "expectedDownPct": -2.2,
           "barPct": 27,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "GS",
-          "expectedUpPct": 2.3,
-          "expectedDownPct": -2.3,
+          "expectedUpPct": 2.8,
+          "expectedDownPct": -2.8,
           "barPct": 27,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "JPM",
-          "expectedUpPct": 2.3,
-          "expectedDownPct": -2.3,
+          "expectedUpPct": 1.7,
+          "expectedDownPct": -1.7,
           "barPct": 27,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "MS",
-          "expectedUpPct": 2.3,
-          "expectedDownPct": -2.3,
+          "expectedUpPct": 2.6,
+          "expectedDownPct": -2.6,
           "barPct": 27,
           "note": "Sektor-/Ketten-Impuls"
         }
@@ -3201,25 +3201,25 @@
       "swings": [
         {
           "ticker": "AVGO",
-          "realizedPct": 0.8,
+          "realizedPct": 0.9,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "GOOG",
-          "realizedPct": 0.8,
+          "realizedPct": 0.6,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "MU",
-          "realizedPct": 0.8,
+          "realizedPct": 1.1,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "STX",
-          "realizedPct": 0.8,
+          "realizedPct": 1.0,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         }
@@ -3242,25 +3242,25 @@
       "swings": [
         {
           "ticker": "IBKR",
-          "realizedPct": 1.1,
+          "realizedPct": 1.4,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "GS",
-          "realizedPct": 1.1,
+          "realizedPct": 1.3,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "JPM",
-          "realizedPct": 1.1,
+          "realizedPct": 0.8,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "MS",
-          "realizedPct": 1.1,
+          "realizedPct": 1.2,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         }
@@ -3283,25 +3283,25 @@
       "swings": [
         {
           "ticker": "IBKR",
-          "realizedPct": 0.9,
+          "realizedPct": 0.8,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "GS",
-          "realizedPct": 0.9,
+          "realizedPct": 1.1,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "JPM",
-          "realizedPct": 0.9,
+          "realizedPct": 0.7,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "MS",
-          "realizedPct": 0.9,
+          "realizedPct": 1.0,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         }
@@ -3324,25 +3324,25 @@
       "swings": [
         {
           "ticker": "AVGO",
-          "realizedPct": 2.5,
+          "realizedPct": 2.7,
           "barPct": 30,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "GOOG",
-          "realizedPct": 2.5,
+          "realizedPct": 1.9,
           "barPct": 30,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "MU",
-          "realizedPct": 2.5,
+          "realizedPct": 4.7,
           "barPct": 30,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "STX",
-          "realizedPct": 2.5,
+          "realizedPct": 3.1,
           "barPct": 30,
           "note": "Sektor-/Ketten-Impuls"
         }
@@ -3371,19 +3371,19 @@
         },
         {
           "ticker": "GOOG",
-          "realizedPct": 0.7,
+          "realizedPct": 0.5,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "MU",
-          "realizedPct": 0.7,
+          "realizedPct": 1.0,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "STX",
-          "realizedPct": 0.7,
+          "realizedPct": 0.9,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         }
@@ -3406,25 +3406,25 @@
       "swings": [
         {
           "ticker": "IBKR",
-          "realizedPct": 1.2,
+          "realizedPct": 1.1,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "GS",
-          "realizedPct": 1.2,
+          "realizedPct": 1.5,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "JPM",
-          "realizedPct": 1.2,
+          "realizedPct": 0.9,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "MS",
-          "realizedPct": 1.2,
+          "realizedPct": 1.4,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         }
@@ -3447,25 +3447,25 @@
       "swings": [
         {
           "ticker": "AVGO",
-          "realizedPct": 1.4,
+          "realizedPct": 1.5,
           "barPct": 16,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "GOOG",
-          "realizedPct": 1.4,
+          "realizedPct": 1.0,
           "barPct": 16,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "MU",
-          "realizedPct": 1.4,
+          "realizedPct": 1.9,
           "barPct": 16,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "STX",
-          "realizedPct": 1.4,
+          "realizedPct": 1.8,
           "barPct": 16,
           "note": "Sektor-/Ketten-Impuls"
         }
@@ -3494,19 +3494,19 @@
         },
         {
           "ticker": "GS",
-          "realizedPct": 0.6,
+          "realizedPct": 1.0,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "JPM",
-          "realizedPct": 0.6,
+          "realizedPct": 0.5,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "MS",
-          "realizedPct": 0.6,
+          "realizedPct": 0.7,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         }
@@ -3529,25 +3529,25 @@
       "swings": [
         {
           "ticker": "AVGO",
-          "realizedPct": 1.5,
+          "realizedPct": 1.6,
           "barPct": 18,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "GOOG",
-          "realizedPct": 1.5,
+          "realizedPct": 1.1,
           "barPct": 18,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "MU",
-          "realizedPct": 1.5,
+          "realizedPct": 2.1,
           "barPct": 18,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "STX",
-          "realizedPct": 1.5,
+          "realizedPct": 1.9,
           "barPct": 18,
           "note": "Sektor-/Ketten-Impuls"
         }
@@ -3570,25 +3570,25 @@
       "swings": [
         {
           "ticker": "AVGO",
-          "realizedPct": 1.3,
+          "realizedPct": 1.4,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "GOOG",
-          "realizedPct": 1.3,
+          "realizedPct": 1.0,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "MU",
-          "realizedPct": 1.3,
+          "realizedPct": 1.8,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "STX",
-          "realizedPct": 1.3,
+          "realizedPct": 1.6,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         }
@@ -3617,19 +3617,19 @@
         },
         {
           "ticker": "GS",
-          "realizedPct": 0.5,
+          "realizedPct": 0.6,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "JPM",
-          "realizedPct": 0.5,
+          "realizedPct": 0.4,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "MS",
-          "realizedPct": 0.5,
+          "realizedPct": 0.6,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         }
@@ -3652,25 +3652,25 @@
       "swings": [
         {
           "ticker": "AVGO",
-          "realizedPct": 1.1,
+          "realizedPct": 1.2,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "GOOG",
-          "realizedPct": 1.1,
+          "realizedPct": 0.8,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "MU",
-          "realizedPct": 1.1,
+          "realizedPct": 1.5,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "STX",
-          "realizedPct": 1.1,
+          "realizedPct": 1.4,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         }
@@ -3699,19 +3699,19 @@
         },
         {
           "ticker": "GS",
-          "realizedPct": 0.4,
+          "realizedPct": 0.5,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "JPM",
-          "realizedPct": 0.4,
+          "realizedPct": 0.3,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "MS",
-          "realizedPct": 0.4,
+          "realizedPct": 0.5,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         }
@@ -3734,25 +3734,25 @@
       "swings": [
         {
           "ticker": "IBKR",
-          "realizedPct": 1.2,
+          "realizedPct": 1.5,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "GS",
-          "realizedPct": 1.2,
+          "realizedPct": 1.5,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "JPM",
-          "realizedPct": 1.2,
+          "realizedPct": 0.9,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "MS",
-          "realizedPct": 1.2,
+          "realizedPct": 1.4,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         }
@@ -3775,25 +3775,25 @@
       "swings": [
         {
           "ticker": "AVGO",
-          "realizedPct": 1.9,
+          "realizedPct": 2.0,
           "barPct": 22,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "GOOG",
-          "realizedPct": 1.9,
+          "realizedPct": 1.4,
           "barPct": 22,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "MU",
-          "realizedPct": 1.9,
+          "realizedPct": 2.6,
           "barPct": 22,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "STX",
-          "realizedPct": 1.9,
+          "realizedPct": 2.4,
           "barPct": 22,
           "note": "Sektor-/Ketten-Impuls"
         }
@@ -3822,19 +3822,19 @@
         },
         {
           "ticker": "GS",
-          "realizedPct": 0.7,
+          "realizedPct": 0.9,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "JPM",
-          "realizedPct": 0.7,
+          "realizedPct": 0.5,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "MS",
-          "realizedPct": 0.7,
+          "realizedPct": 0.8,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         }
@@ -3863,19 +3863,19 @@
         },
         {
           "ticker": "GOOG",
-          "realizedPct": -0.6,
+          "realizedPct": -0.4,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "MU",
-          "realizedPct": -0.6,
+          "realizedPct": -0.8,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "STX",
-          "realizedPct": -0.6,
+          "realizedPct": -0.8,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         }
@@ -3898,25 +3898,25 @@
       "swings": [
         {
           "ticker": "AVGO",
-          "realizedPct": -1.1,
+          "realizedPct": -1.2,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "GOOG",
-          "realizedPct": -1.1,
+          "realizedPct": -0.8,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "MU",
-          "realizedPct": -1.1,
+          "realizedPct": -1.5,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "STX",
-          "realizedPct": -1.1,
+          "realizedPct": -1.4,
           "barPct": 15,
           "note": "Sektor-/Ketten-Impuls"
         }
@@ -3939,29 +3939,29 @@
       "swings": [
         {
           "ticker": "AVGO",
-          "expectedUpPct": 1.7,
-          "expectedDownPct": -1.5,
+          "expectedUpPct": 1.8,
+          "expectedDownPct": -1.6,
           "barPct": 20,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "GOOG",
-          "expectedUpPct": 1.7,
-          "expectedDownPct": -1.5,
+          "expectedUpPct": 1.3,
+          "expectedDownPct": -1.1,
           "barPct": 20,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "MU",
-          "expectedUpPct": 1.7,
-          "expectedDownPct": -1.5,
+          "expectedUpPct": 2.3,
+          "expectedDownPct": -2.1,
           "barPct": 20,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "STX",
-          "expectedUpPct": 1.7,
-          "expectedDownPct": -1.5,
+          "expectedUpPct": 2.1,
+          "expectedDownPct": -1.9,
           "barPct": 20,
           "note": "Sektor-/Ketten-Impuls"
         }
@@ -3984,29 +3984,29 @@
       "swings": [
         {
           "ticker": "IBKR",
-          "expectedUpPct": 2.0,
-          "expectedDownPct": -1.8,
+          "expectedUpPct": 1.9,
+          "expectedDownPct": -1.7,
           "barPct": 24,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "GS",
-          "expectedUpPct": 2.0,
-          "expectedDownPct": -1.8,
+          "expectedUpPct": 2.4,
+          "expectedDownPct": -2.2,
           "barPct": 24,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "JPM",
-          "expectedUpPct": 2.0,
-          "expectedDownPct": -1.8,
+          "expectedUpPct": 1.5,
+          "expectedDownPct": -1.4,
           "barPct": 24,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "MS",
-          "expectedUpPct": 2.0,
-          "expectedDownPct": -1.8,
+          "expectedUpPct": 2.3,
+          "expectedDownPct": -2.0,
           "barPct": 24,
           "note": "Sektor-/Ketten-Impuls"
         }
@@ -4029,29 +4029,29 @@
       "swings": [
         {
           "ticker": "IBKR",
-          "expectedUpPct": 1.6,
-          "expectedDownPct": -1.5,
+          "expectedUpPct": 1.5,
+          "expectedDownPct": -1.4,
           "barPct": 20,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "GS",
-          "expectedUpPct": 1.6,
-          "expectedDownPct": -1.5,
+          "expectedUpPct": 2.0,
+          "expectedDownPct": -1.8,
           "barPct": 20,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "JPM",
-          "expectedUpPct": 1.6,
-          "expectedDownPct": -1.5,
+          "expectedUpPct": 1.2,
+          "expectedDownPct": -1.1,
           "barPct": 20,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "MS",
-          "expectedUpPct": 1.6,
-          "expectedDownPct": -1.5,
+          "expectedUpPct": 1.8,
+          "expectedDownPct": -1.7,
           "barPct": 20,
           "note": "Sektor-/Ketten-Impuls"
         }
@@ -4074,29 +4074,29 @@
       "swings": [
         {
           "ticker": "AVGO",
-          "expectedUpPct": 2.8,
-          "expectedDownPct": -2.6,
+          "expectedUpPct": 3.0,
+          "expectedDownPct": -2.8,
           "barPct": 33,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "GOOG",
-          "expectedUpPct": 2.8,
-          "expectedDownPct": -2.6,
+          "expectedUpPct": 2.1,
+          "expectedDownPct": -1.9,
           "barPct": 33,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "MU",
-          "expectedUpPct": 2.8,
-          "expectedDownPct": -2.6,
+          "expectedUpPct": 3.9,
+          "expectedDownPct": -3.6,
           "barPct": 33,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "STX",
-          "expectedUpPct": 2.8,
-          "expectedDownPct": -2.6,
+          "expectedUpPct": 3.5,
+          "expectedDownPct": -3.3,
           "barPct": 33,
           "note": "Sektor-/Ketten-Impuls"
         }
@@ -4119,29 +4119,29 @@
       "swings": [
         {
           "ticker": "IBKR",
-          "expectedUpPct": 1.5,
-          "expectedDownPct": -1.5,
+          "expectedUpPct": 1.4,
+          "expectedDownPct": -1.4,
           "barPct": 20,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "GS",
-          "expectedUpPct": 1.5,
-          "expectedDownPct": -1.5,
+          "expectedUpPct": 1.8,
+          "expectedDownPct": -1.8,
           "barPct": 20,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "JPM",
-          "expectedUpPct": 1.5,
-          "expectedDownPct": -1.5,
+          "expectedUpPct": 1.1,
+          "expectedDownPct": -1.1,
           "barPct": 20,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "MS",
-          "expectedUpPct": 1.5,
-          "expectedDownPct": -1.5,
+          "expectedUpPct": 1.7,
+          "expectedDownPct": -1.7,
           "barPct": 20,
           "note": "Sektor-/Ketten-Impuls"
         }
@@ -4164,29 +4164,29 @@
       "swings": [
         {
           "ticker": "AVGO",
-          "expectedUpPct": 2.6,
-          "expectedDownPct": -2.4,
+          "expectedUpPct": 2.8,
+          "expectedDownPct": -2.6,
           "barPct": 31,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "GOOG",
-          "expectedUpPct": 2.6,
-          "expectedDownPct": -2.4,
+          "expectedUpPct": 1.9,
+          "expectedDownPct": -1.8,
           "barPct": 31,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "MU",
-          "expectedUpPct": 2.6,
-          "expectedDownPct": -2.4,
+          "expectedUpPct": 3.6,
+          "expectedDownPct": -3.3,
           "barPct": 31,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "STX",
-          "expectedUpPct": 2.6,
-          "expectedDownPct": -2.4,
+          "expectedUpPct": 3.3,
+          "expectedDownPct": -3.0,
           "barPct": 31,
           "note": "Sektor-/Ketten-Impuls"
         }
@@ -4209,29 +4209,29 @@
       "swings": [
         {
           "ticker": "IBKR",
-          "expectedUpPct": 1.4,
-          "expectedDownPct": -1.5,
+          "expectedUpPct": 1.3,
+          "expectedDownPct": -1.4,
           "barPct": 20,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "GS",
-          "expectedUpPct": 1.4,
-          "expectedDownPct": -1.5,
+          "expectedUpPct": 1.7,
+          "expectedDownPct": -1.8,
           "barPct": 20,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "JPM",
-          "expectedUpPct": 1.4,
-          "expectedDownPct": -1.5,
+          "expectedUpPct": 1.1,
+          "expectedDownPct": -1.1,
           "barPct": 20,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "MS",
-          "expectedUpPct": 1.4,
-          "expectedDownPct": -1.5,
+          "expectedUpPct": 1.6,
+          "expectedDownPct": -1.7,
           "barPct": 20,
           "note": "Sektor-/Ketten-Impuls"
         }
@@ -4254,29 +4254,29 @@
       "swings": [
         {
           "ticker": "AVGO",
-          "expectedUpPct": 2.1,
-          "expectedDownPct": -1.9,
+          "expectedUpPct": 2.2,
+          "expectedDownPct": -2.0,
           "barPct": 25,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "GOOG",
-          "expectedUpPct": 2.1,
-          "expectedDownPct": -1.9,
+          "expectedUpPct": 1.6,
+          "expectedDownPct": -1.4,
           "barPct": 25,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "MU",
-          "expectedUpPct": 2.1,
-          "expectedDownPct": -1.9,
+          "expectedUpPct": 2.9,
+          "expectedDownPct": -2.6,
           "barPct": 25,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "STX",
-          "expectedUpPct": 2.1,
-          "expectedDownPct": -1.9,
+          "expectedUpPct": 2.6,
+          "expectedDownPct": -2.4,
           "barPct": 25,
           "note": "Sektor-/Ketten-Impuls"
         }
@@ -4299,29 +4299,29 @@
       "swings": [
         {
           "ticker": "AVGO",
-          "expectedUpPct": 2.5,
-          "expectedDownPct": -2.3,
+          "expectedUpPct": 2.7,
+          "expectedDownPct": -2.5,
           "barPct": 30,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "GOOG",
-          "expectedUpPct": 2.5,
-          "expectedDownPct": -2.3,
+          "expectedUpPct": 1.9,
+          "expectedDownPct": -1.7,
           "barPct": 30,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "MU",
-          "expectedUpPct": 2.5,
-          "expectedDownPct": -2.3,
+          "expectedUpPct": 3.4,
+          "expectedDownPct": -3.2,
           "barPct": 30,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "STX",
-          "expectedUpPct": 2.5,
-          "expectedDownPct": -2.3,
+          "expectedUpPct": 3.1,
+          "expectedDownPct": -2.9,
           "barPct": 30,
           "note": "Sektor-/Ketten-Impuls"
         }
@@ -4344,29 +4344,29 @@
       "swings": [
         {
           "ticker": "IBKR",
-          "expectedUpPct": 1.5,
-          "expectedDownPct": -1.4,
+          "expectedUpPct": 1.4,
+          "expectedDownPct": -1.3,
           "barPct": 20,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "GS",
-          "expectedUpPct": 1.5,
-          "expectedDownPct": -1.4,
+          "expectedUpPct": 1.8,
+          "expectedDownPct": -1.7,
           "barPct": 20,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "JPM",
-          "expectedUpPct": 1.5,
-          "expectedDownPct": -1.4,
+          "expectedUpPct": 1.1,
+          "expectedDownPct": -1.1,
           "barPct": 20,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "MS",
-          "expectedUpPct": 1.5,
-          "expectedDownPct": -1.4,
+          "expectedUpPct": 1.7,
+          "expectedDownPct": -1.6,
           "barPct": 20,
           "note": "Sektor-/Ketten-Impuls"
         }
@@ -4389,29 +4389,29 @@
       "swings": [
         {
           "ticker": "IBKR",
-          "expectedUpPct": 2.2,
-          "expectedDownPct": -1.8,
+          "expectedUpPct": 2.8,
+          "expectedDownPct": -2.3,
           "barPct": 26,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "GS",
-          "expectedUpPct": 2.2,
-          "expectedDownPct": -1.8,
+          "expectedUpPct": 2.7,
+          "expectedDownPct": -2.2,
           "barPct": 26,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "JPM",
-          "expectedUpPct": 2.2,
-          "expectedDownPct": -1.8,
+          "expectedUpPct": 1.7,
+          "expectedDownPct": -1.4,
           "barPct": 26,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "MS",
-          "expectedUpPct": 2.2,
-          "expectedDownPct": -1.8,
+          "expectedUpPct": 2.5,
+          "expectedDownPct": -2.0,
           "barPct": 26,
           "note": "Sektor-/Ketten-Impuls"
         }
@@ -4434,29 +4434,29 @@
       "swings": [
         {
           "ticker": "IBKR",
-          "expectedUpPct": 1.5,
-          "expectedDownPct": -1.5,
+          "expectedUpPct": 1.4,
+          "expectedDownPct": -1.4,
           "barPct": 20,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "GS",
-          "expectedUpPct": 1.5,
-          "expectedDownPct": -1.5,
+          "expectedUpPct": 1.8,
+          "expectedDownPct": -1.8,
           "barPct": 20,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "JPM",
-          "expectedUpPct": 1.5,
-          "expectedDownPct": -1.5,
+          "expectedUpPct": 1.1,
+          "expectedDownPct": -1.1,
           "barPct": 20,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "MS",
-          "expectedUpPct": 1.5,
-          "expectedDownPct": -1.5,
+          "expectedUpPct": 1.7,
+          "expectedDownPct": -1.7,
           "barPct": 20,
           "note": "Sektor-/Ketten-Impuls"
         }
@@ -4479,29 +4479,29 @@
       "swings": [
         {
           "ticker": "AVGO",
-          "expectedUpPct": 2.2,
-          "expectedDownPct": -2.0,
+          "expectedUpPct": 2.4,
+          "expectedDownPct": -2.1,
           "barPct": 26,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "GOOG",
-          "expectedUpPct": 2.2,
-          "expectedDownPct": -2.0,
+          "expectedUpPct": 1.6,
+          "expectedDownPct": -1.5,
           "barPct": 26,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "MU",
-          "expectedUpPct": 2.2,
-          "expectedDownPct": -2.0,
+          "expectedUpPct": 3.0,
+          "expectedDownPct": -2.8,
           "barPct": 26,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "STX",
-          "expectedUpPct": 2.2,
-          "expectedDownPct": -2.0,
+          "expectedUpPct": 2.8,
+          "expectedDownPct": -2.5,
           "barPct": 26,
           "note": "Sektor-/Ketten-Impuls"
         }
@@ -4524,29 +4524,29 @@
       "swings": [
         {
           "ticker": "AVGO",
-          "expectedUpPct": 2.6,
-          "expectedDownPct": -2.4,
+          "expectedUpPct": 2.8,
+          "expectedDownPct": -2.6,
           "barPct": 31,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "GOOG",
-          "expectedUpPct": 2.6,
-          "expectedDownPct": -2.4,
+          "expectedUpPct": 1.9,
+          "expectedDownPct": -1.8,
           "barPct": 31,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "MU",
-          "expectedUpPct": 2.6,
-          "expectedDownPct": -2.4,
+          "expectedUpPct": 3.6,
+          "expectedDownPct": -3.3,
           "barPct": 31,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "STX",
-          "expectedUpPct": 2.6,
-          "expectedDownPct": -2.4,
+          "expectedUpPct": 3.3,
+          "expectedDownPct": -3.0,
           "barPct": 31,
           "note": "Sektor-/Ketten-Impuls"
         }
@@ -4569,29 +4569,29 @@
       "swings": [
         {
           "ticker": "AVGO",
-          "expectedUpPct": 2.4,
-          "expectedDownPct": -2.2,
+          "expectedUpPct": 2.6,
+          "expectedDownPct": -2.4,
           "barPct": 28,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "GOOG",
-          "expectedUpPct": 2.4,
-          "expectedDownPct": -2.2,
+          "expectedUpPct": 1.8,
+          "expectedDownPct": -1.6,
           "barPct": 28,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "MU",
-          "expectedUpPct": 2.4,
-          "expectedDownPct": -2.2,
+          "expectedUpPct": 3.3,
+          "expectedDownPct": -3.0,
           "barPct": 28,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "STX",
-          "expectedUpPct": 2.4,
-          "expectedDownPct": -2.2,
+          "expectedUpPct": 3.0,
+          "expectedDownPct": -2.8,
           "barPct": 28,
           "note": "Sektor-/Ketten-Impuls"
         }
@@ -4614,29 +4614,29 @@
       "swings": [
         {
           "ticker": "IBKR",
-          "expectedUpPct": 1.9,
-          "expectedDownPct": -1.8,
+          "expectedUpPct": 1.8,
+          "expectedDownPct": -1.7,
           "barPct": 22,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "GS",
-          "expectedUpPct": 1.9,
-          "expectedDownPct": -1.8,
+          "expectedUpPct": 2.3,
+          "expectedDownPct": -2.2,
           "barPct": 22,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "JPM",
-          "expectedUpPct": 1.9,
-          "expectedDownPct": -1.8,
+          "expectedUpPct": 1.4,
+          "expectedDownPct": -1.4,
           "barPct": 22,
           "note": "Sektor-/Ketten-Impuls"
         },
         {
           "ticker": "MS",
-          "expectedUpPct": 1.9,
-          "expectedDownPct": -1.8,
+          "expectedUpPct": 2.1,
+          "expectedDownPct": -2.0,
           "barPct": 22,
           "note": "Sektor-/Ketten-Impuls"
         }
