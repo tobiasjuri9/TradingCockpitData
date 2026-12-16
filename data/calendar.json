@@ -1,0 +1,2303 @@
+{
+  "defaultMonthIndex": 3,
+  "defaultSelectedDate": "2026-12-17",
+  "months": [
+    {
+      "key": "2026-09",
+      "year": 2026,
+      "monthIndex": 8,
+      "label": "September 2026",
+      "short": "Sep 26"
+    },
+    {
+      "key": "2026-10",
+      "year": 2026,
+      "monthIndex": 9,
+      "label": "Oktober 2026",
+      "short": "Okt 26"
+    },
+    {
+      "key": "2026-11",
+      "year": 2026,
+      "monthIndex": 10,
+      "label": "November 2026",
+      "short": "Nov 26"
+    },
+    {
+      "key": "2026-12",
+      "year": 2026,
+      "monthIndex": 11,
+      "label": "Dezember 2026",
+      "short": "Dez 26"
+    },
+    {
+      "key": "2027-01",
+      "year": 2027,
+      "monthIndex": 0,
+      "label": "Januar 2027",
+      "short": "Jan 27"
+    },
+    {
+      "key": "2027-02",
+      "year": 2027,
+      "monthIndex": 1,
+      "label": "Februar 2027",
+      "short": "Feb 27"
+    },
+    {
+      "key": "2027-03",
+      "year": 2027,
+      "monthIndex": 2,
+      "label": "März 2027",
+      "short": "Mär 27"
+    }
+  ],
+  "events": [
+    {
+      "id": "technology-2026-09-04-1",
+      "date": "2026-09-04",
+      "time": "14:30 CET",
+      "shortLabel": "US-NFP (Aug)",
+      "title": "US-Arbeitsmarktbericht (Non-Farm Payrolls August)",
+      "prio": "Mittel",
+      "impactType": "indirect",
+      "sourceEntity": "US-BLS / Makro",
+      "sectors": [
+        "technology"
+      ],
+      "about": "Monatliche US-Beschäftigungszahlen und Lohnentwicklung als Taktgeber für Zinserwartungen und Staatsanleiherenditen.",
+      "outcome": "Solide Arbeitsmarktdaten stützten Konjunkturoptimismus, hielten aber Zinsängste wach; Zykliker und Speicherwerte reagierten volatiler.",
+      "cornerThought": "Starke US-Jobdaten stützen zwar Cloud-/IT-Budgets (GOOG, AVGO), halten aber die Fed auf restriktiverem Kurs, was hoch bewertete Hardware-Zykliker (MU, STX) ausbremst.",
+      "swings": [
+        {
+          "ticker": "AVGO",
+          "barPct": 24,
+          "note": "Leichte Zinsreaktion",
+          "realizedPct": -1.4
+        },
+        {
+          "ticker": "GOOG",
+          "barPct": 18,
+          "note": "Stabiler Mega-Cap-Anker",
+          "realizedPct": -0.9
+        },
+        {
+          "ticker": "MU",
+          "barPct": 48,
+          "note": "Höhere Zyklik-Sensitivität",
+          "realizedPct": -3.2
+        },
+        {
+          "ticker": "STX",
+          "barPct": 38,
+          "note": "Leichter Rücksetzer",
+          "realizedPct": -2.5
+        }
+      ]
+    },
+    {
+      "id": "technology-2026-09-16-2",
+      "date": "2026-09-16",
+      "time": "20:00 CET",
+      "shortLabel": "FOMC & SEP",
+      "title": "FOMC-Zinsentscheid & Dot Plot (September)",
+      "prio": "Hoch",
+      "impactType": "indirect",
+      "sourceEntity": "Federal Reserve",
+      "sectors": [
+        "technology"
+      ],
+      "about": "Geldpolitische Entscheidung der US-Notenbank inklusive aktualisierter Konjunktur- und Zinsprojektionen (Dot Plot).",
+      "outcome": "Die straffere Zinsrhetorik für den Herbst erhöhte die Diskontierungszinsen und leitete eine mehrwöchige Korrektur von den Sommerhochs ein.",
+      "cornerThought": "Steigende Leitzinserwartungen treffen zuerst Langläufer-Wachstumsstories und kapitalintensive Speicher-/Storage-Titel (MU, STX), während Cash-Maschinen (GOOG) relativen Schutz bieten.",
+      "swings": [
+        {
+          "ticker": "AVGO",
+          "barPct": 42,
+          "note": "Multiple-Kompression",
+          "realizedPct": -2.8
+        },
+        {
+          "ticker": "GOOG",
+          "barPct": 26,
+          "note": "Relative Stärke",
+          "realizedPct": -1.6
+        },
+        {
+          "ticker": "MU",
+          "barPct": 68,
+          "note": "Starker Abgabedruck",
+          "realizedPct": -4.9
+        },
+        {
+          "ticker": "STX",
+          "barPct": 62,
+          "note": "Korrektur ab Hoch",
+          "realizedPct": -4.4
+        }
+      ]
+    },
+    {
+      "id": "technology-2026-09-18-3",
+      "date": "2026-09-18",
+      "time": "15:30 CET",
+      "shortLabel": "Triple Witching",
+      "title": "Triple Witching & Sektor-Rebalancing",
+      "prio": "Hoch",
+      "impactType": "indirect",
+      "sourceEntity": "Derivate / Index-Flows",
+      "sectors": [
+        "technology"
+      ],
+      "about": "Dreifacher Verfallstag von Aktienoptionen, Indexoptionen und Futures inklusive ETF-Gewichtungsanpassungen.",
+      "outcome": "Erhöhtes Verfallsvolumen beschleunigte Umschichtungen aus stark gelaufenen Halbleiter- und Storage-Werten in defensive Cashflows.",
+      "cornerThought": "Mechanische Index- und Options-Flows zwingen passive Fonds zum Rebalancing: Titel mit hoher Volatilität (MU, STX) dienen bei Risikoabbau oft als Liquiditätsquelle.",
+      "swings": [
+        {
+          "ticker": "AVGO",
+          "barPct": 28,
+          "note": "Institutionelle Zuflüsse",
+          "realizedPct": 1.8
+        },
+        {
+          "ticker": "GOOG",
+          "barPct": 16,
+          "note": "Ruhiger Index-Flow",
+          "realizedPct": 0.7
+        },
+        {
+          "ticker": "MU",
+          "barPct": 52,
+          "note": "Gewinnmitnahmen",
+          "realizedPct": -3.6
+        },
+        {
+          "ticker": "STX",
+          "barPct": 45,
+          "note": "Verfalls-Volatilität",
+          "realizedPct": -3.1
+        }
+      ]
+    },
+    {
+      "id": "technology-2026-10-14-4",
+      "date": "2026-10-14",
+      "time": "07:00 CET",
+      "shortLabel": "ASML Q3",
+      "title": "ASML Q3-Zahlen & EUV-Auftragseingang",
+      "prio": "Hoch",
+      "impactType": "indirect",
+      "sourceEntity": "ASML (EUV-Zulieferer)",
+      "sectors": [
+        "technology"
+      ],
+      "about": "Quartalsbericht des weltweit führenden Lithografie-Ausrüsters als Frühindikator für Foundry- und Speicher-Investitionen.",
+      "outcome": "Solide EUV-Nachfrage für Leading-Edge-Logik stützte KI-ASIC-Fantasie, während verhaltene Memory-Bookings die Speicheraktien dämpften.",
+      "cornerThought": "ASMLs Auftragseingang zeigt Monate im Voraus, wie aggressiv Foundries und Speicherhersteller ausbauen: Starke Logik-Orders stützen AVGOs Custom-ASIC-Roadmap, schwächere DRAM-Orders bremsen MU.",
+      "swings": [
+        {
+          "ticker": "AVGO",
+          "barPct": 34,
+          "note": "Leading-Edge-Nachfrage",
+          "realizedPct": 2.1
+        },
+        {
+          "ticker": "GOOG",
+          "barPct": 14,
+          "note": "Geringe Direktwirkung",
+          "realizedPct": 0.6
+        },
+        {
+          "ticker": "MU",
+          "barPct": 44,
+          "note": "Vorsicht bei Memory-CapEx",
+          "realizedPct": -2.9
+        },
+        {
+          "ticker": "STX",
+          "barPct": 30,
+          "note": "Mitlaufende Hardware-Schwäche",
+          "realizedPct": -1.8
+        }
+      ]
+    },
+    {
+      "id": "technology-2026-10-15-5",
+      "date": "2026-10-15",
+      "time": "07:30 CET",
+      "shortLabel": "TSMC Q3",
+      "title": "TSMC Q3-Zahlen & CoWoS-Kapazität",
+      "prio": "Hoch",
+      "impactType": "indirect",
+      "sourceEntity": "TSMC (Foundry-Partner)",
+      "sectors": [
+        "technology"
+      ],
+      "about": "Ergebnisbericht von TSMC zu Wafer-Auslastung, AI-Accelerator-Umsatzanteil und Advanced-Packaging-Kapazitäten (CoWoS).",
+      "outcome": "Anhaltend hohe KI-Chip-Auslastung bestätigte den strukturellen Bedarf an Custom-XPUs und Hochgeschwindigkeits-Vernetzung.",
+      "cornerThought": "TSMC fertigt die Custom-AI-Chips für Broadcom und Google-TPUs: Jede Anhebung der CoWoS-Packaging-Ziele ist ein direkter Vorlaufindikator für AVGOs Auslieferungen.",
+      "swings": [
+        {
+          "ticker": "AVGO",
+          "barPct": 50,
+          "note": "Rückenwind für Custom-ASICs",
+          "realizedPct": 3.4
+        },
+        {
+          "ticker": "GOOG",
+          "barPct": 20,
+          "note": "TPU-Ökosystem bestätigt",
+          "realizedPct": 1.1
+        },
+        {
+          "ticker": "MU",
+          "barPct": 32,
+          "note": "HBM-Nachfrage gestützt",
+          "realizedPct": 1.9
+        },
+        {
+          "ticker": "STX",
+          "barPct": 18,
+          "note": "Rechenzentrums-Impuls",
+          "realizedPct": 0.8
+        }
+      ]
+    },
+    {
+      "id": "technology-2026-10-27-6",
+      "date": "2026-10-27",
+      "time": "22:05 CET",
+      "shortLabel": "STX Q1 FY27",
+      "title": "Seagate Technology Q1 FY27 Earnings",
+      "prio": "Hoch",
+      "impactType": "direct",
+      "sourceEntity": "Seagate (STX)",
+      "sectors": [
+        "technology"
+      ],
+      "about": "Quartalszahlen von Seagate (Quartal bis 02.10.2026) mit Fokus auf HAMR-Festplatten, Cloud-Nearline-Nachfrage und Bruttomargen.",
+      "outcome": "Solide Cloud-Nachfrage konnte die hohe Bewertungserwartung nach dem starken Jahreslauf nicht vollständig tragen; Aktie setzte Konsolidierung fort.",
+      "cornerThought": "Direkter Trigger für STX; indirekt ein Barometer für Hyperscaler-Storage-Investitionen (Nearline HDDs für KI-Trainingsdaten), was auch Speicher-Peers wie MU betrifft.",
+      "swings": [
+        {
+          "ticker": "AVGO",
+          "barPct": 12,
+          "note": "Neutral",
+          "realizedPct": 0.4
+        },
+        {
+          "ticker": "GOOG",
+          "barPct": 14,
+          "note": "Cloud-CapEx intakt",
+          "realizedPct": 0.5
+        },
+        {
+          "ticker": "MU",
+          "barPct": 34,
+          "note": "Vorsicht im Storage-Sektor",
+          "realizedPct": -2.1
+        },
+        {
+          "ticker": "STX",
+          "barPct": 74,
+          "note": "Reaktion auf Ausblick",
+          "realizedPct": -5.4
+        }
+      ]
+    },
+    {
+      "id": "technology-2026-10-28-7",
+      "date": "2026-10-28",
+      "time": "22:00 CET",
+      "shortLabel": "GOOG Q3",
+      "title": "Alphabet Q3 2026 Earnings & Cloud-CapEx",
+      "prio": "Hoch",
+      "impactType": "direct",
+      "sourceEntity": "Alphabet (GOOG)",
+      "sectors": [
+        "technology"
+      ],
+      "about": "Q3-Zahlen von Alphabet zu Search, YouTube, Google Cloud-Marge und Investitionsausgaben (CapEx) für KI-Rechenzentren.",
+      "outcome": "Starkes EPS-Wachstum (+88.96% YoY TTM) und anhaltende Cloud-Investitionen bestätigten das fundamentale Gerüst trotz gedrückter Multiples.",
+      "cornerThought": "Direkt für GOOG – und um die Ecke gedacht ein wichtiger Nachfragebeleg für AVGO (Custom-TPU-Partner) sowie für Speicher-/HDD-Zulieferer (MU, STX) durch steigende Datenvolumina.",
+      "swings": [
+        {
+          "ticker": "AVGO",
+          "barPct": 40,
+          "note": "Profitiert von GOOG-CapEx",
+          "realizedPct": 2.6
+        },
+        {
+          "ticker": "GOOG",
+          "barPct": 48,
+          "note": "Starke Cloud- & EPS-Zahlen",
+          "realizedPct": 3.2
+        },
+        {
+          "ticker": "MU",
+          "barPct": 25,
+          "note": "AI-Server-Bedarf",
+          "realizedPct": 1.4
+        },
+        {
+          "ticker": "STX",
+          "barPct": 22,
+          "note": "Cloud-Storage-Nachfrage",
+          "realizedPct": 1.2
+        }
+      ]
+    },
+    {
+      "id": "technology-2026-11-06-8",
+      "date": "2026-11-06",
+      "time": "14:30 CET",
+      "shortLabel": "US-NFP (Okt)",
+      "title": "US-Arbeitsmarktbericht Oktober & Renditeanstieg",
+      "prio": "Mittel",
+      "impactType": "indirect",
+      "sourceEntity": "US-BLS / Anleihenmarkt",
+      "sectors": [
+        "technology"
+      ],
+      "about": "Veröffentlichung der Oktober-Arbeitsmarktdaten als Entscheidungsgrundlage für die restriktive Fed-Politik.",
+      "outcome": "Robuste Jobdaten verstärkten die Erwartung einer weiteren Zinserhöhung im Dezember und belasteten zinssensitive Tech-Titel.",
+      "cornerThought": "Robuste Beschäftigungszahlen geben der Fed Spielraum für weitere Zinsanhebungen; steigende Renditen drücken besonders auf Titel mit weitem Abstand zum Hoch in der Korrekturphase (MU, STX).",
+      "swings": [
+        {
+          "ticker": "AVGO",
+          "barPct": 30,
+          "note": "Zinsbedingter Rücksetzer",
+          "realizedPct": -1.9
+        },
+        {
+          "ticker": "GOOG",
+          "barPct": 22,
+          "note": "Defensive Bilanz dämpft",
+          "realizedPct": -1.2
+        },
+        {
+          "ticker": "MU",
+          "barPct": 56,
+          "note": "Hohe Beta-Reaktion",
+          "realizedPct": -3.8
+        },
+        {
+          "ticker": "STX",
+          "barPct": 50,
+          "note": "Abgabedruck",
+          "realizedPct": -3.4
+        }
+      ]
+    },
+    {
+      "id": "technology-2026-11-17-9",
+      "date": "2026-11-17",
+      "time": "22:20 CET",
+      "shortLabel": "NVDA Q3",
+      "title": "Nvidia Q3 FY27 Earnings (Blackwell / Vera Rubin)",
+      "prio": "Hoch",
+      "impactType": "indirect",
+      "sourceEntity": "Nvidia (NVDA · Sektor-Taktgeber)",
+      "sectors": [
+        "technology"
+      ],
+      "about": "Quartalszahlen des KI-Marktführers zu Rechenzentrums-Umsätzen, Blackwell-Hochlauf und Ausblick auf die nächste Plattform-Generation.",
+      "outcome": "Starke KI-Infrastrukturnachfrage bestätigte den mehrjährigen Investitionszyklus, doch Gewinnmitnahmen im Halbleitersektor begrenzten die Folgegewinne.",
+      "cornerThought": "Nvidia ist der zentrale Pulsgeber für alle KI-Hardware-Werte: Starker GPU-/Rack-Absatz zieht Ethernet-Switches & Custom-ASICs (AVGO), HBM-Speicher (MU) und Data-Center-Storage (STX) strukturell mit.",
+      "swings": [
+        {
+          "ticker": "AVGO",
+          "barPct": 44,
+          "note": "AI-Networking-Bestätigung",
+          "realizedPct": 2.9
+        },
+        {
+          "ticker": "GOOG",
+          "barPct": 18,
+          "note": "Cloud-AI-Nachfrage",
+          "realizedPct": 0.8
+        },
+        {
+          "ticker": "MU",
+          "barPct": 52,
+          "note": "HBM-Bedarf im Fokus",
+          "realizedPct": 3.5
+        },
+        {
+          "ticker": "STX",
+          "barPct": 28,
+          "note": "KI-Datenwachstum",
+          "realizedPct": 1.6
+        }
+      ]
+    },
+    {
+      "id": "technology-2026-11-25-10",
+      "date": "2026-11-25",
+      "time": "14:30 CET",
+      "shortLabel": "GDP & PCE",
+      "title": "US-BIP Q3 (4.3% rev.) & Oktober-PCE-Inflation",
+      "prio": "Hoch",
+      "impactType": "indirect",
+      "sourceEntity": "US-BEA / Makro",
+      "sectors": [
+        "technology"
+      ],
+      "about": "Zweite Schätzung des US-BIP für Q3 2026 (auf 4.3% annualisiert revidiert) zeitgleich mit dem bevorzugten Inflationsmaß der Fed (PCE).",
+      "outcome": "Überraschend starkes US-Wachstum bei hartnäckiger Inflation zementierte die Zinserhöhungserwartung für die Dezember-Sitzung.",
+      "cornerThought": "4.3% BIP-Wachstum zeigt eine brummende US-Wirtschaft, zwingt die Fed aber zu höheren Zinsen – das erklärt die Bewertungskompression bei GOOG (KGV 13.9x) und MU (KGV 10.0x) trotz Rekordgewinnen.",
+      "swings": [
+        {
+          "ticker": "AVGO",
+          "barPct": 26,
+          "note": "Zinsvorsicht vor Dez.",
+          "realizedPct": -1.5
+        },
+        {
+          "ticker": "GOOG",
+          "barPct": 20,
+          "note": "Multiple-Druck",
+          "realizedPct": -1.1
+        },
+        {
+          "ticker": "MU",
+          "barPct": 42,
+          "note": "Makro-Gegenwind",
+          "realizedPct": -2.8
+        },
+        {
+          "ticker": "STX",
+          "barPct": 36,
+          "note": "Zykliker-Vorsicht",
+          "realizedPct": -2.4
+        }
+      ]
+    },
+    {
+      "id": "technology-2026-12-09-11",
+      "date": "2026-12-09",
+      "time": "20:00 CET",
+      "shortLabel": "FOMC +25bp",
+      "title": "FOMC-Zinsentscheid (+25bp auf 4.00%–4.25%) & Dot Plot",
+      "prio": "Hoch",
+      "impactType": "indirect",
+      "sourceEntity": "Federal Reserve",
+      "sectors": [
+        "technology"
+      ],
+      "about": "Einstimmige Zinserhöhung um 25 Basispunkte auf 4.00%–4.25% sowie Anhebung des 2027er Dot-Plot-Medians auf 4.6%.",
+      "outcome": "Der falkenhafte Ausblick (zwei weitere erwartete Zinsschritte 2027) drückte Tech-Multiples und hielt Halbleiter- sowie Cloud-Werte unter ihren Jahreshochs.",
+      "cornerThought": "Ein Zinsniveau über 4% mit Aussicht auf 4.6% in 2027 verteuert Kapitalkosten und belohnt nur Unternehmen mit extremer Preissetzungsmacht und Cashflow (AVGO, GOOG) gegenüber kapitalintensiven Titeln.",
+      "swings": [
+        {
+          "ticker": "AVGO",
+          "barPct": 35,
+          "note": "Zinsdruck auf KGV 37.4x",
+          "realizedPct": -2.2
+        },
+        {
+          "ticker": "GOOG",
+          "barPct": 29,
+          "note": "Test des Jahrestiefs",
+          "realizedPct": -1.8
+        },
+        {
+          "ticker": "MU",
+          "barPct": 58,
+          "note": "Risikoabbau bei Zyklikern",
+          "realizedPct": -4.1
+        },
+        {
+          "ticker": "STX",
+          "barPct": 52,
+          "note": "Zinssensitiver Rückgang",
+          "realizedPct": -3.6
+        }
+      ]
+    },
+    {
+      "id": "technology-2026-12-09-12",
+      "date": "2026-12-09",
+      "time": "22:05 CET",
+      "shortLabel": "AVGO Q4",
+      "title": "Broadcom Q4 FY26 Earnings & AI-Umsatzausblick",
+      "prio": "Hoch",
+      "impactType": "direct",
+      "sourceEntity": "Broadcom (AVGO)",
+      "sectors": [
+        "technology"
+      ],
+      "about": "Quartalsbericht von Broadcom für Q4 GJ2026 mit Zahlen zu Custom-AI-XPUs, Ethernet-Networking und VMware-Softwaremargen.",
+      "outcome": "Starkes EPS-Wachstum (+95.58% YoY TTM) bestätigte die operative Dominanz; Aktie konsolidiert im Anschluss stabil um $348.",
+      "cornerThought": "Direkter Katalysator für AVGO; indirekt zeigt Broadcoms AI-Networking-Ausblick, ob Hyperscaler wie Alphabet (GOOG) ihre Rechenzentrums-Cluster weiter mit voller Kraft ausbauen.",
+      "swings": [
+        {
+          "ticker": "AVGO",
+          "barPct": 54,
+          "note": "Starke AI- & Software-Margen",
+          "realizedPct": 3.8
+        },
+        {
+          "ticker": "GOOG",
+          "barPct": 18,
+          "note": "TPU-Partner bestätigt",
+          "realizedPct": 0.9
+        },
+        {
+          "ticker": "MU",
+          "barPct": 26,
+          "note": "AI-Cluster-Mitnahme",
+          "realizedPct": 1.5
+        },
+        {
+          "ticker": "STX",
+          "barPct": 16,
+          "note": "Ruhige Sektor-Reaktion",
+          "realizedPct": 0.7
+        }
+      ]
+    },
+    {
+      "id": "technology-2026-12-10-13",
+      "date": "2026-12-10",
+      "time": "14:30 CET",
+      "shortLabel": "US-CPI (Nov)",
+      "title": "US-Verbraucherpreise (CPI November 2026)",
+      "prio": "Hoch",
+      "impactType": "indirect",
+      "sourceEntity": "US-BLS / Inflation",
+      "sectors": [
+        "technology"
+      ],
+      "about": "Veröffentlichung der US-Inflationsdaten für November unmittelbar nach der FOMC-Zinserhöhung.",
+      "outcome": "Anhaltend erhöhte Inflationskomponenten bestätigten die Vorsicht der Fed und sorgten für selektive Gewinnmitnahmen im Tech-Sektor.",
+      "cornerThought": "Hartnäckige Inflation nach einem FOMC-Zinsschritt nimmt Fantasie für baldige Zinssenkungen und hält den Deckel auf hoch bewerteten Tech-Aktien.",
+      "swings": [
+        {
+          "ticker": "AVGO",
+          "barPct": 20,
+          "note": "Leichter Rücksetzer",
+          "realizedPct": -1.1
+        },
+        {
+          "ticker": "GOOG",
+          "barPct": 16,
+          "note": "Relative Stabilität",
+          "realizedPct": -0.8
+        },
+        {
+          "ticker": "MU",
+          "barPct": 38,
+          "note": "Erhöhte Volatilität",
+          "realizedPct": -2.5
+        },
+        {
+          "ticker": "STX",
+          "barPct": 34,
+          "note": "Leichter Abgabedruck",
+          "realizedPct": -2.2
+        }
+      ]
+    },
+    {
+      "id": "technology-2026-12-17-14",
+      "date": "2026-12-17",
+      "time": "22:05 CET",
+      "shortLabel": "MU Q1 FY27",
+      "title": "Micron Technology Q1 FY27 Earnings (Bestätigt)",
+      "prio": "Hoch",
+      "impactType": "direct",
+      "sourceEntity": "Micron (MU)",
+      "sectors": [
+        "technology"
+      ],
+      "about": "Bestätigte Quartalszahlen von Micron nach US-Börsenschluss: Fokus auf HBM-Auslieferungen, DRAM-Preismacht und CapEx-Guidance 2027.",
+      "outcome": "",
+      "cornerThought": "Direkter Earnings-Trigger für MU (aktuell KGV 9.97x bei +878% EPS-Wachstum); indirekt der wichtigste Stimmungsgeber für den gesamten KI-Hardware- & Storage-Komplex (STX, AVGO).",
+      "swings": [
+        {
+          "ticker": "AVGO",
+          "barPct": 46,
+          "note": "Sympathie-Move über AI-Hardware",
+          "expectedUpPct": 3.5,
+          "expectedDownPct": -2.8
+        },
+        {
+          "ticker": "GOOG",
+          "barPct": 22,
+          "note": "Cloud-Komponentenkosten",
+          "expectedUpPct": 1.4,
+          "expectedDownPct": -1.2
+        },
+        {
+          "ticker": "MU",
+          "barPct": 88,
+          "note": "Direkter Earnings-Impuls",
+          "expectedUpPct": 9.5,
+          "expectedDownPct": -8.5
+        },
+        {
+          "ticker": "STX",
+          "barPct": 58,
+          "note": "Starke Korrelation zu Storage",
+          "expectedUpPct": 4.8,
+          "expectedDownPct": -4.2
+        }
+      ]
+    },
+    {
+      "id": "technology-2026-12-18-15",
+      "date": "2026-12-18",
+      "time": "15:30 CET",
+      "shortLabel": "Triple Witching",
+      "title": "Dezember Triple Witching & Jahresend-Rebalancing",
+      "prio": "Hoch",
+      "impactType": "indirect",
+      "sourceEntity": "Derivate / Institutionelle Flows",
+      "sectors": [
+        "technology"
+      ],
+      "about": "Großer Quartalsverfall von Optionen und Futures kurz vor Jahresende inklusive Tax-Loss-Harvesting und Window-Dressing.",
+      "outcome": "",
+      "cornerThought": "Kurz vor Jahresende werden Verlierer vom Hoch (STX -54%, MU -41%, GOOG -35%) oft steuerlich bereinigt oder für Rebalancing genutzt, bevor im Januar frisches Kapital zufließt.",
+      "swings": [
+        {
+          "ticker": "AVGO",
+          "barPct": 38,
+          "note": "Window-Dressing-Kandidat",
+          "expectedUpPct": 2.6,
+          "expectedDownPct": -2.4
+        },
+        {
+          "ticker": "GOOG",
+          "barPct": 32,
+          "note": "Tax-Loss vs. Value-Käufe",
+          "expectedUpPct": 2.1,
+          "expectedDownPct": -1.9
+        },
+        {
+          "ticker": "MU",
+          "barPct": 64,
+          "note": "Hohe Verfalls-Liquidität",
+          "expectedUpPct": 4.5,
+          "expectedDownPct": -4.8
+        },
+        {
+          "ticker": "STX",
+          "barPct": 56,
+          "note": "Jahresend-Positionierung",
+          "expectedUpPct": 3.9,
+          "expectedDownPct": -4.2
+        }
+      ]
+    },
+    {
+      "id": "technology-2026-12-23-16",
+      "date": "2026-12-23",
+      "time": "14:30 CET",
+      "shortLabel": "PCE & GDP Final",
+      "title": "US-PCE-Inflation (Nov) & Q3-BIP Final",
+      "prio": "Mittel",
+      "impactType": "indirect",
+      "sourceEntity": "US-BEA / Makro",
+      "sectors": [
+        "technology"
+      ],
+      "about": "Letzte wichtige US-Makrodaten vor den Feiertagen: November-PCE-Preisindex und finale Q3-BIP-Revision.",
+      "outcome": "",
+      "cornerThought": "Dünnere Feiertagsliquidität verstärkt Kursausschläge bei unerwarteten PCE-Abweichungen – ein milder PCE-Wert könnte eine Jahresend-Erholung bei ausgebombten Tech-Werten auslösen.",
+      "swings": [
+        {
+          "ticker": "AVGO",
+          "barPct": 30,
+          "note": "Zinsimpuls bei dünnem Volumen",
+          "expectedUpPct": 2.0,
+          "expectedDownPct": -1.8
+        },
+        {
+          "ticker": "GOOG",
+          "barPct": 24,
+          "note": "Reaktion am Jahrestief",
+          "expectedUpPct": 1.6,
+          "expectedDownPct": -1.4
+        },
+        {
+          "ticker": "MU",
+          "barPct": 50,
+          "note": "Hohe Feiertags-Volatilität",
+          "expectedUpPct": 3.6,
+          "expectedDownPct": -3.4
+        },
+        {
+          "ticker": "STX",
+          "barPct": 44,
+          "note": "Zinsabhängiger Rebound",
+          "expectedUpPct": 3.1,
+          "expectedDownPct": -2.9
+        }
+      ]
+    },
+    {
+      "id": "technology-2027-01-08-17",
+      "date": "2027-01-08",
+      "time": "14:30 CET",
+      "shortLabel": "US-NFP (Dez)",
+      "title": "US-Arbeitsmarktbericht Dezember 2026",
+      "prio": "Hoch",
+      "impactType": "indirect",
+      "sourceEntity": "US-BLS / Makro",
+      "sectors": [
+        "technology"
+      ],
+      "about": "Erster großer Arbeitsmarktbericht des neuen Jahres für den Referenzmonat Dezember.",
+      "outcome": "",
+      "cornerThought": "Setzt den Zinston für Q1 2027 vor der Januar-FOMC-Sitzung: Eine Abkühlung am Arbeitsmarkt würde den Zinsdruck von GOOG, MU und STX nehmen.",
+      "swings": [
+        {
+          "ticker": "AVGO",
+          "barPct": 36,
+          "note": "Makro-Taktgeber zum Jahresstart",
+          "expectedUpPct": 2.5,
+          "expectedDownPct": -2.2
+        },
+        {
+          "ticker": "GOOG",
+          "barPct": 30,
+          "note": "Multiple-Erholung bei Abkühlung",
+          "expectedUpPct": 2.0,
+          "expectedDownPct": -1.8
+        },
+        {
+          "ticker": "MU",
+          "barPct": 58,
+          "note": "Hohe Zinssensitivität",
+          "expectedUpPct": 4.2,
+          "expectedDownPct": -3.9
+        },
+        {
+          "ticker": "STX",
+          "barPct": 48,
+          "note": "Zyklischer Sektor-Move",
+          "expectedUpPct": 3.5,
+          "expectedDownPct": -3.2
+        }
+      ]
+    },
+    {
+      "id": "technology-2027-01-13-18",
+      "date": "2027-01-13",
+      "time": "14:30 CET",
+      "shortLabel": "US-CPI (Dez)",
+      "title": "US-Verbraucherpreise (CPI Dezember 2026)",
+      "prio": "Hoch",
+      "impactType": "indirect",
+      "sourceEntity": "US-BLS / Inflation",
+      "sectors": [
+        "technology"
+      ],
+      "about": "Offizieller BLS-Inflationsbericht für Dezember 2026 zwei Wochen vor dem ersten FOMC-Meeting 2027.",
+      "outcome": "",
+      "cornerThought": "Entscheidet maßgeblich, ob die Fed am 27.01. pausiert oder ihren falkenhaften 4.6%-Pfad bekräftigt – direkter Hebel auf Tech-Bewertungen.",
+      "swings": [
+        {
+          "ticker": "AVGO",
+          "barPct": 42,
+          "note": "Bewertungs-Hebel KGV 37x",
+          "expectedUpPct": 2.9,
+          "expectedDownPct": -2.7
+        },
+        {
+          "ticker": "GOOG",
+          "barPct": 35,
+          "note": "Re-Rating-Chance",
+          "expectedUpPct": 2.4,
+          "expectedDownPct": -2.0
+        },
+        {
+          "ticker": "MU",
+          "barPct": 65,
+          "note": "Starker Makro-Ausschlag",
+          "expectedUpPct": 4.8,
+          "expectedDownPct": -4.5
+        },
+        {
+          "ticker": "STX",
+          "barPct": 55,
+          "note": "Zinsreaktion",
+          "expectedUpPct": 4.0,
+          "expectedDownPct": -3.8
+        }
+      ]
+    },
+    {
+      "id": "technology-2027-01-26-19",
+      "date": "2027-01-26",
+      "time": "22:05 CET",
+      "shortLabel": "STX Q2 FY27",
+      "title": "Seagate Q2 FY27 Earnings (Erwartet)",
+      "prio": "Hoch",
+      "impactType": "direct",
+      "sourceEntity": "Seagate (STX)",
+      "sectors": [
+        "technology"
+      ],
+      "about": "Erwarteter Quartalsbericht von Seagate Ende Januar mit Fokus auf HAMR-Skalierung und Cloud-Bestellungen 2027.",
+      "outcome": "",
+      "cornerThought": "Direkter Test für STX nach über -50% Korrektur vom Hoch; indirekt wichtig für MU, da beide an den Investitionszyklen für Rechenzentrums-Speicher hängen.",
+      "swings": [
+        {
+          "ticker": "AVGO",
+          "barPct": 20,
+          "note": "Indirektes Data-Center-Signal",
+          "expectedUpPct": 1.2,
+          "expectedDownPct": -1.0
+        },
+        {
+          "ticker": "GOOG",
+          "barPct": 16,
+          "note": "Cloud-Storage-Kosten",
+          "expectedUpPct": 0.9,
+          "expectedDownPct": -0.8
+        },
+        {
+          "ticker": "MU",
+          "barPct": 52,
+          "note": "Enge Storage-Korrelation",
+          "expectedUpPct": 3.8,
+          "expectedDownPct": -3.5
+        },
+        {
+          "ticker": "STX",
+          "barPct": 90,
+          "note": "Direkter Earnings-Katalysator",
+          "expectedUpPct": 10.5,
+          "expectedDownPct": -9.0
+        }
+      ]
+    },
+    {
+      "id": "technology-2027-01-27-20",
+      "date": "2027-01-27",
+      "time": "07:00 CET",
+      "shortLabel": "ASML Q4",
+      "title": "ASML Q4 & Gesamtjahr 2026 (Bestätigt)",
+      "prio": "Hoch",
+      "impactType": "indirect",
+      "sourceEntity": "ASML (EUV-Zulieferer)",
+      "sectors": [
+        "technology"
+      ],
+      "about": "Offiziell bestätigte Jahres- und Q4-Zahlen von ASML inklusive Ausblick auf High-NA-EUV-Auslieferungen 2027.",
+      "outcome": "",
+      "cornerThought": "ASML liefert das Ausrüstungs-Fundament für TSMC und Speicherhersteller: Starke 2027-Buchungen validieren die Roadmap von AVGO (Custom-Chips) und MU (DRAM/HBM-Nodes).",
+      "swings": [
+        {
+          "ticker": "AVGO",
+          "barPct": 40,
+          "note": "Foundry-Kapazitäts-Signal",
+          "expectedUpPct": 2.8,
+          "expectedDownPct": -2.3
+        },
+        {
+          "ticker": "GOOG",
+          "barPct": 18,
+          "note": "Indirekt über TPU-Fertigung",
+          "expectedUpPct": 1.0,
+          "expectedDownPct": -0.9
+        },
+        {
+          "ticker": "MU",
+          "barPct": 56,
+          "note": "Memory-CapEx-Barometer",
+          "expectedUpPct": 4.0,
+          "expectedDownPct": -3.6
+        },
+        {
+          "ticker": "STX",
+          "barPct": 28,
+          "note": "Sekundärer Hardware-Impuls",
+          "expectedUpPct": 1.8,
+          "expectedDownPct": -1.5
+        }
+      ]
+    },
+    {
+      "id": "technology-2027-02-03-21",
+      "date": "2027-02-03",
+      "time": "22:00 CET",
+      "shortLabel": "GOOG Q4",
+      "title": "Alphabet Q4 2026 & CapEx-Guidance 2027 (Erwartet)",
+      "prio": "Hoch",
+      "impactType": "direct",
+      "sourceEntity": "Alphabet (GOOG)",
+      "sectors": [
+        "technology"
+      ],
+      "about": "Erwartete Q4- und Jahreszahlen von Alphabet mit dem entscheidenden Ausblick auf die KI-Investitionsbudgets (CapEx) 2027.",
+      "outcome": "",
+      "cornerThought": "Direkter Katalysator für GOOG; um die Ecke gedacht ist Alphabets 2027er CapEx-Budget ein unmittelbarer Umsatztreiber für Broadcoms Custom-TPUs (AVGO) und Rechenzentrums-Speicher (MU, STX).",
+      "swings": [
+        {
+          "ticker": "AVGO",
+          "barPct": 58,
+          "note": "Custom-TPU-CapEx-Hebel",
+          "expectedUpPct": 4.2,
+          "expectedDownPct": -3.5
+        },
+        {
+          "ticker": "GOOG",
+          "barPct": 82,
+          "note": "Direkter Earnings-Impuls",
+          "expectedUpPct": 7.5,
+          "expectedDownPct": -6.5
+        },
+        {
+          "ticker": "MU",
+          "barPct": 40,
+          "note": "Server-DRAM-Nachfrage",
+          "expectedUpPct": 2.8,
+          "expectedDownPct": -2.4
+        },
+        {
+          "ticker": "STX",
+          "barPct": 36,
+          "note": "Cloud-Storage-Ausbau",
+          "expectedUpPct": 2.5,
+          "expectedDownPct": -2.0
+        }
+      ]
+    },
+    {
+      "id": "technology-2027-02-11-22",
+      "date": "2027-02-11",
+      "time": "14:30 CET",
+      "shortLabel": "US-CPI (Jan)",
+      "title": "US-Verbraucherpreise (CPI Januar 2027)",
+      "prio": "Hoch",
+      "impactType": "indirect",
+      "sourceEntity": "US-BLS / Inflation",
+      "sectors": [
+        "technology"
+      ],
+      "about": "Erste Inflationsdaten für das Jahr 2027 inklusive jährlicher BLS-Gewichtungsanpassungen im Warenkorb.",
+      "outcome": "",
+      "cornerThought": "Januar-CPI-Daten enthalten oft saisonale Preisanpassungen zum Jahreswechsel und bestimmen die Erwartung für das FOMC-Meeting im März.",
+      "swings": [
+        {
+          "ticker": "AVGO",
+          "barPct": 38,
+          "note": "Zinsreaktion",
+          "expectedUpPct": 2.6,
+          "expectedDownPct": -2.5
+        },
+        {
+          "ticker": "GOOG",
+          "barPct": 32,
+          "note": "Bewertungs-Impuls",
+          "expectedUpPct": 2.2,
+          "expectedDownPct": -2.0
+        },
+        {
+          "ticker": "MU",
+          "barPct": 60,
+          "note": "Makro-Volatilität",
+          "expectedUpPct": 4.4,
+          "expectedDownPct": -4.2
+        },
+        {
+          "ticker": "STX",
+          "barPct": 52,
+          "note": "Zinssensitiver Ausschlag",
+          "expectedUpPct": 3.8,
+          "expectedDownPct": -3.5
+        }
+      ]
+    },
+    {
+      "id": "technology-2027-02-24-23",
+      "date": "2027-02-24",
+      "time": "22:20 CET",
+      "shortLabel": "NVDA Q4",
+      "title": "Nvidia Q4 FY27 Earnings (Erwartet)",
+      "prio": "Hoch",
+      "impactType": "indirect",
+      "sourceEntity": "Nvidia (NVDA · Sektor-Taktgeber)",
+      "sectors": [
+        "technology"
+      ],
+      "about": "Prognostizierte Q4-Zahlen von Nvidia nach Börsenschluss als wichtigstes Branchenereignis für das gesamte KI-Halbleiter-Ökosystem.",
+      "outcome": "",
+      "cornerThought": "Nvidias Ausblick auf 2027 bestimmt die Risikobereitschaft für den gesamten Tech-Sektor: Starke Bruttomargen stützen AVGO und MU direkt über den KI-Infrastruktur-Trend.",
+      "swings": [
+        {
+          "ticker": "AVGO",
+          "barPct": 68,
+          "note": "AI-Networking & ASIC-Vergleich",
+          "expectedUpPct": 5.0,
+          "expectedDownPct": -4.2
+        },
+        {
+          "ticker": "GOOG",
+          "barPct": 32,
+          "note": "Cloud-AI-Nachfrage",
+          "expectedUpPct": 2.2,
+          "expectedDownPct": -1.8
+        },
+        {
+          "ticker": "MU",
+          "barPct": 78,
+          "note": "HBM-Zulieferer-Hebel",
+          "expectedUpPct": 6.5,
+          "expectedDownPct": -5.5
+        },
+        {
+          "ticker": "STX",
+          "barPct": 45,
+          "note": "Data-Center-Stimmung",
+          "expectedUpPct": 3.2,
+          "expectedDownPct": -2.8
+        }
+      ]
+    },
+    {
+      "id": "technology-2027-03-04-24",
+      "date": "2027-03-04",
+      "time": "22:05 CET",
+      "shortLabel": "AVGO Q1 FY27",
+      "title": "Broadcom Q1 FY27 Earnings (Erwartet)",
+      "prio": "Hoch",
+      "impactType": "direct",
+      "sourceEntity": "Broadcom (AVGO)",
+      "sectors": [
+        "technology"
+      ],
+      "about": "Erwarteter Q1-Bericht von Broadcom Anfang März zu Custom-AI-Umsätzen, Networking-Switches und Software-Cashflows.",
+      "outcome": "",
+      "cornerThought": "Direkter Katalysator für AVGO (höchstes Sektor-KGV 37.4x); bestätigt indirekt die Bestellqualität der großen Cloud-Anbieter inklusive Alphabet (GOOG).",
+      "swings": [
+        {
+          "ticker": "AVGO",
+          "barPct": 86,
+          "note": "Direkter Earnings-Trigger",
+          "expectedUpPct": 8.0,
+          "expectedDownPct": -7.5
+        },
+        {
+          "ticker": "GOOG",
+          "barPct": 28,
+          "note": "Cloud-Partner-Signal",
+          "expectedUpPct": 1.8,
+          "expectedDownPct": -1.5
+        },
+        {
+          "ticker": "MU",
+          "barPct": 42,
+          "note": "AI-Hardware-Korrelation",
+          "expectedUpPct": 3.0,
+          "expectedDownPct": -2.6
+        },
+        {
+          "ticker": "STX",
+          "barPct": 30,
+          "note": "Sektor-Mitnahme",
+          "expectedUpPct": 2.0,
+          "expectedDownPct": -1.8
+        }
+      ]
+    },
+    {
+      "id": "technology-2027-03-17-25",
+      "date": "2027-03-17",
+      "time": "19:00 CET",
+      "shortLabel": "FOMC & SEP",
+      "title": "FOMC-Zinsentscheid & Dot Plot (März 2027)",
+      "prio": "Hoch",
+      "impactType": "indirect",
+      "sourceEntity": "Federal Reserve",
+      "sectors": [
+        "technology"
+      ],
+      "about": "Zinsentscheidung der Fed inklusive aktualisiertem Dot Plot für den weiteren Zinspfad 2027.",
+      "outcome": "",
+      "cornerThought": "Prüfstein für den im Dezember angedeuteten 4.6%-Zinspfad: Jede Abkehr von weiteren Zinserhöhungen würde eine breite Bewertungsausweitung bei GOOG und MU auslösen.",
+      "swings": [
+        {
+          "ticker": "AVGO",
+          "barPct": 48,
+          "note": "Multiple-Sensitivität",
+          "expectedUpPct": 3.4,
+          "expectedDownPct": -3.2
+        },
+        {
+          "ticker": "GOOG",
+          "barPct": 40,
+          "note": "Value-Tech-Re-Rating",
+          "expectedUpPct": 2.8,
+          "expectedDownPct": -2.4
+        },
+        {
+          "ticker": "MU",
+          "barPct": 70,
+          "note": "Starker Makro-Hebel",
+          "expectedUpPct": 5.2,
+          "expectedDownPct": -4.8
+        },
+        {
+          "ticker": "STX",
+          "barPct": 62,
+          "note": "Zinssensitiver Swing",
+          "expectedUpPct": 4.5,
+          "expectedDownPct": -4.2
+        }
+      ]
+    },
+    {
+      "id": "technology-2027-03-19-26",
+      "date": "2027-03-19",
+      "time": "14:30 CET",
+      "shortLabel": "Triple Witching",
+      "title": "März Triple Witching & Q1-Window-Dressing",
+      "prio": "Hoch",
+      "impactType": "indirect",
+      "sourceEntity": "Derivate / Index-Flows",
+      "sectors": [
+        "technology"
+      ],
+      "about": "Quartalsweiser Verfallstag von Optionen und Futures kurz nach der März-FOMC-Sitzung.",
+      "outcome": "",
+      "cornerThought": "Bündelt FOMC-Nachbeben mit mechanischen Quartalsende-Umschichtungen institutioneller Fonds.",
+      "swings": [
+        {
+          "ticker": "AVGO",
+          "barPct": 40,
+          "note": "Institutioneller Verfall",
+          "expectedUpPct": 2.8,
+          "expectedDownPct": -2.5
+        },
+        {
+          "ticker": "GOOG",
+          "barPct": 30,
+          "note": "Index-Gewichtung",
+          "expectedUpPct": 2.0,
+          "expectedDownPct": -1.8
+        },
+        {
+          "ticker": "MU",
+          "barPct": 58,
+          "note": "Hohe Options-Aktivität",
+          "expectedUpPct": 4.2,
+          "expectedDownPct": -4.0
+        },
+        {
+          "ticker": "STX",
+          "barPct": 50,
+          "note": "Quartalsende-Flows",
+          "expectedUpPct": 3.6,
+          "expectedDownPct": -3.4
+        }
+      ]
+    },
+    {
+      "id": "finance-2026-09-04-1",
+      "date": "2026-09-04",
+      "time": "14:30 CET",
+      "shortLabel": "US-NFP (Aug)",
+      "title": "US-Arbeitsmarktbericht August & Zinskurve",
+      "prio": "Mittel",
+      "impactType": "indirect",
+      "sourceEntity": "US-BLS / Zinsmarkt",
+      "sectors": [
+        "finance"
+      ],
+      "about": "Monatliche US-Arbeitsmarktzahlen als Treiber für die Steilheit der US-Renditekurve und Kreditausfallerwartungen.",
+      "outcome": "Robuste Beschäftigungszahlen stützten die Kreditqualität der Großbanken (JPM) und hielten die Nettozinserträge auf hohem Niveau.",
+      "cornerThought": "Ein stabiler Arbeitsmarkt verhindert steigende Kreditausfälle bei JPM und hält gleichzeitig das Zinsniveau hoch – ideal für Nettozinserträge von Brokern (IBKR) und Banken.",
+      "swings": [
+        {
+          "ticker": "IBKR",
+          "barPct": 24,
+          "note": "Stabiles Zinsumfeld",
+          "realizedPct": 1.4
+        },
+        {
+          "ticker": "GS",
+          "barPct": 20,
+          "note": "Konjunkturstütze",
+          "realizedPct": 1.1
+        },
+        {
+          "ticker": "JPM",
+          "barPct": 26,
+          "note": "Geringes Kreditrisiko",
+          "realizedPct": 1.5
+        },
+        {
+          "ticker": "MS",
+          "barPct": 18,
+          "note": "Ruhiger Verlauf",
+          "realizedPct": 0.9
+        }
+      ]
+    },
+    {
+      "id": "finance-2026-09-16-2",
+      "date": "2026-09-16",
+      "time": "20:00 CET",
+      "shortLabel": "FOMC & SEP",
+      "title": "FOMC-Zinsentscheid & Dot Plot (September)",
+      "prio": "Hoch",
+      "impactType": "indirect",
+      "sourceEntity": "Federal Reserve",
+      "sectors": [
+        "finance"
+      ],
+      "about": "Geldpolitische Weichenstellung der Fed für den Herbst inklusive Zinsausblick.",
+      "outcome": "Die restriktivere Zinsrhetorik bremste zunächst die M&A- und IPO-Fantasie im Investmentbanking (GS, MS), während Zinsgewinner (IBKR) widerstandsfähig blieben.",
+      "cornerThought": "Höhere Zinsen wirken im Finanzsektor zweigeteilt: Sie stützen Zinsmargen auf Kundengelder (IBKR, JPM), bremsen aber Transaktions- und Emissionsvolumen im Investmentbanking (GS, MS).",
+      "swings": [
+        {
+          "ticker": "IBKR",
+          "barPct": 30,
+          "note": "Profiteur höherer Zinsen",
+          "realizedPct": 1.8
+        },
+        {
+          "ticker": "GS",
+          "barPct": 44,
+          "note": "Sorge um Deal-Pipeline",
+          "realizedPct": -2.9
+        },
+        {
+          "ticker": "JPM",
+          "barPct": 24,
+          "note": "Gemischte Zinsreaktion",
+          "realizedPct": -1.4
+        },
+        {
+          "ticker": "MS",
+          "barPct": 38,
+          "note": "Druck auf Wealth/IB",
+          "realizedPct": -2.5
+        }
+      ]
+    },
+    {
+      "id": "finance-2026-09-18-3",
+      "date": "2026-09-18",
+      "time": "15:30 CET",
+      "shortLabel": "Triple Witching",
+      "title": "Triple Witching & Handelsvolumen-Spitze",
+      "prio": "Mittel",
+      "impactType": "indirect",
+      "sourceEntity": "Derivate / Börsenumsätze",
+      "sectors": [
+        "finance"
+      ],
+      "about": "Dreifacher Verfallstag mit stark anziehenden Options- und Futures-Volumina an den US-Börsen.",
+      "outcome": "Hohe Handelsaktivität stützte Broker- und Trading-Desk-Erwartungen, während Bankaktien dem allgemeinen Rebalancing folgten.",
+      "cornerThought": "Steigende Derivate- und Optionsvolumina sind um die Ecke gedacht direktes Umsatzfutter für Interactive Brokers (IBKR) und die FICC-/Equities-Trading-Desks von GS und JPM.",
+      "swings": [
+        {
+          "ticker": "IBKR",
+          "barPct": 34,
+          "note": "Hohe Options-Aktivität",
+          "realizedPct": 2.1
+        },
+        {
+          "ticker": "GS",
+          "barPct": 18,
+          "note": "Trading-Desk-Fantasie",
+          "realizedPct": 0.8
+        },
+        {
+          "ticker": "JPM",
+          "barPct": 16,
+          "note": "Index-Rebalancing",
+          "realizedPct": -0.7
+        },
+        {
+          "ticker": "MS",
+          "barPct": 22,
+          "note": "Leichte Abgaben",
+          "realizedPct": -1.1
+        }
+      ]
+    },
+    {
+      "id": "finance-2026-10-01-4",
+      "date": "2026-10-01",
+      "time": "22:00 CET",
+      "shortLabel": "IBKR DARTs",
+      "title": "Interactive Brokers Monatsmetriken (September DARTs)",
+      "prio": "Mittel",
+      "impactType": "direct",
+      "sourceEntity": "Interactive Brokers (IBKR)",
+      "sectors": [
+        "finance"
+      ],
+      "about": "Monatliche Veröffentlichung der Daily Average Revenue Trades (DARTs), Kundenguthaben und Margin-Loans.",
+      "outcome": "Hohe Kundenaktivität und wachsende Zinsguthaben unterstrichen die operative Stärke nach dem Allzeithoch im August.",
+      "cornerThought": "Monatliche DARTs zeigen in Echtzeit die Risikobereitschaft aktiver Anleger – ein Vorlaufindikator für Trading-Provisionen bei IBKR sowie Wealth-Management-Aktivität bei MS.",
+      "swings": [
+        {
+          "ticker": "IBKR",
+          "barPct": 38,
+          "note": "Starke DARTs & Margin-Wachstum",
+          "realizedPct": 2.4
+        },
+        {
+          "ticker": "GS",
+          "barPct": 18,
+          "note": "Gesunde Marktaktivität",
+          "realizedPct": 0.9
+        },
+        {
+          "ticker": "JPM",
+          "barPct": 14,
+          "note": "Kaum Impuls",
+          "realizedPct": 0.5
+        },
+        {
+          "ticker": "MS",
+          "barPct": 20,
+          "note": "Retail-/Wealth-Indikator",
+          "realizedPct": 1.1
+        }
+      ]
+    },
+    {
+      "id": "finance-2026-10-13-5",
+      "date": "2026-10-13",
+      "time": "13:00 CET",
+      "shortLabel": "JPM & GS Q3",
+      "title": "JPMorgan Chase & Goldman Sachs Q3 2026 Earnings",
+      "prio": "Hoch",
+      "impactType": "direct",
+      "sourceEntity": "JPM & GS (Banken-Auftakt)",
+      "sectors": [
+        "finance"
+      ],
+      "about": "Auftakt der US-Banken-Berichtssaison mit Q3-Zahlen von JPM und GS zu Nettozinserträgen, Kreditvorsorge und Investmentbanking-Gebühren.",
+      "outcome": "Solide Erträge (GS EPS-Wachstum +41.3% YoY TTM; JPM +18.1%), doch vorsichtige Kommentare zu Zinskosten hielten die Kurse unter den Sommerhochs.",
+      "cornerThought": "Direkter Taktgeber für den gesamten Finanzsektor: JPMs Kreditausblick zeigt die Gesundheit der US-Verbraucher, während GS den Puls für M&A- und Kapitalmarktgebühren (wichtig für MS) vorgibt.",
+      "swings": [
+        {
+          "ticker": "IBKR",
+          "barPct": 22,
+          "note": "Zinsumfeld bestätigt",
+          "realizedPct": 1.2
+        },
+        {
+          "ticker": "GS",
+          "barPct": 40,
+          "note": "Starkes Trading & IB",
+          "realizedPct": 2.5
+        },
+        {
+          "ticker": "JPM",
+          "barPct": 28,
+          "note": "Vorsichtige NII-Guidance",
+          "realizedPct": -1.6
+        },
+        {
+          "ticker": "MS",
+          "barPct": 28,
+          "note": "Rückenwind durch GS-Zahlen",
+          "realizedPct": 1.7
+        }
+      ]
+    },
+    {
+      "id": "finance-2026-10-14-6",
+      "date": "2026-10-14",
+      "time": "13:30 CET",
+      "shortLabel": "MS Q3",
+      "title": "Morgan Stanley Q3 2026 Earnings",
+      "prio": "Hoch",
+      "impactType": "direct",
+      "sourceEntity": "Morgan Stanley (MS)",
+      "sectors": [
+        "finance"
+      ],
+      "about": "Q3-Ergebnisbericht von Morgan Stanley mit Fokus auf Net-New-Assets im Wealth Management und Investmentbanking-Erträge.",
+      "outcome": "Stabiles Gebührenwachstum im Vermögensverwaltungsgeschäft stützte das EPS (+29.5% YoY TTM), während die Aktie in ihrer Konsolidierungsrange blieb.",
+      "cornerThought": "Direkt für MS; indirekt zeigt die Entwicklung der Wealth-Management-Zuflüsse bei MS, wie viel Kapital wohlhabende Privatanleger aktuell in den Markt (auch über IBKR) allokieren.",
+      "swings": [
+        {
+          "ticker": "IBKR",
+          "barPct": 16,
+          "note": "Stabile Anlegerzuflüsse",
+          "realizedPct": 0.8
+        },
+        {
+          "ticker": "GS",
+          "barPct": 24,
+          "note": "Peer-Bestätigung im IB",
+          "realizedPct": 1.4
+        },
+        {
+          "ticker": "JPM",
+          "barPct": 14,
+          "note": "Sektor-Stütze",
+          "realizedPct": 0.6
+        },
+        {
+          "ticker": "MS",
+          "barPct": 42,
+          "note": "Solide Wealth-Zuflüsse",
+          "realizedPct": 2.8
+        }
+      ]
+    },
+    {
+      "id": "finance-2026-10-15-7",
+      "date": "2026-10-15",
+      "time": "22:00 CET",
+      "shortLabel": "IBKR Q3",
+      "title": "Interactive Brokers Q3 2026 Earnings",
+      "prio": "Hoch",
+      "impactType": "direct",
+      "sourceEntity": "Interactive Brokers (IBKR)",
+      "sectors": [
+        "finance"
+      ],
+      "about": "Quartalszahlen von IBKR nach Börsenschluss zu Kontenwachstum, Nettozinserträgen und operativer Marge.",
+      "outcome": "Anhaltendes Konten- und Gewinnwachstum (+26.0% YoY TTM) festigte IBKRs relative Stärke gegenüber klassischen Großbanken.",
+      "cornerThought": "Direkter Katalysator für IBKR; beweist durch hohe operative Margen die strukturelle Überlegenheit automatisierter Broker-Plattformen im Hochzinsumfeld.",
+      "swings": [
+        {
+          "ticker": "IBKR",
+          "barPct": 50,
+          "note": "Starkes Konten- & Zinswachstum",
+          "realizedPct": 3.4
+        },
+        {
+          "ticker": "GS",
+          "barPct": 12,
+          "note": "Neutral",
+          "realizedPct": 0.5
+        },
+        {
+          "ticker": "JPM",
+          "barPct": 10,
+          "note": "Neutral",
+          "realizedPct": 0.4
+        },
+        {
+          "ticker": "MS",
+          "barPct": 16,
+          "note": "Retail-Aktivität bestätigt",
+          "realizedPct": 0.7
+        }
+      ]
+    },
+    {
+      "id": "finance-2026-11-02-8",
+      "date": "2026-11-02",
+      "time": "22:00 CET",
+      "shortLabel": "IBKR DARTs",
+      "title": "Interactive Brokers Monatsmetriken (Oktober DARTs)",
+      "prio": "Mittel",
+      "impactType": "direct",
+      "sourceEntity": "Interactive Brokers (IBKR)",
+      "sectors": [
+        "finance"
+      ],
+      "about": "Veröffentlichung der Oktober-Handelsaktivität und Kunden-Cash-Salden von IBKR.",
+      "outcome": "Stabile Handelsvolumina trotz Herbstkorrektur am Gesamtmarkt stützten den Kurs im Bereich um $76–$80.",
+      "cornerThought": "Volatilität am Gesamtmarkt erhöht die Handelsfrequenz (DARTs) – damit wirkt IBKR oft als natürlicher Puffer gegen ruhigere Phasen im klassischen Investmentbanking.",
+      "swings": [
+        {
+          "ticker": "IBKR",
+          "barPct": 28,
+          "note": "Robuste Oktober-Aktivität",
+          "realizedPct": 1.6
+        },
+        {
+          "ticker": "GS",
+          "barPct": 14,
+          "note": "Sektor-Neutral",
+          "realizedPct": 0.6
+        },
+        {
+          "ticker": "JPM",
+          "barPct": 12,
+          "note": "Sektor-Neutral",
+          "realizedPct": 0.4
+        },
+        {
+          "ticker": "MS",
+          "barPct": 14,
+          "note": "Sektor-Neutral",
+          "realizedPct": 0.5
+        }
+      ]
+    },
+    {
+      "id": "finance-2026-11-06-9",
+      "date": "2026-11-06",
+      "time": "14:30 CET",
+      "shortLabel": "US-NFP (Okt)",
+      "title": "US-Arbeitsmarktbericht Oktober & Renditeschub",
+      "prio": "Mittel",
+      "impactType": "indirect",
+      "sourceEntity": "US-BLS / Anleihenmarkt",
+      "sectors": [
+        "finance"
+      ],
+      "about": "Oktober-Arbeitsmarktdaten als Signal für anhaltend robuste US-Binnenkonjunktur.",
+      "outcome": "Steigende Renditen am kurzen und langen Ende drückten zwar leicht auf M&A-Werte, stärkten aber die Zinsfantasie für IBKR.",
+      "cornerThought": "Starkes US-Jobwachstum hält die Ausfallraten im Kreditbuch (JPM) niedrig und stützt die Zinserträge von IBKR, verzögert aber eine breite Erholung bei Finanzierungen.",
+      "swings": [
+        {
+          "ticker": "IBKR",
+          "barPct": 26,
+          "note": "Zinsrückenwind",
+          "realizedPct": 1.5
+        },
+        {
+          "ticker": "GS",
+          "barPct": 22,
+          "note": "Vorsicht vor Zinserhöhung",
+          "realizedPct": -1.2
+        },
+        {
+          "ticker": "JPM",
+          "barPct": 18,
+          "note": "Gemischte Reaktion",
+          "realizedPct": -0.9
+        },
+        {
+          "ticker": "MS",
+          "barPct": 24,
+          "note": "Leichter Rücksetzer",
+          "realizedPct": -1.4
+        }
+      ]
+    },
+    {
+      "id": "finance-2026-11-25-10",
+      "date": "2026-11-25",
+      "time": "14:30 CET",
+      "shortLabel": "GDP & PCE",
+      "title": "US-BIP Q3 (4.3% rev.) & Oktober-PCE-Inflation",
+      "prio": "Hoch",
+      "impactType": "indirect",
+      "sourceEntity": "US-BEA / Makro",
+      "sectors": [
+        "finance"
+      ],
+      "about": "Kräftige Aufwärtsrevision des US-BIP auf 4.3% bei hartnäckiger PCE-Inflation.",
+      "outcome": "Verfestigte die Erwartung einer weiteren Fed-Zinserhöhung im Dezember und bremste zyklische Banktitel vor Monatsende.",
+      "cornerThought": "4.3% Wachstum verhindert eine Rezession (gut für JPM/GS), aber die damit verbundene Zinsanhebung erhöht die Refinanzierungskosten und dämpft kurzfristig Kapitalmarkt-Deals.",
+      "swings": [
+        {
+          "ticker": "IBKR",
+          "barPct": 20,
+          "note": "Profitiert von Zinsausblick",
+          "realizedPct": 1.1
+        },
+        {
+          "ticker": "GS",
+          "barPct": 30,
+          "note": "Zinsvorsicht",
+          "realizedPct": -1.8
+        },
+        {
+          "ticker": "JPM",
+          "barPct": 26,
+          "note": "Renditekurven-Reaktion",
+          "realizedPct": -1.5
+        },
+        {
+          "ticker": "MS",
+          "barPct": 28,
+          "note": "Sektor-Rücksetzer",
+          "realizedPct": -1.6
+        }
+      ]
+    },
+    {
+      "id": "finance-2026-12-04-11",
+      "date": "2026-12-04",
+      "time": "14:30 CET",
+      "shortLabel": "US-NFP (Nov)",
+      "title": "US-Arbeitsmarktbericht November 2026",
+      "prio": "Mittel",
+      "impactType": "indirect",
+      "sourceEntity": "US-BLS / Makro",
+      "sectors": [
+        "finance"
+      ],
+      "about": "Letzter Arbeitsmarktbericht vor der Dezember-Sitzung der Federal Reserve.",
+      "outcome": "Solide Beschäftigungslage räumte letzte Zweifel an der Dezember-Zinserhöhung aus.",
+      "cornerThought": "Bestätigte die robuste US-Konjunkturbasis vor dem FOMC-Schritt; Banken (JPM, GS, MS) bleiben fundamental günstig bewertet (KGV 11–12.7x), warten aber auf Zinsberuhigung.",
+      "swings": [
+        {
+          "ticker": "IBKR",
+          "barPct": 18,
+          "note": "Stabil im Aufwärtstrend",
+          "realizedPct": 0.9
+        },
+        {
+          "ticker": "GS",
+          "barPct": 20,
+          "note": "Vorsicht vor Fed",
+          "realizedPct": -1.1
+        },
+        {
+          "ticker": "JPM",
+          "barPct": 22,
+          "note": "Leichter Rückgang",
+          "realizedPct": -1.3
+        },
+        {
+          "ticker": "MS",
+          "barPct": 16,
+          "note": "Eng in Range",
+          "realizedPct": -0.8
+        }
+      ]
+    },
+    {
+      "id": "finance-2026-12-09-12",
+      "date": "2026-12-09",
+      "time": "20:00 CET",
+      "shortLabel": "FOMC +25bp",
+      "title": "FOMC-Zinsentscheid (+25bp auf 4.00%–4.25%) & Dot Plot",
+      "prio": "Hoch",
+      "impactType": "indirect",
+      "sourceEntity": "Federal Reserve",
+      "sectors": [
+        "finance"
+      ],
+      "about": "Fed hebt Leitzins auf 4.00%–4.25% an und projiziert 4.6% für Ende 2027.",
+      "outcome": "Klassische Großbanken (JPM, GS, MS) gerieten unter Abgabedruck durch Sorgen um Kreditnachfrage und Einlagenkosten, während IBKR zulegen konnte.",
+      "cornerThought": "Während Großbanken bei noch höheren Zinsen steigende Einlagenzinsen (Deposit Betas) fürchten müssen, gibt IBKR Zinsen effizient weiter und profitiert von höherer Volatilität.",
+      "swings": [
+        {
+          "ticker": "IBKR",
+          "barPct": 25,
+          "note": "Relative Stärke als Zinsgewinner",
+          "realizedPct": 1.4
+        },
+        {
+          "ticker": "GS",
+          "barPct": 34,
+          "note": "Deal-Sorgen bei 4.6%-Pfad",
+          "realizedPct": -2.1
+        },
+        {
+          "ticker": "JPM",
+          "barPct": 42,
+          "note": "Druck auf Einlagenmargen",
+          "realizedPct": -2.6
+        },
+        {
+          "ticker": "MS",
+          "barPct": 28,
+          "note": "Test der Range-Unterkante",
+          "realizedPct": -1.7
+        }
+      ]
+    },
+    {
+      "id": "finance-2026-12-18-13",
+      "date": "2026-12-18",
+      "time": "15:30 CET",
+      "shortLabel": "Triple Witching",
+      "title": "Dezember Triple Witching & Banken-Rebalancing",
+      "prio": "Hoch",
+      "impactType": "indirect",
+      "sourceEntity": "Derivate / XLF-Flows",
+      "sectors": [
+        "finance"
+      ],
+      "about": "Großer Quartalsverfallstag vor den Feiertagen mit erhöhtem Derivate- und Indexvolumen.",
+      "outcome": "",
+      "cornerThought": "Hohes Options- und Futures-Volumen am Verfallstag stützt IBKRs Provisionsumsätze und sorgt bei JPM/GS/MS für technische Umschichtungen nahe wichtiger Unterstützungen.",
+      "swings": [
+        {
+          "ticker": "IBKR",
+          "barPct": 34,
+          "note": "Verfallsvolumen als Rückenwind",
+          "expectedUpPct": 2.4,
+          "expectedDownPct": -1.6
+        },
+        {
+          "ticker": "GS",
+          "barPct": 36,
+          "note": "Institutionelles Rebalancing",
+          "expectedUpPct": 2.2,
+          "expectedDownPct": -2.4
+        },
+        {
+          "ticker": "JPM",
+          "barPct": 32,
+          "note": "Test der $290-Zone",
+          "expectedUpPct": 1.9,
+          "expectedDownPct": -2.1
+        },
+        {
+          "ticker": "MS",
+          "barPct": 32,
+          "note": "Support-Verteidigung bei $153",
+          "expectedUpPct": 2.0,
+          "expectedDownPct": -2.0
+        }
+      ]
+    },
+    {
+      "id": "finance-2026-12-23-14",
+      "date": "2026-12-23",
+      "time": "14:30 CET",
+      "shortLabel": "PCE & GDP Final",
+      "title": "US-PCE-Inflation (Nov) & Q3-BIP Final",
+      "prio": "Mittel",
+      "impactType": "indirect",
+      "sourceEntity": "US-BEA / Makro",
+      "sectors": [
+        "finance"
+      ],
+      "about": "Veröffentlichung des November-PCE-Preisindex und der finalen Q3-BIP-Zahlen.",
+      "outcome": "",
+      "cornerThought": "Ein abkühlender PCE-Wert würde den Druck von der Renditekurve nehmen und den Weg für eine Erholung bei den günstig bewerteten Großbanken (GS, JPM, MS) ebnen.",
+      "swings": [
+        {
+          "ticker": "IBKR",
+          "barPct": 24,
+          "note": "Ruhige Reaktion",
+          "expectedUpPct": 1.5,
+          "expectedDownPct": -1.4
+        },
+        {
+          "ticker": "GS",
+          "barPct": 38,
+          "note": "Zinsentspannung wäre Kurstreiber",
+          "expectedUpPct": 2.5,
+          "expectedDownPct": -2.2
+        },
+        {
+          "ticker": "JPM",
+          "barPct": 30,
+          "note": "Stabilisierungsversuch",
+          "expectedUpPct": 2.0,
+          "expectedDownPct": -1.8
+        },
+        {
+          "ticker": "MS",
+          "barPct": 28,
+          "note": "Makro-Impuls",
+          "expectedUpPct": 1.9,
+          "expectedDownPct": -1.7
+        }
+      ]
+    },
+    {
+      "id": "finance-2027-01-04-15",
+      "date": "2027-01-04",
+      "time": "22:00 CET",
+      "shortLabel": "IBKR DARTs",
+      "title": "Interactive Brokers Monatsmetriken (Dezember DARTs)",
+      "prio": "Mittel",
+      "impactType": "direct",
+      "sourceEntity": "Interactive Brokers (IBKR)",
+      "sectors": [
+        "finance"
+      ],
+      "about": "Monatsbericht zu Kundenkonten, Margin-Krediten und DARTs im Dezember.",
+      "outcome": "",
+      "cornerThought": "Erster harter operativer Datenpunkt im neuen Jahr – bestätigt oder widerlegt, ob die Jahresend-Volatilität IBKRs Provisionsmaschine weiter angetrieben hat.",
+      "swings": [
+        {
+          "ticker": "IBKR",
+          "barPct": 42,
+          "note": "Operativer Jahresauftakt",
+          "expectedUpPct": 3.0,
+          "expectedDownPct": -2.2
+        },
+        {
+          "ticker": "GS",
+          "barPct": 14,
+          "note": "Stimmungsindikator",
+          "expectedUpPct": 0.8,
+          "expectedDownPct": -0.6
+        },
+        {
+          "ticker": "JPM",
+          "barPct": 12,
+          "note": "Geringe Direktwirkung",
+          "expectedUpPct": 0.5,
+          "expectedDownPct": -0.5
+        },
+        {
+          "ticker": "MS",
+          "barPct": 16,
+          "note": "Retail-Aktivitäts-Check",
+          "expectedUpPct": 0.9,
+          "expectedDownPct": -0.7
+        }
+      ]
+    },
+    {
+      "id": "finance-2027-01-13-16",
+      "date": "2027-01-13",
+      "time": "14:30 CET",
+      "shortLabel": "US-CPI (Dez)",
+      "title": "US-Verbraucherpreise (CPI Dezember 2026)",
+      "prio": "Hoch",
+      "impactType": "indirect",
+      "sourceEntity": "US-BLS / Zinsmarkt",
+      "sectors": [
+        "finance"
+      ],
+      "about": "Inflationsbericht für Dezember unmittelbar einen Tag vor dem Auftakt der Banken-Quartalszahlen.",
+      "outcome": "",
+      "cornerThought": "Das Timing einen Tag vor JPMs Zahlen ist brisant: CPI bestimmt das Zinsumfeld, in das die Banken ihre 2027er Nettozinsertrags-Prognosen (NII) abgeben.",
+      "swings": [
+        {
+          "ticker": "IBKR",
+          "barPct": 32,
+          "note": "Zinserwartung für 2027",
+          "expectedUpPct": 2.2,
+          "expectedDownPct": -1.9
+        },
+        {
+          "ticker": "GS",
+          "barPct": 42,
+          "note": "Positionierung vor Banken-Zahlen",
+          "expectedUpPct": 2.8,
+          "expectedDownPct": -2.6
+        },
+        {
+          "ticker": "JPM",
+          "barPct": 38,
+          "note": "NII-Sensitivität",
+          "expectedUpPct": 2.5,
+          "expectedDownPct": -2.4
+        },
+        {
+          "ticker": "MS",
+          "barPct": 36,
+          "note": "Makro-Vorgabe",
+          "expectedUpPct": 2.4,
+          "expectedDownPct": -2.2
+        }
+      ]
+    },
+    {
+      "id": "finance-2027-01-14-17",
+      "date": "2027-01-14",
+      "time": "13:00 CET",
+      "shortLabel": "JPM Q4",
+      "title": "JPMorgan Chase Q4 2026 Earnings (Bestätigt)",
+      "prio": "Hoch",
+      "impactType": "direct",
+      "sourceEntity": "JPMorgan Chase (JPM)",
+      "sectors": [
+        "finance"
+      ],
+      "about": "Offiziell bestätigte Q4- und Jahreszahlen von JPM vor US-Börsenbeginn inklusive Ausblick auf Nettozinserträge und Kreditrückstellungen 2027.",
+      "outcome": "",
+      "cornerThought": "Als US-Branchenprimus setzt JPM den Standard für alle Finanzwerte: Aussagen zu Kreditqualität und Einlagenkosten bewegen GS, MS und IBKR am selben Tag mit.",
+      "swings": [
+        {
+          "ticker": "IBKR",
+          "barPct": 26,
+          "note": "Zins- & Einlagenvergleich",
+          "expectedUpPct": 1.8,
+          "expectedDownPct": -1.5
+        },
+        {
+          "ticker": "GS",
+          "barPct": 46,
+          "note": "Investmentbanking-Vorzeichen",
+          "expectedUpPct": 3.2,
+          "expectedDownPct": -2.8
+        },
+        {
+          "ticker": "JPM",
+          "barPct": 72,
+          "note": "Direkter Earnings-Trigger",
+          "expectedUpPct": 5.5,
+          "expectedDownPct": -5.0
+        },
+        {
+          "ticker": "MS",
+          "barPct": 40,
+          "note": "Sektor-Mitnahme",
+          "expectedUpPct": 2.8,
+          "expectedDownPct": -2.5
+        }
+      ]
+    },
+    {
+      "id": "finance-2027-01-15-18",
+      "date": "2027-01-15",
+      "time": "13:30 CET",
+      "shortLabel": "MS Q4",
+      "title": "Morgan Stanley Q4 2026 Earnings (Erwartet)",
+      "prio": "Hoch",
+      "impactType": "direct",
+      "sourceEntity": "Morgan Stanley (MS)",
+      "sectors": [
+        "finance"
+      ],
+      "about": "Erwartete Q4-Zahlen von Morgan Stanley vor Börsenbeginn zu Wealth Management und M&A-Pipeline.",
+      "outcome": "",
+      "cornerThought": "Direkter Test für MS nahe dem 52-Wochen-Tief ($152.80); liefert zugleich Vergleichsdaten für Goldman Sachs (GS) wenige Tage später.",
+      "swings": [
+        {
+          "ticker": "IBKR",
+          "barPct": 22,
+          "note": "Anlegeraktivitäts-Check",
+          "expectedUpPct": 1.5,
+          "expectedDownPct": -1.2
+        },
+        {
+          "ticker": "GS",
+          "barPct": 48,
+          "note": "Direkter Peer-Vorläufer",
+          "expectedUpPct": 3.4,
+          "expectedDownPct": -3.0
+        },
+        {
+          "ticker": "JPM",
+          "barPct": 22,
+          "note": "Sektor-Echo",
+          "expectedUpPct": 1.4,
+          "expectedDownPct": -1.2
+        },
+        {
+          "ticker": "MS",
+          "barPct": 76,
+          "note": "Direkter Earnings-Katalysator",
+          "expectedUpPct": 6.0,
+          "expectedDownPct": -5.5
+        }
+      ]
+    },
+    {
+      "id": "finance-2027-01-19-19",
+      "date": "2027-01-19",
+      "time": "13:00 CET",
+      "shortLabel": "GS & IBKR Q4",
+      "title": "Goldman Sachs (BMO) & Interactive Brokers (AMC) Q4 Earnings",
+      "prio": "Hoch",
+      "impactType": "direct",
+      "sourceEntity": "GS & IBKR",
+      "sectors": [
+        "finance"
+      ],
+      "about": "Doppel-Earnings-Tag: Goldman Sachs vor Börsenbeginn (M&A/Trading) und Interactive Brokers nach Börsenschluss (DARTs/Zinsmarge).",
+      "outcome": "",
+      "cornerThought": "Entscheidender Tag für beide Kern-Zielpositionen im Finanzsektor (je 15% Depot-Zielgewicht): GS zeigt die Kapitalmarkt-Erholung, IBKR die Skalierung der Zins- und Trading-Erträge.",
+      "swings": [
+        {
+          "ticker": "IBKR",
+          "barPct": 82,
+          "note": "Direkter Q4-Bericht (AMC)",
+          "expectedUpPct": 7.0,
+          "expectedDownPct": -6.0
+        },
+        {
+          "ticker": "GS",
+          "barPct": 78,
+          "note": "Direkter Q4-Bericht (BMO)",
+          "expectedUpPct": 6.5,
+          "expectedDownPct": -5.8
+        },
+        {
+          "ticker": "JPM",
+          "barPct": 24,
+          "note": "Peer-Reaktion",
+          "expectedUpPct": 1.6,
+          "expectedDownPct": -1.4
+        },
+        {
+          "ticker": "MS",
+          "barPct": 42,
+          "note": "Enge GS-Korrelation",
+          "expectedUpPct": 2.9,
+          "expectedDownPct": -2.5
+        }
+      ]
+    },
+    {
+      "id": "finance-2027-02-02-20",
+      "date": "2027-02-02",
+      "time": "22:00 CET",
+      "shortLabel": "IBKR DARTs",
+      "title": "Interactive Brokers Monatsmetriken (Januar DARTs)",
+      "prio": "Mittel",
+      "impactType": "direct",
+      "sourceEntity": "Interactive Brokers (IBKR)",
+      "sectors": [
+        "finance"
+      ],
+      "about": "Januar-Handelsmetriken und Kontenzuwächse zu Beginn des neuen Börsenjahres.",
+      "outcome": "",
+      "cornerThought": "Der Januar bringt oft frische Depot-Zuflüsse (January Effect); starke DARTs zeigen, ob Privatanleger und Profis wieder offensiver agieren.",
+      "swings": [
+        {
+          "ticker": "IBKR",
+          "barPct": 40,
+          "note": "Januar-Aktivität",
+          "expectedUpPct": 2.8,
+          "expectedDownPct": -2.2
+        },
+        {
+          "ticker": "GS",
+          "barPct": 16,
+          "note": "Marktstimmungs-Indikator",
+          "expectedUpPct": 0.9,
+          "expectedDownPct": -0.7
+        },
+        {
+          "ticker": "JPM",
+          "barPct": 12,
+          "note": "Neutral",
+          "expectedUpPct": 0.5,
+          "expectedDownPct": -0.4
+        },
+        {
+          "ticker": "MS",
+          "barPct": 18,
+          "note": "Wealth-Impuls",
+          "expectedUpPct": 1.0,
+          "expectedDownPct": -0.8
+        }
+      ]
+    },
+    {
+      "id": "finance-2027-02-05-21",
+      "date": "2027-02-05",
+      "time": "14:30 CET",
+      "shortLabel": "US-NFP (Jan)",
+      "title": "US-Arbeitsmarktbericht Januar 2027",
+      "prio": "Hoch",
+      "impactType": "indirect",
+      "sourceEntity": "US-BLS / Zinsmarkt",
+      "sectors": [
+        "finance"
+      ],
+      "about": "Januar-Beschäftigungsdaten als Indikator für Konjunktur und Kreditqualität im ersten Quartal.",
+      "outcome": "",
+      "cornerThought": "Stabiler Arbeitsmarkt ohne Überhitzung wäre das Goldilocks-Szenario für Banken: geringe Kreditausfälle bei JPM und keine neuen Zinsschocks für GS/MS.",
+      "swings": [
+        {
+          "ticker": "IBKR",
+          "barPct": 30,
+          "note": "Zinskurven-Impuls",
+          "expectedUpPct": 2.0,
+          "expectedDownPct": -1.8
+        },
+        {
+          "ticker": "GS",
+          "barPct": 36,
+          "note": "Konjunktursensitiv",
+          "expectedUpPct": 2.4,
+          "expectedDownPct": -2.2
+        },
+        {
+          "ticker": "JPM",
+          "barPct": 40,
+          "note": "Kreditqualitäts-Treiber",
+          "expectedUpPct": 2.6,
+          "expectedDownPct": -2.4
+        },
+        {
+          "ticker": "MS",
+          "barPct": 34,
+          "note": "Sektor-Bewegung",
+          "expectedUpPct": 2.2,
+          "expectedDownPct": -2.0
+        }
+      ]
+    },
+    {
+      "id": "finance-2027-02-25-22",
+      "date": "2027-02-25",
+      "time": "14:30 CET",
+      "shortLabel": "US-PCE (Jan)",
+      "title": "US-PCE-Inflation (Januar 2027)",
+      "prio": "Hoch",
+      "impactType": "indirect",
+      "sourceEntity": "US-BEA / Makro",
+      "sectors": [
+        "finance"
+      ],
+      "about": "Bevorzugtes Inflationsmaß der Fed für Januar 2027.",
+      "outcome": "",
+      "cornerThought": "Bestimmt die Zinserwartungen vor der März-FOMC-Sitzung und beeinflusst damit direkt die Bewertungsspielräume bei KGV-günstigen Banken (GS 11.2x, JPM 12.3x).",
+      "swings": [
+        {
+          "ticker": "IBKR",
+          "barPct": 28,
+          "note": "Zinsausblick",
+          "expectedUpPct": 1.8,
+          "expectedDownPct": -1.6
+        },
+        {
+          "ticker": "GS",
+          "barPct": 36,
+          "note": "Kapitalmarkt-Stimmung",
+          "expectedUpPct": 2.4,
+          "expectedDownPct": -2.2
+        },
+        {
+          "ticker": "JPM",
+          "barPct": 34,
+          "note": "Renditekurven-Reaktion",
+          "expectedUpPct": 2.2,
+          "expectedDownPct": -2.0
+        },
+        {
+          "ticker": "MS",
+          "barPct": 32,
+          "note": "Bewertungs-Impuls",
+          "expectedUpPct": 2.1,
+          "expectedDownPct": -1.9
+        }
+      ]
+    },
+    {
+      "id": "finance-2027-03-05-23",
+      "date": "2027-03-05",
+      "time": "14:30 CET",
+      "shortLabel": "US-NFP (Feb)",
+      "title": "US-Arbeitsmarktbericht Februar 2027",
+      "prio": "Hoch",
+      "impactType": "indirect",
+      "sourceEntity": "US-BLS / Makro",
+      "sectors": [
+        "finance"
+      ],
+      "about": "Letzte große Arbeitsmarktzahl vor dem März-FOMC-Zinsentscheid.",
+      "outcome": "",
+      "cornerThought": "Liefert das finale Puzzlestück für die Fed-Entscheidung am 17.03. und steuert die Risikobereitschaft bei Finanzwerten.",
+      "swings": [
+        {
+          "ticker": "IBKR",
+          "barPct": 28,
+          "note": "Zins- und Volatilitätsimpuls",
+          "expectedUpPct": 1.9,
+          "expectedDownPct": -1.7
+        },
+        {
+          "ticker": "GS",
+          "barPct": 34,
+          "note": "Zyklische Bank-Reaktion",
+          "expectedUpPct": 2.3,
+          "expectedDownPct": -2.1
+        },
+        {
+          "ticker": "JPM",
+          "barPct": 38,
+          "note": "Konjunktur-Barometer",
+          "expectedUpPct": 2.5,
+          "expectedDownPct": -2.2
+        },
+        {
+          "ticker": "MS",
+          "barPct": 32,
+          "note": "Sektor-Trend",
+          "expectedUpPct": 2.1,
+          "expectedDownPct": -1.9
+        }
+      ]
+    },
+    {
+      "id": "finance-2027-03-17-24",
+      "date": "2027-03-17",
+      "time": "19:00 CET",
+      "shortLabel": "FOMC & SEP",
+      "title": "FOMC-Zinsentscheid & Dot Plot (März 2027)",
+      "prio": "Hoch",
+      "impactType": "indirect",
+      "sourceEntity": "Federal Reserve",
+      "sectors": [
+        "finance"
+      ],
+      "about": "Fed-Zinsentscheid inklusive neuem Dot Plot für den restlichen Jahresverlauf 2027.",
+      "outcome": "",
+      "cornerThought": "Zentrales Makro-Ereignis für den Finanzsektor: Ein Ende des Zinserhöhungszyklus würde die M&A-Welle bei GS und MS entfachen, während IBKR bei hohem Zinsplateau stabil verdient.",
+      "swings": [
+        {
+          "ticker": "IBKR",
+          "barPct": 38,
+          "note": "Zinspfad-Anpassung",
+          "expectedUpPct": 2.6,
+          "expectedDownPct": -2.4
+        },
+        {
+          "ticker": "GS",
+          "barPct": 54,
+          "note": "M&A- & Kapitalmarkt-Hebel",
+          "expectedUpPct": 3.8,
+          "expectedDownPct": -3.4
+        },
+        {
+          "ticker": "JPM",
+          "barPct": 44,
+          "note": "NII- & Kreditausblick",
+          "expectedUpPct": 3.0,
+          "expectedDownPct": -2.8
+        },
+        {
+          "ticker": "MS",
+          "barPct": 48,
+          "note": "Wealth- & IB-Reaktion",
+          "expectedUpPct": 3.4,
+          "expectedDownPct": -3.1
+        }
+      ]
+    },
+    {
+      "id": "finance-2027-03-19-25",
+      "date": "2027-03-19",
+      "time": "14:30 CET",
+      "shortLabel": "Triple Witching",
+      "title": "März Triple Witching & Quartalsende-Flows",
+      "prio": "Hoch",
+      "impactType": "indirect",
+      "sourceEntity": "Derivate / XLF-Flows",
+      "sectors": [
+        "finance"
+      ],
+      "about": "Großer Optionen- und Futures-Verfallstag unmittelbar nach der FOMC-Sitzung.",
+      "outcome": "",
+      "cornerThought": "Hohes Verfallsvolumen zum Quartalsende treibt Handelserlöse (IBKR) und sorgt für institutionelle Positionsbereinigungen bei Großbanken (GS, JPM, MS).",
+      "swings": [
+        {
+          "ticker": "IBKR",
+          "barPct": 36,
+          "note": "Starkes Derivate-Volumen",
+          "expectedUpPct": 2.5,
+          "expectedDownPct": -2.0
+        },
+        {
+          "ticker": "GS",
+          "barPct": 36,
+          "note": "Quartalsende-Rebalancing",
+          "expectedUpPct": 2.4,
+          "expectedDownPct": -2.2
+        },
+        {
+          "ticker": "JPM",
+          "barPct": 30,
+          "note": "Index-Flows",
+          "expectedUpPct": 2.0,
+          "expectedDownPct": -1.9
+        },
+        {
+          "ticker": "MS",
+          "barPct": 32,
+          "note": "Positionsanpassung",
+          "expectedUpPct": 2.2,
+          "expectedDownPct": -2.0
+        }
+      ]
+    }
+  ]
+}

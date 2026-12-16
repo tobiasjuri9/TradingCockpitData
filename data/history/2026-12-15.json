@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-15",
+  "fxEurUsd": 1.055,
+  "macro": {
+    "fedFundsRange": "4.00% - 4.25%",
+    "us10yYieldPct": 4.25
+  },
+  "sectors": {
+    "technology": {
+      "sentimentScore": 64,
+      "overheatingScore": 36
+    },
+    "finance": {
+      "sentimentScore": 58,
+      "overheatingScore": 24
+    }
+  },
+  "stocks": {
+    "AVGO": {
+      "price": 348.12,
+      "change24hPct": -0.76,
+      "pe": 37.39,
+      "analystTarget": 425.0,
+      "fundScore": 91
+    },
+    "GOOG": {
+      "price": 266.59,
+      "change24hPct": -0.84,
+      "pe": 13.92,
+      "analystTarget": 325.0,
+      "fundScore": 94
+    },
+    "MU": {
+      "price": 739.65,
+      "change24hPct": -2.26,
+      "pe": 9.97,
+      "analystTarget": 920.0,
+      "fundScore": 84
+    },
+    "STX": {
+      "price": 525.71,
+      "change24hPct": -1.4,
+      "pe": 27.1,
+      "analystTarget": 640.0,
+      "fundScore": 78
+    },
+    "IBKR": {
+      "price": 77.97,
+      "change24hPct": 1.1,
+      "pe": 29.82,
+      "analystTarget": 92.0,
+      "fundScore": 92
+    },
+    "GS": {
+      "price": 778.32,
+      "change24hPct": -1.79,
+      "pe": 11.19,
+      "analystTarget": 920.0,
+      "fundScore": 89
+    },
+    "JPM": {
+      "price": 294.09,
+      "change24hPct": -2.91,
+      "pe": 12.34,
+      "analystTarget": 340.0,
+      "fundScore": 91
+    },
+    "MS": {
+      "price": 160.43,
+      "change24hPct": -1.07,
+      "pe": 12.72,
+      "analystTarget": 190.0,
+      "fundScore": 86
+    }
+  }
+}

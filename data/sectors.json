@@ -1,0 +1,116 @@
+{
+  "asOf": "2026-12-16",
+  "defaultSector": "technology",
+  "macro": {
+    "regime": "Vorsichtig / Extreme Fear (Zins- & Inflationsdruck)",
+    "fedFundsRange": "4.00% - 4.25%",
+    "us10yYieldPct": 4.85,
+    "fxEurUsd": 1.076,
+    "macroLiquidity": "Die Fed hob am 09.12. den Leitzins auf 4,00%–4,25% an; die 10J-US-Rendite notiert erhöht bei ~4,85% und bremst Bewertungen.",
+    "riskAppetite": "Extreme Fear (Index ~18) bei erhöhtem VIX (~24,86); Anleger agieren defensiv vor den morgigen Micron-Zahlen (17.12.) und Triple Witching (18.12.).",
+    "summary": "Erhöhte Nervosität (VIX 24,86, 10J-Rendite 4,85%) und selektive Abgaben belasten Tech und Banken; disziplinierte gestaffelte Einstiege an klaren 1W-Supports haben Priorität.",
+    "dailyChangePct": -0.28,
+    "fromHighPct": -6.5,
+    "fearGreedIndex": 18,
+    "calmDays": 4,
+    "calmNote": "Erwartet nach FOMC & OpEx-Verfall",
+    "calmMilestones": [
+      "Morgen (FOMC)",
+      "Fr (OpEx)",
+      "Mo (Stabil)"
+    ],
+    "indices": [
+      {
+        "name": "S&P 500",
+        "value": 6964.77,
+        "changePct": -0.28
+      },
+      {
+        "name": "NASDAQ",
+        "changePct": -0.9
+      },
+      {
+        "name": "VIX",
+        "value": 24.86,
+        "changePct": 1.02
+      }
+    ]
+  },
+  "sectors": {
+    "technology": {
+      "key": "technology",
+      "badge": "TECHNOLOGY",
+      "etfTicker": "XLK",
+      "etfUrl": "https://www.tradingview.com/symbols/AMEX-XLK/",
+      "headline": "Technology",
+      "subtitle": "AI Semiconductors, Cloud & Storage",
+      "healthyPeRange": {
+        "min": 18.0,
+        "max": 28.0
+      },
+      "sentimentScore": 38,
+      "overheatingScore": 28,
+      "summary": "Massive Bewertungskompression trotz starker Gewinndynamik: GOOG (-35% v. Hoch, KGV 13.9x) und MU (-41% v. Hoch, KGV 10.0x) handeln auf Value-Multiples, während AVGO (-29.7% v. Hoch) nach Q4-Zahlen Stabilität sucht und STX (-54.1% v. Hoch) noch Boden bildet.",
+      "sectorAnalysis": {
+        "badge": "XLK · KI, Cloud & Storage",
+        "relativeStrength": "Deutliche Sektor-Korrektur von den Sommerhochs 2026 (-29.7% bis -54.1%). AVGO hält sich strukturell am stabilsten; GOOG testet die Jahrestief-Zone ($259); MU und STX bleiben hochvolatil.",
+        "typicalSwings": "Ø Sektor-ADR ~3.6%. Makro-Daten (FOMC 4.00%–4.25%, CPI) und Halbleiter-Earnings (MU 17.12.) lösen regelmäßig Swings von ±3% bis ±9% aus.",
+        "drivers": [
+          "Fed-Zinspfad (4.00%–4.25%, 2027 Dot Plot 4.6%)",
+          "Hyperscaler AI-CapEx & Custom-ASICs (AVGO/GOOG)",
+          "HBM- & DRAM-Margenzyklus (MU Earnings 17.12.)",
+          "Nearline-HDD/HAMR-Storage-Nachfrage (STX)"
+        ]
+      },
+      "stories": {
+        "past": "Im Herbst 2026 erreichten KI-Infrastruktur- und Speicherwerte (AVGO $495, MU $1.255, STX $1.145) zyklische Höchststände, bevor steigende Renditen und Bewertungsdisziplin eine breite Konsolidierung auslösten.",
+        "current": "Nach der Fed-Zinserhöhung am 09.12.2026 auf 4,00%–4,25% handeln die Sektor-Titel 30%–54% unter ihren 52W-Hochs; Broadcom ($35,4 Mrd. Q4-Umsatz) und Alphabet (KGV 13,92x) zeigen relative Stärke, während Micron vor dem 17.12. im Fokus steht.",
+        "outlook": "Entscheidend für Q1 2027 sind Microns HBM-Margenausblick, Seagates HAMR-Hochlauf Ende Januar sowie Alphabets Cloud- und CapEx-Prognose Anfang Februar."
+      },
+      "dailyChangePct": -0.78,
+      "calmDays": 3,
+      "calmMilestones": [
+        "AVGO Earnings",
+        "OpEx"
+      ],
+      "overheatingNote": "Abgekühlt · Extreme Fear im Gesamtmarkt"
+    },
+    "finance": {
+      "key": "finance",
+      "badge": "FINANCE",
+      "etfTicker": "XLF",
+      "etfUrl": "https://www.tradingview.com/symbols/AMEX-XLF/",
+      "headline": "Finance",
+      "subtitle": "Electronic Brokerage & Investment Banking",
+      "healthyPeRange": {
+        "min": 11.0,
+        "max": 20.0
+      },
+      "sentimentScore": 35,
+      "overheatingScore": 22,
+      "summary": "Zweigeteiltes Bild nach dem Fed-Zinsschritt auf 4.00%–4.25%: Interactive Brokers (IBKR) zeigt mit +1.10% und geringstem Abstand zum Hoch (-21.0%) klare relative Stärke, während die Großbanken GS (-32.6%, KGV 11.2x), JPM (KGV 12.3x) und MS (KGV 12.7x) historisch günstig konsolidieren.",
+      "sectorAnalysis": {
+        "badge": "XLF · Broker & Großbanken",
+        "relativeStrength": "IBKR führt den Sektor deutlich an; GS, JPM und MS notieren -19.8% bis -32.6% unter ihren 2026er Hochs, bieten aber KGV-Niveaus um 11x–12.7x.",
+        "typicalSwings": "Ø Sektor-ADR ~2.5%. Arbeitsmarktdaten (NFP), Fed-Sitzungen und der Banken-Auftakt Mitte Januar (14.–19.01.) bewegen Titel um ±2% bis ±6%.",
+        "drivers": [
+          "Leitzinsniveau 4.00%–4.25% & Nettozinserträge (NII)",
+          "Handels- & Optionsvolumina (IBKR DARTs)",
+          "M&A-, IPO- & Kapitalmarkt-Pipeline (GS, MS)",
+          "Kreditqualität & Verbrauchergesundheit (JPM)"
+        ]
+      },
+      "stories": {
+        "past": "US-Großbanken markierten im Sommer 2026 ihre 52W-Hochs (GS $1.153,99, JPM $366,50, MS $232,25) und gaben im Zuge höherer Refinanzierungskosten und zäher Inflation einen Teil der Gewinne ab.",
+        "current": "Bei Leitzinsen von 4,00%–4,25% testen GS ($778,32 nahe 52W-Tief $772,74) und MS ($160,43) zentrale Unterstützungen zu KGVs um 11x–13x, während Interactive Brokers (+1,10%) direkt vom Zinsumfeld profitiert.",
+        "outlook": "Ab dem 14. Januar (JPM, MS) und 19. Januar (GS, IBKR) liefert die Q4-Berichtssaison den entscheidenden Impuls für Nettozinsmargen und M&A-Aktivität 2027."
+      },
+      "dailyChangePct": -1.58,
+      "calmDays": 2,
+      "calmMilestones": [
+        "FOMC-Entscheid"
+      ],
+      "overheatingNote": "Unter Druck · Banken testen 52W-Tiefs"
+    }
+  }
+}

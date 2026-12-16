@@ -1,0 +1,719 @@
+{
+  "asOf": "2026-12-16",
+  "stocks": [
+    {
+      "ticker": "AVGO",
+      "isin": "US11135F1012",
+      "name": "Broadcom Inc.",
+      "monogram": "AV",
+      "sector": "technology",
+      "subsector": "Custom AI Accelerators & Networking",
+      "tvUrl": "https://www.tradingview.com/symbols/NASDAQ-AVGO/",
+      "price": 349.95,
+      "currency": "USD",
+      "change24hPct": 0.53,
+      "high52w": 495.0,
+      "low52w": 278.0,
+      "adrPct": 3.6,
+      "pe": 37.58,
+      "epsTtm": 9.31,
+      "epsGrowthYoYPct": 95.58,
+      "divYieldPct": 0.75,
+      "marketCapB": 1670.0,
+      "relVol": 1.01,
+      "analystRating": "Strong buy",
+      "analystTarget": 503.13,
+      "fundScore": 91,
+      "chartPhase": "Mitte Bodenbildung",
+      "signal": "Beobachten",
+      "signalType": "watch",
+      "risk": "Mittel",
+      "riskType": "medium",
+      "businessModel": "Custom-AI-XPUs/ASICs, Ethernet-Switches & Infrastructure Software (VMware).",
+      "fundamentalStrength": "EPS TTM $9.31 (+95.58% YoY), Dividendenrendite 0.74%, Analysten-Konsens: Strong Buy.",
+      "fundKpis": [
+        {
+          "label": "Rating",
+          "value": "Strong Buy"
+        }
+      ],
+      "opportunities": [
+        "Starke Q4-Zahlen (09.12.) bestätigen KI-Pipeline",
+        "Relative Stärke im Sektorvergleich (-29.7% vs. -41%/-54%)"
+      ],
+      "risks": [
+        "Höchstes KGV in der Watchlist (37.39x vs. Sektor-Ø 22.2x)",
+        "Zinsdruck bei 4.6% Dot-Plot-Ausblick 2027"
+      ],
+      "chartAnalysis": {
+        "weekly1W": "Übergeordnete Korrektur vom Jahreshoch ($495.00); über $325–$335 bildet sich eine mittelfristige Unterstützungszone aus.",
+        "daily1D": "Nach den Q4-Earnings (09.12.) Konsolidierung um $348 bei leicht negativem Tagesimpuls (-0.76%); noch kein dynamischer Ausbruch über $365."
+      },
+      "supports": [
+        {
+          "price": 340.0,
+          "label": "1D-Basis"
+        },
+        {
+          "price": 320.0,
+          "label": "1W-Struktur-Support"
+        }
+      ],
+      "resistances": [
+        {
+          "price": 365.0,
+          "label": "Zwischenhoch"
+        },
+        {
+          "price": 400.0,
+          "label": "Psychologische Marke"
+        }
+      ],
+      "entryZone": {
+        "min": 338.0,
+        "max": 350.0
+      },
+      "stopLevel": 318.0,
+      "targets": [
+        385.0,
+        425.0
+      ],
+      "causeCheck": "Zusammenspiel: Starkes operatives Wachstum (+95.6% EPS YoY) trifft auf Bewertungskompression durch den 4.6%-Zinspfad der Fed.",
+      "catalyst": "MU-Zahlen (17.12.) & Q1-Zahlen (März)",
+      "revenueGrowthPct": 44.0,
+      "fcfGrowthPct": 48.5,
+      "analystBuyCount": 34,
+      "analystHoldCount": 4,
+      "tags": [
+        "Custom-AI-ASICs & XPUs",
+        "Ethernet-Switches & Connectivity",
+        "VMware Enterprise Cloud & Software"
+      ]
+    },
+    {
+      "ticker": "GOOG",
+      "isin": "US02079K1079",
+      "name": "Alphabet Inc. (Class C)",
+      "monogram": "GO",
+      "sector": "technology",
+      "subsector": "Search, Cloud & TPU AI",
+      "tvUrl": "https://www.tradingview.com/symbols/NASDAQ-GOOG/",
+      "price": 262.57,
+      "currency": "USD",
+      "change24hPct": -1.51,
+      "high52w": 408.61,
+      "low52w": 235.0,
+      "adrPct": 2.6,
+      "pe": 13.71,
+      "epsTtm": 19.15,
+      "epsGrowthYoYPct": 88.96,
+      "divYieldPct": 0.32,
+      "marketCapB": 3190.0,
+      "relVol": 0.89,
+      "analystRating": "Strong buy",
+      "analystTarget": 392.16,
+      "fundScore": 94,
+      "chartPhase": "Test Jahrestief",
+      "signal": "Beobachten",
+      "signalType": "watch",
+      "risk": "Niedrig",
+      "riskType": "low",
+      "businessModel": "Google Search, YouTube, Google Cloud & eigene TPU-KI-Infrastruktur.",
+      "fundamentalStrength": "Extrem günstiges KGV 13.92x bei EPS TTM $19.15 (+88.96% YoY), Konsens: Strong Buy.",
+      "fundKpis": [
+        {
+          "label": "KGV",
+          "value": "13.92x"
+        }
+      ],
+      "opportunities": [
+        "Historisch niedriges KGV (13.92x) bietet hohe Sicherheitsmarge",
+        "Direkt über 52W-Tief ($259.08) für erste Tranche interessant"
+      ],
+      "risks": [
+        "Bruch des 52W-Tiefs ($259.08) könnte Stop-Welle auslösen",
+        "Hoher KI-CapEx & regulatorischer Druck"
+      ],
+      "chartAnalysis": {
+        "weekly1W": "Abwärtsbewegung vom 52W-Hoch ($404.47) direkt in die zentrale 1W-Unterstützungszone um das 52W-Tief ($259.08).",
+        "daily1D": "Kurs notiert mit $263.04 unmittelbar über dem Jahrestief; für ein Kaufsignal fehlt noch eine klare Umkehrkerze über $272."
+      },
+      "supports": [
+        {
+          "price": 260.0,
+          "label": "1D-Unterstützung"
+        },
+        {
+          "price": 248.0,
+          "label": "1W-Value-Zone"
+        }
+      ],
+      "resistances": [
+        {
+          "price": 282.0,
+          "label": "1D-Ausbruch"
+        },
+        {
+          "price": 305.0,
+          "label": "50-Tage-Bereich"
+        }
+      ],
+      "entryZone": {
+        "min": 258.0,
+        "max": 268.0
+      },
+      "stopLevel": 244.0,
+      "targets": [
+        305.0,
+        340.0
+      ],
+      "causeCheck": "Fundamental massiv unterbewertet (KGV 13.9x bei +89% EPS-Wachstum), aber technisch am kritischen Support ($259) unter Makro-Druck.",
+      "catalyst": "Verteidigung 52W-Tief & Q4-Zahlen (Feb)",
+      "revenueGrowthPct": 25.0,
+      "fcfGrowthPct": 18.2,
+      "analystBuyCount": 38,
+      "analystHoldCount": 6,
+      "tags": [
+        "Google Cloud & TPUs",
+        "Search & YouTube",
+        "AI Infrastructure"
+      ]
+    },
+    {
+      "ticker": "MU",
+      "isin": "US5951121038",
+      "name": "Micron Technology",
+      "monogram": "MU",
+      "sector": "technology",
+      "subsector": "HBM, DRAM & NAND",
+      "tvUrl": "https://www.tradingview.com/symbols/NASDAQ-MU/",
+      "price": 743.26,
+      "currency": "USD",
+      "change24hPct": 0.49,
+      "high52w": 1255.0,
+      "low52w": 221.69,
+      "adrPct": 5.2,
+      "pe": 10.02,
+      "epsTtm": 74.21,
+      "epsGrowthYoYPct": 878.77,
+      "divYieldPct": 0.08,
+      "marketCapB": 952.07,
+      "relVol": 1.11,
+      "analystRating": "Strong buy",
+      "analystTarget": 1394.58,
+      "fundScore": 84,
+      "chartPhase": "Anfang Bodenbildung",
+      "signal": "Warten",
+      "signalType": "wait",
+      "risk": "Hoch",
+      "riskType": "high",
+      "businessModel": "Hochbandbreiten-Speicher (HBM) für KI-Rechenzentren sowie DRAM & NAND.",
+      "fundamentalStrength": "KGV 9.97x bei EPS TTM $74.21 (+878.77% YoY), Analysten-Konsens: Strong Buy.",
+      "fundKpis": [
+        {
+          "label": "KGV",
+          "value": "9.97x"
+        }
+      ],
+      "opportunities": [
+        "Einstelliges KGV (9.97x) nach über 41% Korrektur vom Hoch ($1,255)",
+        "Bestätigte Q1-Zahlen am 17.12. als unmittelbarer Katalysator"
+      ],
+      "risks": [
+        "Hohe Earnings-Volatilität in 48 Stunden (17.12. AMC)",
+        "Zyklische Margenangst bei Standard-DRAM"
+      ],
+      "chartAnalysis": {
+        "weekly1W": "Starke Korrektur vom 52W-Hoch ($1,255.00); übergeordnet in breiter Bodenbildungszone zwischen $680 und $760.",
+        "daily1D": "Tagesverlust (-2.26%) auf $739.65 im Vorfeld der Q1-Zahlen am 17.12.; Abwarten der Earnings-Reaktion zwingend ratsam."
+      },
+      "supports": [
+        {
+          "price": 700.0,
+          "label": "Psychologischer Support"
+        },
+        {
+          "price": 650.0,
+          "label": "1W-Korrekturziel"
+        }
+      ],
+      "resistances": [
+        {
+          "price": 785.0,
+          "label": "1D-Widerstand"
+        },
+        {
+          "price": 850.0,
+          "label": "Erholungsziel"
+        }
+      ],
+      "entryZone": {
+        "min": 695.0,
+        "max": 725.0
+      },
+      "stopLevel": 640.0,
+      "targets": [
+        850.0,
+        960.0
+      ],
+      "causeCheck": "Extreme Bewertungsschere: KGV 9.97x spiegelt Zyklus-Skepsis wider; erst die Q1-Guidance am 17.12. klärt die Bodenbildung.",
+      "catalyst": "Q1 FY27 Earnings am 17.12. (AMC)",
+      "revenueGrowthPct": 93.3,
+      "fcfGrowthPct": 64.0,
+      "analystBuyCount": 29,
+      "analystHoldCount": 5,
+      "tags": [
+        "HBM3E / HBM4",
+        "Data Center DRAM",
+        "Enterprise NAND"
+      ]
+    },
+    {
+      "ticker": "STX",
+      "isin": "IE00BKVD2N49",
+      "name": "Seagate Technology",
+      "monogram": "ST",
+      "sector": "technology",
+      "subsector": "Enterprise HDD & HAMR Storage",
+      "tvUrl": "https://www.tradingview.com/symbols/NASDAQ-STX/",
+      "price": 525.71,
+      "currency": "USD",
+      "change24hPct": -1.4,
+      "high52w": 1145.0,
+      "low52w": 274.27,
+      "adrPct": 4.4,
+      "pe": 27.1,
+      "epsTtm": 19.4,
+      "epsGrowthYoYPct": 42.0,
+      "divYieldPct": 1.15,
+      "marketCapB": 105.5,
+      "relVol": 0.95,
+      "analystRating": "Buy",
+      "analystTarget": 950.0,
+      "fundScore": 78,
+      "chartPhase": "Tiefe Korrektur",
+      "signal": "Warten",
+      "signalType": "wait",
+      "risk": "Hoch",
+      "riskType": "high",
+      "businessModel": "Hochkapazitäts-Festplatten (HAMR) für Hyperscaler-Rechenzentren und Cloud-Storage.",
+      "fundamentalStrength": "Marktführer bei HAMR-Speicherlösungen; profitiert strukturell vom KI-Datenwachstum.",
+      "fundKpis": [
+        {
+          "label": "Mkt Cap",
+          "value": "$120.7B"
+        },
+        {
+          "label": "KGV TTM",
+          "value": "27.62x"
+        },
+        {
+          "label": "v. Hoch",
+          "value": "-54.1%"
+        }
+      ],
+      "opportunities": [
+        "Über -54% Korrektur vom 52W-Hoch ($1,145.00) baut Überbewertung ab",
+        "Struktureller HAMR-Vorteil bei Cloud-Nearline-Speicher"
+      ],
+      "risks": [
+        "Noch keine abgeschlossene Bodenbildung im 1W-Chart",
+        "KGV 27.62x teurer als GOOG (13.9x) oder MU (10.0x)"
+      ],
+      "chartAnalysis": {
+        "weekly1W": "Steiler Rückgang vom 52W-Hoch ($1,145.00) um -54.1%; im Wochenchart noch ohne bestätigte höhere Tiefs.",
+        "daily1D": "Schwache Seitwärts-/Abwärtsdrift um $525; Kaufinteresse erst bei Rückeroberung von $560 oder Test von $480."
+      },
+      "supports": [
+        {
+          "price": 500.0,
+          "label": "Runde Marke / 1D-Basis"
+        },
+        {
+          "price": 460.0,
+          "label": "1W-Zone"
+        }
+      ],
+      "resistances": [
+        {
+          "price": 560.0,
+          "label": "1D-Trendbruch"
+        },
+        {
+          "price": 620.0,
+          "label": "Zwischenhoch"
+        }
+      ],
+      "entryZone": {
+        "min": 490.0,
+        "max": 515.0
+      },
+      "stopLevel": 455.0,
+      "targets": [
+        620.0,
+        700.0
+      ],
+      "causeCheck": "Screener-Beobachtungstitel: Nach -54% Absturz und KGV 27.6x besteht aktuell kein Grund zur Eile vor einer klaren Bodenbildung.",
+      "catalyst": "Q2 FY27 Earnings (Ende Jan 2027)",
+      "revenueGrowthPct": 31.5,
+      "fcfGrowthPct": 22.0,
+      "analystBuyCount": 18,
+      "analystHoldCount": 7,
+      "tags": [
+        "Mozaic / HAMR HDD",
+        "Hyperscale Nearline",
+        "AI Data Retention"
+      ]
+    },
+    {
+      "ticker": "IBKR",
+      "isin": "US45841N1072",
+      "name": "Interactive Brokers Group",
+      "monogram": "IB",
+      "sector": "finance",
+      "subsector": "Automated Global Brokerage",
+      "tvUrl": "https://www.tradingview.com/symbols/NASDAQ-IBKR/",
+      "price": 75.14,
+      "currency": "USD",
+      "change24hPct": -3.63,
+      "high52w": 98.75,
+      "low52w": 62.1,
+      "adrPct": 2.4,
+      "pe": 28.74,
+      "epsTtm": 2.61,
+      "epsGrowthYoYPct": 25.96,
+      "divYieldPct": 0.43,
+      "marketCapB": 127.84,
+      "relVol": 1.05,
+      "analystRating": "Buy",
+      "analystTarget": 104.77,
+      "fundScore": 92,
+      "chartPhase": "Ende Bodenbildung",
+      "signal": "Kaufbereit",
+      "signalType": "ready",
+      "risk": "Mittel",
+      "riskType": "medium",
+      "businessModel": "Hochautomatisierte globale Handelsplattform für Aktien, Optionen, Futures und Margin-Kredite.",
+      "fundamentalStrength": "EPS TTM $2.61 (+25.96% YoY), Dividende 0.43%, Konsens: Buy. Direktprofiteur höherer Zinsen.",
+      "fundKpis": [
+        {
+          "label": "24h Perf.",
+          "value": "+1.10%"
+        }
+      ],
+      "opportunities": [
+        "Einziger grüner Watchlist-Titel heute (+1.10%) mit kleinstem Abstand zum Hoch (-21.0%)",
+        "Fed-Zinsniveau (4.00%–4.25%) stützt Nettozinserträge auf Kundengelder"
+      ],
+      "risks": [
+        "Höchstes Sektor-KGV (29.82x vs. Banken ~11–12.7x)",
+        "Abhängig von anhaltender Handelsaktivität (DARTs)"
+      ],
+      "chartAnalysis": {
+        "weekly1W": "Relativ stärkster Titel im Finanz-Basket nach dem August-Allzeithoch ($98.75); konstruktive Konsolidierung über $73–$75.",
+        "daily1D": "Tagesgewinn (+1.10%) auf $77.97 zeigt Käuferinteresse gegen den schwachen Gesamtmarkt; Ausbruch über $80.50 bestätigt Trendfortsetzung."
+      },
+      "supports": [
+        {
+          "price": 75.5,
+          "label": "1D-Basis"
+        },
+        {
+          "price": 72.0,
+          "label": "1W-Support"
+        }
+      ],
+      "resistances": [
+        {
+          "price": 81.5,
+          "label": "Zwischenhoch"
+        },
+        {
+          "price": 86.0,
+          "label": "Ausbruchszone"
+        }
+      ],
+      "entryZone": {
+        "min": 75.5,
+        "max": 78.5
+      },
+      "stopLevel": 71.5,
+      "targets": [
+        86.0,
+        95.0
+      ],
+      "causeCheck": "Zusammenspiel: Strukturelle Zins- und Volatilitäts-Vorteile (Fundament) treffen auf relative Stärke im Tageschart (+1.10%).",
+      "catalyst": "Dezember-DARTs (04.01.) & Q4-Zahlen (19.01.)",
+      "revenueGrowthPct": 21.4,
+      "fcfGrowthPct": 28.0,
+      "analystBuyCount": 12,
+      "analystHoldCount": 2,
+      "tags": [
+        "Electronic Brokerage",
+        "Net Interest Income",
+        "Global Derivatives"
+      ]
+    },
+    {
+      "ticker": "GS",
+      "isin": "US38141G1040",
+      "name": "Goldman Sachs Group",
+      "monogram": "GS",
+      "sector": "finance",
+      "subsector": "Investment Banking & Markets",
+      "tvUrl": "https://www.tradingview.com/symbols/NYSE-GS/",
+      "price": 773.76,
+      "currency": "USD",
+      "change24hPct": -0.59,
+      "high52w": 1153.99,
+      "low52w": 772.74,
+      "adrPct": 2.5,
+      "pe": 11.13,
+      "epsTtm": 69.55,
+      "epsGrowthYoYPct": 41.27,
+      "divYieldPct": 2.31,
+      "marketCapB": 223.18,
+      "relVol": 0.91,
+      "analystRating": "Buy",
+      "analystTarget": 1013.86,
+      "fundScore": 89,
+      "chartPhase": "Mitte Bodenbildung",
+      "signal": "Beobachten",
+      "signalType": "watch",
+      "risk": "Mittel",
+      "riskType": "medium",
+      "businessModel": "Globales Investmentbanking (M&A, IPOs), FICC/Equities-Trading und Asset/Wealth Management.",
+      "fundamentalStrength": "Günstigstes KGV im Basket (11.19x) bei starkem EPS-Wachstum (+41.27% YoY, EPS TTM $69.55), Dividende 2.27%.",
+      "fundKpis": [
+        {
+          "label": "KGV",
+          "value": "11.19x"
+        }
+      ],
+      "opportunities": [
+        "Niedrigstes Sektor-KGV (11.19x) trotz +41.3% Gewinnwachstum",
+        "2.27% Dividendenrendite als Puffer in der Bodenbildung"
+      ],
+      "risks": [
+        "Falkenhafter Fed-Pfad (4.6%) kann M&A-/IPO-Deals verzögern",
+        "Noch -32.6% unter dem Juli-Hoch ($1,153.99)"
+      ],
+      "chartAnalysis": {
+        "weekly1W": "Korrektur vom Juli-Hoch ($1,153.99) sucht im Bereich $740–$770 nach einem belastbaren Wochen-Boden.",
+        "daily1D": "Tagesrückgang (-1.79%) auf $778.32; für ein direktes Kaufsignal fehlt noch die Rückeroberung der $805-Zone."
+      },
+      "supports": [
+        {
+          "price": 772.74,
+          "label": "52W-Tief / Schlüsselzone"
+        },
+        {
+          "price": 745.0,
+          "label": "Nächste 1W-Marke"
+        }
+      ],
+      "resistances": [
+        {
+          "price": 810.0,
+          "label": "1D-Erholung"
+        },
+        {
+          "price": 860.0,
+          "label": "Ausbruchszone"
+        }
+      ],
+      "entryZone": {
+        "min": 773.0,
+        "max": 785.0
+      },
+      "stopLevel": 758.0,
+      "targets": [
+        860.0,
+        940.0
+      ],
+      "causeCheck": "Fundamental stark (+41.3% EPS YoY, KGV 11.2x), wartet technisch auf Zinsberuhigung oder starken Q4-Impuls am 19.01.",
+      "catalyst": "Q4-Earnings am 19.01.2027 (BMO)",
+      "revenueGrowthPct": 19.8,
+      "fcfGrowthPct": 24.5,
+      "analystBuyCount": 21,
+      "analystHoldCount": 6,
+      "tags": [
+        "M&A Advisory",
+        "FICC & Equities Trading",
+        "Asset & Wealth Mgmt"
+      ]
+    },
+    {
+      "ticker": "JPM",
+      "isin": "US46625H1005",
+      "name": "JPMorgan Chase & Co.",
+      "monogram": "JP",
+      "sector": "finance",
+      "subsector": "Universal & Commercial Banking",
+      "tvUrl": "https://www.tradingview.com/symbols/NYSE-JPM/",
+      "price": 290.41,
+      "currency": "USD",
+      "change24hPct": -1.25,
+      "high52w": 366.5,
+      "low52w": 279.1,
+      "adrPct": 2.1,
+      "pe": 12.18,
+      "epsTtm": 23.84,
+      "epsGrowthYoYPct": 18.06,
+      "divYieldPct": 2.09,
+      "marketCapB": 771.22,
+      "relVol": 1.83,
+      "analystRating": "Buy",
+      "analystTarget": 370.0,
+      "fundScore": 91,
+      "chartPhase": "Pullback an Support",
+      "signal": "Beobachten",
+      "signalType": "watch",
+      "risk": "Niedrig",
+      "riskType": "low",
+      "businessModel": "Größte US-Universalbank (Consumer, Commercial, Corporate & Investment Banking).",
+      "fundamentalStrength": "EPS TTM $23.84 (+18.06% YoY), KGV 12.34x, Dividende 2.03%, Konsens: Buy.",
+      "fundKpis": [
+        {
+          "label": "Rel. Vol",
+          "value": "1.90x"
+        }
+      ],
+      "opportunities": [
+        "Geringer Abstand zum 52W-Hoch (-19.8%) bei KGV 12.34x",
+        "Starke Bilanzfestung als Branchenprimus"
+      ],
+      "risks": [
+        "Heutiger Abverkauf (-2.91%) mit erhöhtem Volumen (Rel. Vol 1.90x)",
+        "Steigende Einlagenzinsen bei Fed 4.00%–4.25%"
+      ],
+      "chartAnalysis": {
+        "weekly1W": "Relativ moderater Rücksetzer vom 52W-Hoch ($366.50); über $285–$290 verläuft eine wichtige mittelfristige Unterstützung.",
+        "daily1D": "Heutiger Rückgang (-2.91%) bei 1.90x relativem Volumen testet die $290–$294-Zone; erst Stabilisierung abwarten."
+      },
+      "supports": [
+        {
+          "price": 285.0,
+          "label": "1D-Zone"
+        },
+        {
+          "price": 279.1,
+          "label": "52W-Tief"
+        }
+      ],
+      "resistances": [
+        {
+          "price": 306.0,
+          "label": "1D-Widerstand"
+        },
+        {
+          "price": 320.0,
+          "label": "Erholungsziel"
+        }
+      ],
+      "entryZone": {
+        "min": 282.0,
+        "max": 290.0
+      },
+      "stopLevel": 275.0,
+      "targets": [
+        325.0,
+        350.0
+      ],
+      "causeCheck": "Screener-Beobachtung: Starkes Volumen beim heutigen Rücksetzer (-2.91%) erfordert Abwarten einer Bodenkerze nahe $288.",
+      "catalyst": "Q4-Earnings am 14.01.2027 (BMO)",
+      "revenueGrowthPct": 11.2,
+      "fcfGrowthPct": 15.0,
+      "analystBuyCount": 24,
+      "analystHoldCount": 5,
+      "tags": [
+        "Money Center Bank",
+        "Investment Banking",
+        "Consumer & Card"
+      ]
+    },
+    {
+      "ticker": "MS",
+      "isin": "US6174464486",
+      "name": "Morgan Stanley",
+      "monogram": "MS",
+      "sector": "finance",
+      "subsector": "Wealth Management & Investment Banking",
+      "tvUrl": "https://www.tradingview.com/symbols/NYSE-MS/",
+      "price": 158.24,
+      "currency": "USD",
+      "change24hPct": -1.37,
+      "high52w": 232.25,
+      "low52w": 152.8,
+      "adrPct": 2.3,
+      "pe": 12.55,
+      "epsTtm": 12.61,
+      "epsGrowthYoYPct": 29.45,
+      "divYieldPct": 2.68,
+      "marketCapB": 247.34,
+      "relVol": 1.05,
+      "analystRating": "Buy",
+      "analystTarget": 209.82,
+      "fundScore": 86,
+      "chartPhase": "Test Jahrestief-Zone",
+      "signal": "Warten",
+      "signalType": "wait",
+      "risk": "Mittel",
+      "riskType": "medium",
+      "businessModel": "Führendes globales Wealth Management kombiniert mit Investment Banking und Institutional Securities.",
+      "fundamentalStrength": "EPS TTM $12.61 (+29.45% YoY), KGV 12.72x, höchste Dividende im Basket (2.65%).",
+      "opportunities": [
+        "2.65% Dividendenrendite bei KGV 12.72x",
+        "Nahe 52W-Tief ($152.80) mit hohem Erholungspotenzial bei Deal-Belebung"
+      ],
+      "risks": [
+        "Nur ~5% über dem 52W-Tief ($152.80)",
+        "Empfindlich für schwächere Kapitalmarkt-Emissionen"
+      ],
+      "chartAnalysis": {
+        "weekly1W": "Korrektur vom Juli-Hoch ($232.25) bis nahe an die untere Jahresspanne ($152.80).",
+        "daily1D": "Notiert bei $160.43 (-1.07%) mit wenig Abstand zum 52W-Tief ($152.80); noch kein klares Umkehrsignal."
+      },
+      "supports": [
+        {
+          "price": 155.0,
+          "label": "1D-Support"
+        },
+        {
+          "price": 152.8,
+          "label": "52W-Tief"
+        }
+      ],
+      "resistances": [
+        {
+          "price": 168.0,
+          "label": "1D-Widerstand"
+        },
+        {
+          "price": 178.0,
+          "label": "50-Tage-Bereich"
+        }
+      ],
+      "entryZone": {
+        "min": 153.0,
+        "max": 158.0
+      },
+      "stopLevel": 149.0,
+      "targets": [
+        182.0,
+        200.0
+      ],
+      "causeCheck": "Screener-Beobachtung: Günstige Bewertung (12.7x, 2.65% Div.), aber erst Verteidigung von $153–$155 oder Q4-Zahlen (15.01.) abwarten.",
+      "catalyst": "Q4-Earnings (ca. 15.01.2027)",
+      "revenueGrowthPct": 14.6,
+      "fcfGrowthPct": 19.2,
+      "analystBuyCount": 20,
+      "analystHoldCount": 7,
+      "tags": [
+        "Wealth Management",
+        "Institutional Securities",
+        "Investment Mgmt"
+      ]
+    }
+  ]
+}
