@@ -1,6 +1,6 @@
 {
   "defaultMonthIndex": 3,
-  "defaultSelectedDate": "2026-12-17",
+  "defaultSelectedDate": "2026-12-16",
   "months": [
     {
       "key": "2026-09",
@@ -63,11 +63,12 @@
       "impactType": "indirect",
       "sourceEntity": "US-BLS / Makro",
       "sectors": [
-        "technology"
+        "technology",
+        "finance"
       ],
       "about": "Monatliche US-Beschäftigungszahlen und Lohnentwicklung als Taktgeber für Zinserwartungen und Staatsanleiherenditen.",
       "outcome": "Solide Arbeitsmarktdaten stützten Konjunkturoptimismus, hielten aber Zinsängste wach; Zykliker und Speicherwerte reagierten volatiler.",
-      "cornerThought": "Starke US-Jobdaten stützen zwar Cloud-/IT-Budgets (GOOG, AVGO), halten aber die Fed auf restriktiverem Kurs, was hoch bewertete Hardware-Zykliker (MU, STX) ausbremst.",
+      "cornerThought": "Ein stabiler Arbeitsmarkt verhindert steigende Kreditausfälle bei JPM und hält gleichzeitig das Zinsniveau hoch – ideal für Nettozinserträge von Brokern (IBKR) und Banken.",
       "swings": [
         {
           "ticker": "AVGO",
@@ -92,6 +93,30 @@
           "barPct": 38,
           "note": "Leichter Rücksetzer",
           "realizedPct": -2.5
+        },
+        {
+          "ticker": "IBKR",
+          "barPct": 24,
+          "note": "Stabiles Zinsumfeld",
+          "realizedPct": 1.4
+        },
+        {
+          "ticker": "GS",
+          "barPct": 20,
+          "note": "Konjunkturstütze",
+          "realizedPct": 1.1
+        },
+        {
+          "ticker": "JPM",
+          "barPct": 26,
+          "note": "Geringes Kreditrisiko",
+          "realizedPct": 1.5
+        },
+        {
+          "ticker": "MS",
+          "barPct": 18,
+          "note": "Ruhiger Verlauf",
+          "realizedPct": 0.9
         }
       ]
     },
@@ -105,10 +130,11 @@
       "impactType": "indirect",
       "sourceEntity": "Federal Reserve",
       "sectors": [
-        "technology"
+        "technology",
+        "finance"
       ],
       "about": "Geldpolitische Entscheidung der US-Notenbank inklusive aktualisierter Konjunktur- und Zinsprojektionen (Dot Plot).",
-      "outcome": "Die straffere Zinsrhetorik für den Herbst erhöhte die Diskontierungszinsen und leitete eine mehrwöchige Korrektur von den Sommerhochs ein.",
+      "outcome": "Die restriktivere Zinsrhetorik bremste zunächst die M&A- und IPO-Fantasie im Investmentbanking (GS, MS), während Zinsgewinner (IBKR) widerstandsfähig blieben.",
       "cornerThought": "Steigende Leitzinserwartungen treffen zuerst Langläufer-Wachstumsstories und kapitalintensive Speicher-/Storage-Titel (MU, STX), während Cash-Maschinen (GOOG) relativen Schutz bieten.",
       "swings": [
         {
@@ -134,6 +160,30 @@
           "barPct": 62,
           "note": "Korrektur ab Hoch",
           "realizedPct": -4.4
+        },
+        {
+          "ticker": "IBKR",
+          "barPct": 30,
+          "note": "Profiteur höherer Zinsen",
+          "realizedPct": 1.8
+        },
+        {
+          "ticker": "GS",
+          "barPct": 44,
+          "note": "Sorge um Deal-Pipeline",
+          "realizedPct": -2.9
+        },
+        {
+          "ticker": "JPM",
+          "barPct": 24,
+          "note": "Gemischte Zinsreaktion",
+          "realizedPct": -1.4
+        },
+        {
+          "ticker": "MS",
+          "barPct": 38,
+          "note": "Druck auf Wealth/IB",
+          "realizedPct": -2.5
         }
       ]
     },
@@ -147,11 +197,12 @@
       "impactType": "indirect",
       "sourceEntity": "Derivate / Index-Flows",
       "sectors": [
-        "technology"
+        "technology",
+        "finance"
       ],
       "about": "Dreifacher Verfallstag von Aktienoptionen, Indexoptionen und Futures inklusive ETF-Gewichtungsanpassungen.",
       "outcome": "Erhöhtes Verfallsvolumen beschleunigte Umschichtungen aus stark gelaufenen Halbleiter- und Storage-Werten in defensive Cashflows.",
-      "cornerThought": "Mechanische Index- und Options-Flows zwingen passive Fonds zum Rebalancing: Titel mit hoher Volatilität (MU, STX) dienen bei Risikoabbau oft als Liquiditätsquelle.",
+      "cornerThought": "Steigende Derivate- und Optionsvolumina sind um die Ecke gedacht direktes Umsatzfutter für Interactive Brokers (IBKR) und die FICC-/Equities-Trading-Desks von GS und JPM.",
       "swings": [
         {
           "ticker": "AVGO",
@@ -176,6 +227,30 @@
           "barPct": 45,
           "note": "Verfalls-Volatilität",
           "realizedPct": -3.1
+        },
+        {
+          "ticker": "IBKR",
+          "barPct": 34,
+          "note": "Hohe Options-Aktivität",
+          "realizedPct": 2.1
+        },
+        {
+          "ticker": "GS",
+          "barPct": 18,
+          "note": "Trading-Desk-Fantasie",
+          "realizedPct": 0.8
+        },
+        {
+          "ticker": "JPM",
+          "barPct": 16,
+          "note": "Index-Rebalancing",
+          "realizedPct": -0.7
+        },
+        {
+          "ticker": "MS",
+          "barPct": 22,
+          "note": "Leichte Abgaben",
+          "realizedPct": -1.1
         }
       ]
     },
@@ -357,7 +432,8 @@
       "impactType": "indirect",
       "sourceEntity": "US-BLS / Anleihenmarkt",
       "sectors": [
-        "technology"
+        "technology",
+        "finance"
       ],
       "about": "Veröffentlichung der Oktober-Arbeitsmarktdaten als Entscheidungsgrundlage für die restriktive Fed-Politik.",
       "outcome": "Robuste Jobdaten verstärkten die Erwartung einer weiteren Zinserhöhung im Dezember und belasteten zinssensitive Tech-Titel.",
@@ -386,6 +462,30 @@
           "barPct": 50,
           "note": "Abgabedruck",
           "realizedPct": -3.4
+        },
+        {
+          "ticker": "IBKR",
+          "barPct": 26,
+          "note": "Zinsrückenwind",
+          "realizedPct": 1.5
+        },
+        {
+          "ticker": "GS",
+          "barPct": 22,
+          "note": "Vorsicht vor Zinserhöhung",
+          "realizedPct": -1.2
+        },
+        {
+          "ticker": "JPM",
+          "barPct": 18,
+          "note": "Gemischte Reaktion",
+          "realizedPct": -0.9
+        },
+        {
+          "ticker": "MS",
+          "barPct": 24,
+          "note": "Leichter Rücksetzer",
+          "realizedPct": -1.4
         }
       ]
     },
@@ -441,7 +541,8 @@
       "impactType": "indirect",
       "sourceEntity": "US-BEA / Makro",
       "sectors": [
-        "technology"
+        "technology",
+        "finance"
       ],
       "about": "Zweite Schätzung des US-BIP für Q3 2026 (auf 4.3% annualisiert revidiert) zeitgleich mit dem bevorzugten Inflationsmaß der Fed (PCE).",
       "outcome": "Überraschend starkes US-Wachstum bei hartnäckiger Inflation zementierte die Zinserhöhungserwartung für die Dezember-Sitzung.",
@@ -470,6 +571,30 @@
           "barPct": 36,
           "note": "Zykliker-Vorsicht",
           "realizedPct": -2.4
+        },
+        {
+          "ticker": "IBKR",
+          "barPct": 20,
+          "note": "Profitiert von Zinsausblick",
+          "realizedPct": 1.1
+        },
+        {
+          "ticker": "GS",
+          "barPct": 30,
+          "note": "Zinsvorsicht",
+          "realizedPct": -1.8
+        },
+        {
+          "ticker": "JPM",
+          "barPct": 26,
+          "note": "Renditekurven-Reaktion",
+          "realizedPct": -1.5
+        },
+        {
+          "ticker": "MS",
+          "barPct": 28,
+          "note": "Sektor-Rücksetzer",
+          "realizedPct": -1.6
         }
       ]
     },
@@ -483,7 +608,8 @@
       "impactType": "indirect",
       "sourceEntity": "Federal Reserve",
       "sectors": [
-        "technology"
+        "technology",
+        "finance"
       ],
       "about": "Einstimmige Zinserhöhung um 25 Basispunkte auf 4.00%–4.25% sowie Anhebung des 2027er Dot-Plot-Medians auf 4.6%.",
       "outcome": "Der falkenhafte Ausblick (zwei weitere erwartete Zinsschritte 2027) drückte Tech-Multiples und hielt Halbleiter- sowie Cloud-Werte unter ihren Jahreshochs.",
@@ -512,6 +638,30 @@
           "barPct": 52,
           "note": "Zinssensitiver Rückgang",
           "realizedPct": -3.6
+        },
+        {
+          "ticker": "IBKR",
+          "barPct": 25,
+          "note": "Relative Stärke als Zinsgewinner",
+          "realizedPct": 1.4
+        },
+        {
+          "ticker": "GS",
+          "barPct": 34,
+          "note": "Deal-Sorgen bei 4.6%-Pfad",
+          "realizedPct": -2.1
+        },
+        {
+          "ticker": "JPM",
+          "barPct": 42,
+          "note": "Druck auf Einlagenmargen",
+          "realizedPct": -2.6
+        },
+        {
+          "ticker": "MS",
+          "barPct": 28,
+          "note": "Test der Range-Unterkante",
+          "realizedPct": -1.7
         }
       ]
     },
@@ -655,7 +805,8 @@
       "impactType": "indirect",
       "sourceEntity": "Derivate / Institutionelle Flows",
       "sectors": [
-        "technology"
+        "technology",
+        "finance"
       ],
       "about": "Großer Quartalsverfall von Optionen und Futures kurz vor Jahresende inklusive Tax-Loss-Harvesting und Window-Dressing.",
       "outcome": "",
@@ -688,6 +839,34 @@
           "note": "Jahresend-Positionierung",
           "expectedUpPct": 3.9,
           "expectedDownPct": -4.2
+        },
+        {
+          "ticker": "IBKR",
+          "barPct": 34,
+          "note": "Verfallsvolumen als Rückenwind",
+          "expectedUpPct": 2.4,
+          "expectedDownPct": -1.6
+        },
+        {
+          "ticker": "GS",
+          "barPct": 36,
+          "note": "Institutionelles Rebalancing",
+          "expectedUpPct": 2.2,
+          "expectedDownPct": -2.4
+        },
+        {
+          "ticker": "JPM",
+          "barPct": 32,
+          "note": "Test der $290-Zone",
+          "expectedUpPct": 1.9,
+          "expectedDownPct": -2.1
+        },
+        {
+          "ticker": "MS",
+          "barPct": 32,
+          "note": "Support-Verteidigung bei $153",
+          "expectedUpPct": 2.0,
+          "expectedDownPct": -2.0
         }
       ]
     },
@@ -701,7 +880,8 @@
       "impactType": "indirect",
       "sourceEntity": "US-BEA / Makro",
       "sectors": [
-        "technology"
+        "technology",
+        "finance"
       ],
       "about": "Letzte wichtige US-Makrodaten vor den Feiertagen: November-PCE-Preisindex und finale Q3-BIP-Revision.",
       "outcome": "",
@@ -734,6 +914,34 @@
           "note": "Zinsabhängiger Rebound",
           "expectedUpPct": 3.1,
           "expectedDownPct": -2.9
+        },
+        {
+          "ticker": "IBKR",
+          "barPct": 24,
+          "note": "Ruhige Reaktion",
+          "expectedUpPct": 1.5,
+          "expectedDownPct": -1.4
+        },
+        {
+          "ticker": "GS",
+          "barPct": 38,
+          "note": "Zinsentspannung wäre Kurstreiber",
+          "expectedUpPct": 2.5,
+          "expectedDownPct": -2.2
+        },
+        {
+          "ticker": "JPM",
+          "barPct": 30,
+          "note": "Stabilisierungsversuch",
+          "expectedUpPct": 2.0,
+          "expectedDownPct": -1.8
+        },
+        {
+          "ticker": "MS",
+          "barPct": 28,
+          "note": "Makro-Impuls",
+          "expectedUpPct": 1.9,
+          "expectedDownPct": -1.7
         }
       ]
     },
@@ -793,11 +1001,12 @@
       "impactType": "indirect",
       "sourceEntity": "US-BLS / Inflation",
       "sectors": [
-        "technology"
+        "technology",
+        "finance"
       ],
       "about": "Offizieller BLS-Inflationsbericht für Dezember 2026 zwei Wochen vor dem ersten FOMC-Meeting 2027.",
       "outcome": "",
-      "cornerThought": "Entscheidet maßgeblich, ob die Fed am 27.01. pausiert oder ihren falkenhaften 4.6%-Pfad bekräftigt – direkter Hebel auf Tech-Bewertungen.",
+      "cornerThought": "Das Timing einen Tag vor JPMs Zahlen ist brisant: CPI bestimmt das Zinsumfeld, in das die Banken ihre 2027er Nettozinsertrags-Prognosen (NII) abgeben.",
       "swings": [
         {
           "ticker": "AVGO",
@@ -826,6 +1035,34 @@
           "note": "Zinsreaktion",
           "expectedUpPct": 4.0,
           "expectedDownPct": -3.8
+        },
+        {
+          "ticker": "IBKR",
+          "barPct": 32,
+          "note": "Zinserwartung für 2027",
+          "expectedUpPct": 2.2,
+          "expectedDownPct": -1.9
+        },
+        {
+          "ticker": "GS",
+          "barPct": 42,
+          "note": "Positionierung vor Banken-Zahlen",
+          "expectedUpPct": 2.8,
+          "expectedDownPct": -2.6
+        },
+        {
+          "ticker": "JPM",
+          "barPct": 38,
+          "note": "NII-Sensitivität",
+          "expectedUpPct": 2.5,
+          "expectedDownPct": -2.4
+        },
+        {
+          "ticker": "MS",
+          "barPct": 36,
+          "note": "Makro-Vorgabe",
+          "expectedUpPct": 2.4,
+          "expectedDownPct": -2.2
         }
       ]
     },
@@ -1115,11 +1352,12 @@
       "impactType": "indirect",
       "sourceEntity": "Federal Reserve",
       "sectors": [
-        "technology"
+        "technology",
+        "finance"
       ],
       "about": "Zinsentscheidung der Fed inklusive aktualisiertem Dot Plot für den weiteren Zinspfad 2027.",
       "outcome": "",
-      "cornerThought": "Prüfstein für den im Dezember angedeuteten 4.6%-Zinspfad: Jede Abkehr von weiteren Zinserhöhungen würde eine breite Bewertungsausweitung bei GOOG und MU auslösen.",
+      "cornerThought": "Zentrales Makro-Ereignis für den Finanzsektor: Ein Ende des Zinserhöhungszyklus würde die M&A-Welle bei GS und MS entfachen, während IBKR bei hohem Zinsplateau stabil verdient.",
       "swings": [
         {
           "ticker": "AVGO",
@@ -1148,6 +1386,34 @@
           "note": "Zinssensitiver Swing",
           "expectedUpPct": 4.5,
           "expectedDownPct": -4.2
+        },
+        {
+          "ticker": "IBKR",
+          "barPct": 38,
+          "note": "Zinspfad-Anpassung",
+          "expectedUpPct": 2.6,
+          "expectedDownPct": -2.4
+        },
+        {
+          "ticker": "GS",
+          "barPct": 54,
+          "note": "M&A- & Kapitalmarkt-Hebel",
+          "expectedUpPct": 3.8,
+          "expectedDownPct": -3.4
+        },
+        {
+          "ticker": "JPM",
+          "barPct": 44,
+          "note": "NII- & Kreditausblick",
+          "expectedUpPct": 3.0,
+          "expectedDownPct": -2.8
+        },
+        {
+          "ticker": "MS",
+          "barPct": 48,
+          "note": "Wealth- & IB-Reaktion",
+          "expectedUpPct": 3.4,
+          "expectedDownPct": -3.1
         }
       ]
     },
@@ -1161,11 +1427,12 @@
       "impactType": "indirect",
       "sourceEntity": "Derivate / Index-Flows",
       "sectors": [
-        "technology"
+        "technology",
+        "finance"
       ],
       "about": "Quartalsweiser Verfallstag von Optionen und Futures kurz nach der März-FOMC-Sitzung.",
       "outcome": "",
-      "cornerThought": "Bündelt FOMC-Nachbeben mit mechanischen Quartalsende-Umschichtungen institutioneller Fonds.",
+      "cornerThought": "Hohes Verfallsvolumen zum Quartalsende treibt Handelserlöse (IBKR) und sorgt für institutionelle Positionsbereinigungen bei Großbanken (GS, JPM, MS).",
       "swings": [
         {
           "ticker": "AVGO",
@@ -1194,132 +1461,34 @@
           "note": "Quartalsende-Flows",
           "expectedUpPct": 3.6,
           "expectedDownPct": -3.4
-        }
-      ]
-    },
-    {
-      "id": "finance-2026-09-04-1",
-      "date": "2026-09-04",
-      "time": "14:30 CET",
-      "shortLabel": "US-NFP (Aug)",
-      "title": "US-Arbeitsmarktbericht August & Zinskurve",
-      "prio": "Mittel",
-      "impactType": "indirect",
-      "sourceEntity": "US-BLS / Zinsmarkt",
-      "sectors": [
-        "finance"
-      ],
-      "about": "Monatliche US-Arbeitsmarktzahlen als Treiber für die Steilheit der US-Renditekurve und Kreditausfallerwartungen.",
-      "outcome": "Robuste Beschäftigungszahlen stützten die Kreditqualität der Großbanken (JPM) und hielten die Nettozinserträge auf hohem Niveau.",
-      "cornerThought": "Ein stabiler Arbeitsmarkt verhindert steigende Kreditausfälle bei JPM und hält gleichzeitig das Zinsniveau hoch – ideal für Nettozinserträge von Brokern (IBKR) und Banken.",
-      "swings": [
+        },
         {
           "ticker": "IBKR",
-          "barPct": 24,
-          "note": "Stabiles Zinsumfeld",
-          "realizedPct": 1.4
+          "barPct": 36,
+          "note": "Starkes Derivate-Volumen",
+          "expectedUpPct": 2.5,
+          "expectedDownPct": -2.0
         },
         {
           "ticker": "GS",
-          "barPct": 20,
-          "note": "Konjunkturstütze",
-          "realizedPct": 1.1
+          "barPct": 36,
+          "note": "Quartalsende-Rebalancing",
+          "expectedUpPct": 2.4,
+          "expectedDownPct": -2.2
         },
         {
           "ticker": "JPM",
-          "barPct": 26,
-          "note": "Geringes Kreditrisiko",
-          "realizedPct": 1.5
-        },
-        {
-          "ticker": "MS",
-          "barPct": 18,
-          "note": "Ruhiger Verlauf",
-          "realizedPct": 0.9
-        }
-      ]
-    },
-    {
-      "id": "finance-2026-09-16-2",
-      "date": "2026-09-16",
-      "time": "20:00 CET",
-      "shortLabel": "FOMC & SEP",
-      "title": "FOMC-Zinsentscheid & Dot Plot (September)",
-      "prio": "Hoch",
-      "impactType": "indirect",
-      "sourceEntity": "Federal Reserve",
-      "sectors": [
-        "finance"
-      ],
-      "about": "Geldpolitische Weichenstellung der Fed für den Herbst inklusive Zinsausblick.",
-      "outcome": "Die restriktivere Zinsrhetorik bremste zunächst die M&A- und IPO-Fantasie im Investmentbanking (GS, MS), während Zinsgewinner (IBKR) widerstandsfähig blieben.",
-      "cornerThought": "Höhere Zinsen wirken im Finanzsektor zweigeteilt: Sie stützen Zinsmargen auf Kundengelder (IBKR, JPM), bremsen aber Transaktions- und Emissionsvolumen im Investmentbanking (GS, MS).",
-      "swings": [
-        {
-          "ticker": "IBKR",
           "barPct": 30,
-          "note": "Profiteur höherer Zinsen",
-          "realizedPct": 1.8
-        },
-        {
-          "ticker": "GS",
-          "barPct": 44,
-          "note": "Sorge um Deal-Pipeline",
-          "realizedPct": -2.9
-        },
-        {
-          "ticker": "JPM",
-          "barPct": 24,
-          "note": "Gemischte Zinsreaktion",
-          "realizedPct": -1.4
+          "note": "Index-Flows",
+          "expectedUpPct": 2.0,
+          "expectedDownPct": -1.9
         },
         {
           "ticker": "MS",
-          "barPct": 38,
-          "note": "Druck auf Wealth/IB",
-          "realizedPct": -2.5
-        }
-      ]
-    },
-    {
-      "id": "finance-2026-09-18-3",
-      "date": "2026-09-18",
-      "time": "15:30 CET",
-      "shortLabel": "Triple Witching",
-      "title": "Triple Witching & Handelsvolumen-Spitze",
-      "prio": "Mittel",
-      "impactType": "indirect",
-      "sourceEntity": "Derivate / Börsenumsätze",
-      "sectors": [
-        "finance"
-      ],
-      "about": "Dreifacher Verfallstag mit stark anziehenden Options- und Futures-Volumina an den US-Börsen.",
-      "outcome": "Hohe Handelsaktivität stützte Broker- und Trading-Desk-Erwartungen, während Bankaktien dem allgemeinen Rebalancing folgten.",
-      "cornerThought": "Steigende Derivate- und Optionsvolumina sind um die Ecke gedacht direktes Umsatzfutter für Interactive Brokers (IBKR) und die FICC-/Equities-Trading-Desks von GS und JPM.",
-      "swings": [
-        {
-          "ticker": "IBKR",
-          "barPct": 34,
-          "note": "Hohe Options-Aktivität",
-          "realizedPct": 2.1
-        },
-        {
-          "ticker": "GS",
-          "barPct": 18,
-          "note": "Trading-Desk-Fantasie",
-          "realizedPct": 0.8
-        },
-        {
-          "ticker": "JPM",
-          "barPct": 16,
-          "note": "Index-Rebalancing",
-          "realizedPct": -0.7
-        },
-        {
-          "ticker": "MS",
-          "barPct": 22,
-          "note": "Leichte Abgaben",
-          "realizedPct": -1.1
+          "barPct": 32,
+          "note": "Positionsanpassung",
+          "expectedUpPct": 2.2,
+          "expectedDownPct": -2.0
         }
       ]
     },
@@ -1534,90 +1703,6 @@
       ]
     },
     {
-      "id": "finance-2026-11-06-9",
-      "date": "2026-11-06",
-      "time": "14:30 CET",
-      "shortLabel": "US-NFP (Okt)",
-      "title": "US-Arbeitsmarktbericht Oktober & Renditeschub",
-      "prio": "Mittel",
-      "impactType": "indirect",
-      "sourceEntity": "US-BLS / Anleihenmarkt",
-      "sectors": [
-        "finance"
-      ],
-      "about": "Oktober-Arbeitsmarktdaten als Signal für anhaltend robuste US-Binnenkonjunktur.",
-      "outcome": "Steigende Renditen am kurzen und langen Ende drückten zwar leicht auf M&A-Werte, stärkten aber die Zinsfantasie für IBKR.",
-      "cornerThought": "Starkes US-Jobwachstum hält die Ausfallraten im Kreditbuch (JPM) niedrig und stützt die Zinserträge von IBKR, verzögert aber eine breite Erholung bei Finanzierungen.",
-      "swings": [
-        {
-          "ticker": "IBKR",
-          "barPct": 26,
-          "note": "Zinsrückenwind",
-          "realizedPct": 1.5
-        },
-        {
-          "ticker": "GS",
-          "barPct": 22,
-          "note": "Vorsicht vor Zinserhöhung",
-          "realizedPct": -1.2
-        },
-        {
-          "ticker": "JPM",
-          "barPct": 18,
-          "note": "Gemischte Reaktion",
-          "realizedPct": -0.9
-        },
-        {
-          "ticker": "MS",
-          "barPct": 24,
-          "note": "Leichter Rücksetzer",
-          "realizedPct": -1.4
-        }
-      ]
-    },
-    {
-      "id": "finance-2026-11-25-10",
-      "date": "2026-11-25",
-      "time": "14:30 CET",
-      "shortLabel": "GDP & PCE",
-      "title": "US-BIP Q3 (4.3% rev.) & Oktober-PCE-Inflation",
-      "prio": "Hoch",
-      "impactType": "indirect",
-      "sourceEntity": "US-BEA / Makro",
-      "sectors": [
-        "finance"
-      ],
-      "about": "Kräftige Aufwärtsrevision des US-BIP auf 4.3% bei hartnäckiger PCE-Inflation.",
-      "outcome": "Verfestigte die Erwartung einer weiteren Fed-Zinserhöhung im Dezember und bremste zyklische Banktitel vor Monatsende.",
-      "cornerThought": "4.3% Wachstum verhindert eine Rezession (gut für JPM/GS), aber die damit verbundene Zinsanhebung erhöht die Refinanzierungskosten und dämpft kurzfristig Kapitalmarkt-Deals.",
-      "swings": [
-        {
-          "ticker": "IBKR",
-          "barPct": 20,
-          "note": "Profitiert von Zinsausblick",
-          "realizedPct": 1.1
-        },
-        {
-          "ticker": "GS",
-          "barPct": 30,
-          "note": "Zinsvorsicht",
-          "realizedPct": -1.8
-        },
-        {
-          "ticker": "JPM",
-          "barPct": 26,
-          "note": "Renditekurven-Reaktion",
-          "realizedPct": -1.5
-        },
-        {
-          "ticker": "MS",
-          "barPct": 28,
-          "note": "Sektor-Rücksetzer",
-          "realizedPct": -1.6
-        }
-      ]
-    },
-    {
       "id": "finance-2026-12-04-11",
       "date": "2026-12-04",
       "time": "14:30 CET",
@@ -1656,140 +1741,6 @@
           "barPct": 16,
           "note": "Eng in Range",
           "realizedPct": -0.8
-        }
-      ]
-    },
-    {
-      "id": "finance-2026-12-09-12",
-      "date": "2026-12-09",
-      "time": "20:00 CET",
-      "shortLabel": "FOMC +25bp",
-      "title": "FOMC-Zinsentscheid (+25bp auf 4.00%–4.25%) & Dot Plot",
-      "prio": "Hoch",
-      "impactType": "indirect",
-      "sourceEntity": "Federal Reserve",
-      "sectors": [
-        "finance"
-      ],
-      "about": "Fed hebt Leitzins auf 4.00%–4.25% an und projiziert 4.6% für Ende 2027.",
-      "outcome": "Klassische Großbanken (JPM, GS, MS) gerieten unter Abgabedruck durch Sorgen um Kreditnachfrage und Einlagenkosten, während IBKR zulegen konnte.",
-      "cornerThought": "Während Großbanken bei noch höheren Zinsen steigende Einlagenzinsen (Deposit Betas) fürchten müssen, gibt IBKR Zinsen effizient weiter und profitiert von höherer Volatilität.",
-      "swings": [
-        {
-          "ticker": "IBKR",
-          "barPct": 25,
-          "note": "Relative Stärke als Zinsgewinner",
-          "realizedPct": 1.4
-        },
-        {
-          "ticker": "GS",
-          "barPct": 34,
-          "note": "Deal-Sorgen bei 4.6%-Pfad",
-          "realizedPct": -2.1
-        },
-        {
-          "ticker": "JPM",
-          "barPct": 42,
-          "note": "Druck auf Einlagenmargen",
-          "realizedPct": -2.6
-        },
-        {
-          "ticker": "MS",
-          "barPct": 28,
-          "note": "Test der Range-Unterkante",
-          "realizedPct": -1.7
-        }
-      ]
-    },
-    {
-      "id": "finance-2026-12-18-13",
-      "date": "2026-12-18",
-      "time": "15:30 CET",
-      "shortLabel": "Triple Witching",
-      "title": "Dezember Triple Witching & Banken-Rebalancing",
-      "prio": "Hoch",
-      "impactType": "indirect",
-      "sourceEntity": "Derivate / XLF-Flows",
-      "sectors": [
-        "finance"
-      ],
-      "about": "Großer Quartalsverfallstag vor den Feiertagen mit erhöhtem Derivate- und Indexvolumen.",
-      "outcome": "",
-      "cornerThought": "Hohes Options- und Futures-Volumen am Verfallstag stützt IBKRs Provisionsumsätze und sorgt bei JPM/GS/MS für technische Umschichtungen nahe wichtiger Unterstützungen.",
-      "swings": [
-        {
-          "ticker": "IBKR",
-          "barPct": 34,
-          "note": "Verfallsvolumen als Rückenwind",
-          "expectedUpPct": 2.4,
-          "expectedDownPct": -1.6
-        },
-        {
-          "ticker": "GS",
-          "barPct": 36,
-          "note": "Institutionelles Rebalancing",
-          "expectedUpPct": 2.2,
-          "expectedDownPct": -2.4
-        },
-        {
-          "ticker": "JPM",
-          "barPct": 32,
-          "note": "Test der $290-Zone",
-          "expectedUpPct": 1.9,
-          "expectedDownPct": -2.1
-        },
-        {
-          "ticker": "MS",
-          "barPct": 32,
-          "note": "Support-Verteidigung bei $153",
-          "expectedUpPct": 2.0,
-          "expectedDownPct": -2.0
-        }
-      ]
-    },
-    {
-      "id": "finance-2026-12-23-14",
-      "date": "2026-12-23",
-      "time": "14:30 CET",
-      "shortLabel": "PCE & GDP Final",
-      "title": "US-PCE-Inflation (Nov) & Q3-BIP Final",
-      "prio": "Mittel",
-      "impactType": "indirect",
-      "sourceEntity": "US-BEA / Makro",
-      "sectors": [
-        "finance"
-      ],
-      "about": "Veröffentlichung des November-PCE-Preisindex und der finalen Q3-BIP-Zahlen.",
-      "outcome": "",
-      "cornerThought": "Ein abkühlender PCE-Wert würde den Druck von der Renditekurve nehmen und den Weg für eine Erholung bei den günstig bewerteten Großbanken (GS, JPM, MS) ebnen.",
-      "swings": [
-        {
-          "ticker": "IBKR",
-          "barPct": 24,
-          "note": "Ruhige Reaktion",
-          "expectedUpPct": 1.5,
-          "expectedDownPct": -1.4
-        },
-        {
-          "ticker": "GS",
-          "barPct": 38,
-          "note": "Zinsentspannung wäre Kurstreiber",
-          "expectedUpPct": 2.5,
-          "expectedDownPct": -2.2
-        },
-        {
-          "ticker": "JPM",
-          "barPct": 30,
-          "note": "Stabilisierungsversuch",
-          "expectedUpPct": 2.0,
-          "expectedDownPct": -1.8
-        },
-        {
-          "ticker": "MS",
-          "barPct": 28,
-          "note": "Makro-Impuls",
-          "expectedUpPct": 1.9,
-          "expectedDownPct": -1.7
         }
       ]
     },
@@ -1836,52 +1787,6 @@
           "note": "Retail-Aktivitäts-Check",
           "expectedUpPct": 0.9,
           "expectedDownPct": -0.7
-        }
-      ]
-    },
-    {
-      "id": "finance-2027-01-13-16",
-      "date": "2027-01-13",
-      "time": "14:30 CET",
-      "shortLabel": "US-CPI (Dez)",
-      "title": "US-Verbraucherpreise (CPI Dezember 2026)",
-      "prio": "Hoch",
-      "impactType": "indirect",
-      "sourceEntity": "US-BLS / Zinsmarkt",
-      "sectors": [
-        "finance"
-      ],
-      "about": "Inflationsbericht für Dezember unmittelbar einen Tag vor dem Auftakt der Banken-Quartalszahlen.",
-      "outcome": "",
-      "cornerThought": "Das Timing einen Tag vor JPMs Zahlen ist brisant: CPI bestimmt das Zinsumfeld, in das die Banken ihre 2027er Nettozinsertrags-Prognosen (NII) abgeben.",
-      "swings": [
-        {
-          "ticker": "IBKR",
-          "barPct": 32,
-          "note": "Zinserwartung für 2027",
-          "expectedUpPct": 2.2,
-          "expectedDownPct": -1.9
-        },
-        {
-          "ticker": "GS",
-          "barPct": 42,
-          "note": "Positionierung vor Banken-Zahlen",
-          "expectedUpPct": 2.8,
-          "expectedDownPct": -2.6
-        },
-        {
-          "ticker": "JPM",
-          "barPct": 38,
-          "note": "NII-Sensitivität",
-          "expectedUpPct": 2.5,
-          "expectedDownPct": -2.4
-        },
-        {
-          "ticker": "MS",
-          "barPct": 36,
-          "note": "Makro-Vorgabe",
-          "expectedUpPct": 2.4,
-          "expectedDownPct": -2.2
         }
       ]
     },
@@ -2208,94 +2113,121 @@
       ]
     },
     {
-      "id": "finance-2027-03-17-24",
-      "date": "2027-03-17",
-      "time": "19:00 CET",
-      "shortLabel": "FOMC & SEP",
-      "title": "FOMC-Zinsentscheid & Dot Plot (März 2027)",
+      "id": "macro-2026-12-16-retail-pmi",
+      "date": "2026-12-16",
+      "time": "14:30 CET",
+      "shortLabel": "US-Retail Sales & PMIs",
+      "title": "US-Einzelhandelsumsätze (Nov) & Flash-PMIs (Dez)",
       "prio": "Hoch",
-      "impactType": "indirect",
-      "sourceEntity": "Federal Reserve",
+      "impactType": "direct",
+      "sourceEntity": "US Census Bureau & S&P Global",
       "sectors": [
+        "technology",
         "finance"
       ],
-      "about": "Fed-Zinsentscheid inklusive neuem Dot Plot für den restlichen Jahresverlauf 2027.",
-      "outcome": "",
-      "cornerThought": "Zentrales Makro-Ereignis für den Finanzsektor: Ein Ende des Zinserhöhungszyklus würde die M&A-Welle bei GS und MS entfachen, während IBKR bei hohem Zinsplateau stabil verdient.",
+      "about": "Veröffentlichung der US-Einzelhandelsumsätze für November sowie der vorläufigen Einkaufsmanagerindizes (Composite/Services) für Dezember.",
+      "cornerThought": "Robuste Konsum- und Aktivitätsdaten stützen zwar die Konjunktur und Kreditqualität der Banken, bestätigen aber den restriktiven Fed-Kurs (4,00%–4,25%) und halten Langfristrenditen hoch.",
       "swings": [
         {
+          "ticker": "AVGO",
+          "expectedUpPct": 2.2,
+          "expectedDownPct": -2.4,
+          "barPct": 30,
+          "note": "Makro-Zins- & Konjunktursignal"
+        },
+        {
+          "ticker": "GOOG",
+          "expectedUpPct": 2.2,
+          "expectedDownPct": -2.4,
+          "barPct": 30,
+          "note": "Makro-Zins- & Konjunktursignal"
+        },
+        {
+          "ticker": "MU",
+          "expectedUpPct": 2.2,
+          "expectedDownPct": -2.4,
+          "barPct": 30,
+          "note": "Makro-Zins- & Konjunktursignal"
+        },
+        {
+          "ticker": "STX",
+          "expectedUpPct": 2.2,
+          "expectedDownPct": -2.4,
+          "barPct": 30,
+          "note": "Makro-Zins- & Konjunktursignal"
+        },
+        {
           "ticker": "IBKR",
-          "barPct": 38,
-          "note": "Zinspfad-Anpassung",
-          "expectedUpPct": 2.6,
-          "expectedDownPct": -2.4
+          "expectedUpPct": 2.2,
+          "expectedDownPct": -2.4,
+          "barPct": 30,
+          "note": "Makro-Zins- & Konjunktursignal"
         },
         {
           "ticker": "GS",
-          "barPct": 54,
-          "note": "M&A- & Kapitalmarkt-Hebel",
-          "expectedUpPct": 3.8,
-          "expectedDownPct": -3.4
+          "expectedUpPct": 2.2,
+          "expectedDownPct": -2.4,
+          "barPct": 30,
+          "note": "Makro-Zins- & Konjunktursignal"
         },
         {
           "ticker": "JPM",
-          "barPct": 44,
-          "note": "NII- & Kreditausblick",
-          "expectedUpPct": 3.0,
-          "expectedDownPct": -2.8
+          "expectedUpPct": 2.2,
+          "expectedDownPct": -2.4,
+          "barPct": 30,
+          "note": "Makro-Zins- & Konjunktursignal"
         },
         {
           "ticker": "MS",
-          "barPct": 48,
-          "note": "Wealth- & IB-Reaktion",
-          "expectedUpPct": 3.4,
-          "expectedDownPct": -3.1
+          "expectedUpPct": 2.2,
+          "expectedDownPct": -2.4,
+          "barPct": 30,
+          "note": "Makro-Zins- & Konjunktursignal"
         }
       ]
     },
     {
-      "id": "finance-2027-03-19-25",
-      "date": "2027-03-19",
-      "time": "14:30 CET",
-      "shortLabel": "Triple Witching",
-      "title": "März Triple Witching & Quartalsende-Flows",
-      "prio": "Hoch",
+      "id": "technology-2026-12-16-jbl",
+      "date": "2026-12-16",
+      "time": "13:00 CET",
+      "shortLabel": "JBL Earnings (Supply Chain)",
+      "title": "Jabil Inc. (JBL) Quartalszahlen – Tech-Hardware- & Lieferketten-Indikator",
+      "prio": "Mittel",
       "impactType": "indirect",
-      "sourceEntity": "Derivate / XLF-Flows",
+      "sourceEntity": "Jabil Inc. (JBL)",
       "sectors": [
-        "finance"
+        "technology"
       ],
-      "about": "Großer Optionen- und Futures-Verfallstag unmittelbar nach der FOMC-Sitzung.",
-      "outcome": "",
-      "cornerThought": "Hohes Verfallsvolumen zum Quartalsende treibt Handelserlöse (IBKR) und sorgt für institutionelle Positionsbereinigungen bei Großbanken (GS, JPM, MS).",
+      "about": "Vorläufiger Stimmungs- und Auftragstest für die globale Elektronikfertigung, Server-Hardware und Rechenzentrums-Lieferketten vorbörslich.",
+      "cornerThought": "Als führender Auftragsfertiger liefert Jabil direkte Hinweise auf Investitionsbereitschaft, Margen und Bestellvolumen bei Cloud-Hardware, Netzwerktechnik und Speicherinfrastruktur.",
       "swings": [
         {
-          "ticker": "IBKR",
-          "barPct": 36,
-          "note": "Starkes Derivate-Volumen",
-          "expectedUpPct": 2.5,
-          "expectedDownPct": -2.0
+          "ticker": "AVGO",
+          "expectedUpPct": 1.8,
+          "expectedDownPct": -1.6,
+          "barPct": 24,
+          "note": "Lieferketten- & Hardware-Signal"
         },
         {
-          "ticker": "GS",
-          "barPct": 36,
-          "note": "Quartalsende-Rebalancing",
-          "expectedUpPct": 2.4,
-          "expectedDownPct": -2.2
+          "ticker": "GOOG",
+          "expectedUpPct": 1.8,
+          "expectedDownPct": -1.6,
+          "barPct": 24,
+          "note": "Lieferketten- & Hardware-Signal"
         },
         {
-          "ticker": "JPM",
-          "barPct": 30,
-          "note": "Index-Flows",
-          "expectedUpPct": 2.0,
-          "expectedDownPct": -1.9
+          "ticker": "MU",
+          "expectedUpPct": 1.8,
+          "expectedDownPct": -1.6,
+          "barPct": 24,
+          "note": "Lieferketten- & Hardware-Signal"
         },
         {
-          "ticker": "MS",
-          "barPct": 32,
-          "note": "Positionsanpassung",
-          "expectedUpPct": 2.2,
-          "expectedDownPct": -2.0
+          "ticker": "STX",
+          "expectedUpPct": 1.8,
+          "expectedDownPct": -1.6,
+          "barPct": 24,
+          "note": "Lieferketten- & Hardware-Signal"
         }
       ]
     }

@@ -31,12 +31,6 @@
       "riskType": "medium",
       "businessModel": "Custom-AI-XPUs/ASICs, Ethernet-Switches & Infrastructure Software (VMware).",
       "fundamentalStrength": "EPS TTM $9.31 (+95.58% YoY), Dividendenrendite 0.74%, Analysten-Konsens: Strong Buy.",
-      "fundKpis": [
-        {
-          "label": "Rating",
-          "value": "Strong Buy"
-        }
-      ],
       "opportunities": [
         "Starke Q4-Zahlen (09.12.) bestätigen KI-Pipeline",
         "Relative Stärke im Sektorvergleich (-29.7% vs. -41%/-54%)"
@@ -120,12 +114,6 @@
       "riskType": "low",
       "businessModel": "Google Search, YouTube, Google Cloud & eigene TPU-KI-Infrastruktur.",
       "fundamentalStrength": "Extrem günstiges KGV 13.92x bei EPS TTM $19.15 (+88.96% YoY), Konsens: Strong Buy.",
-      "fundKpis": [
-        {
-          "label": "KGV",
-          "value": "13.92x"
-        }
-      ],
       "opportunities": [
         "Historisch niedriges KGV (13.92x) bietet hohe Sicherheitsmarge",
         "Direkt über 52W-Tief ($259.08) für erste Tranche interessant"
@@ -209,12 +197,6 @@
       "riskType": "high",
       "businessModel": "Hochbandbreiten-Speicher (HBM) für KI-Rechenzentren sowie DRAM & NAND.",
       "fundamentalStrength": "KGV 9.97x bei EPS TTM $74.21 (+878.77% YoY), Analysten-Konsens: Strong Buy.",
-      "fundKpis": [
-        {
-          "label": "KGV",
-          "value": "9.97x"
-        }
-      ],
       "opportunities": [
         "Einstelliges KGV (9.97x) nach über 41% Korrektur vom Hoch ($1,255)",
         "Bestätigte Q1-Zahlen am 17.12. als unmittelbarer Katalysator"
@@ -298,20 +280,6 @@
       "riskType": "high",
       "businessModel": "Hochkapazitäts-Festplatten (HAMR) für Hyperscaler-Rechenzentren und Cloud-Storage.",
       "fundamentalStrength": "Marktführer bei HAMR-Speicherlösungen; profitiert strukturell vom KI-Datenwachstum.",
-      "fundKpis": [
-        {
-          "label": "Mkt Cap",
-          "value": "$120.7B"
-        },
-        {
-          "label": "KGV TTM",
-          "value": "27.62x"
-        },
-        {
-          "label": "v. Hoch",
-          "value": "-54.1%"
-        }
-      ],
       "opportunities": [
         "Über -54% Korrektur vom 52W-Hoch ($1,145.00) baut Überbewertung ab",
         "Struktureller HAMR-Vorteil bei Cloud-Nearline-Speicher"
@@ -395,12 +363,6 @@
       "riskType": "medium",
       "businessModel": "Hochautomatisierte globale Handelsplattform für Aktien, Optionen, Futures und Margin-Kredite.",
       "fundamentalStrength": "EPS TTM $2.61 (+25.96% YoY), Dividende 0.43%, Konsens: Buy. Direktprofiteur höherer Zinsen.",
-      "fundKpis": [
-        {
-          "label": "24h Perf.",
-          "value": "+1.10%"
-        }
-      ],
       "opportunities": [
         "Einziger grüner Watchlist-Titel heute (+1.10%) mit kleinstem Abstand zum Hoch (-21.0%)",
         "Fed-Zinsniveau (4.00%–4.25%) stützt Nettozinserträge auf Kundengelder"
@@ -484,12 +446,6 @@
       "riskType": "medium",
       "businessModel": "Globales Investmentbanking (M&A, IPOs), FICC/Equities-Trading und Asset/Wealth Management.",
       "fundamentalStrength": "Günstigstes KGV im Basket (11.19x) bei starkem EPS-Wachstum (+41.27% YoY, EPS TTM $69.55), Dividende 2.27%.",
-      "fundKpis": [
-        {
-          "label": "KGV",
-          "value": "11.19x"
-        }
-      ],
       "opportunities": [
         "Niedrigstes Sektor-KGV (11.19x) trotz +41.3% Gewinnwachstum",
         "2.27% Dividendenrendite als Puffer in der Bodenbildung"
@@ -573,12 +529,6 @@
       "riskType": "low",
       "businessModel": "Größte US-Universalbank (Consumer, Commercial, Corporate & Investment Banking).",
       "fundamentalStrength": "EPS TTM $23.84 (+18.06% YoY), KGV 12.34x, Dividende 2.03%, Konsens: Buy.",
-      "fundKpis": [
-        {
-          "label": "Rel. Vol",
-          "value": "1.90x"
-        }
-      ],
       "opportunities": [
         "Geringer Abstand zum 52W-Hoch (-19.8%) bei KGV 12.34x",
         "Starke Bilanzfestung als Branchenprimus"
