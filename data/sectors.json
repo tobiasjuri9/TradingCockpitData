@@ -50,7 +50,7 @@
         "max": 28.0
       },
       "sentimentScore": 38,
-      "overheatingScore": 28,
+      "overheatingScore": 76,
       "summary": "Massive Bewertungskompression trotz starker Gewinndynamik: GOOG (-36,0% v. Hoch, KGV 13.52x) und MU (-40,8% v. Hoch, KGV 10.02x) handeln auf Value-Multiples, während AVGO (-29,3% v. Hoch) nach Q4-Zahlen Stabilität sucht und STX (-55,4% v. Hoch) noch Boden bildet.",
       "sectorAnalysis": {
         "badge": "XLK · KI, Cloud & Storage",
@@ -74,7 +74,7 @@
         "AVGO Earnings",
         "OpEx"
       ],
-      "overheatingNote": "Abgekühlt · Extreme Fear im Gesamtmarkt"
+      "overheatingNote": "Stark angespannt · Negativer News- & Zinsdruck (VIX 25,39, Extreme Fear)"
     },
     "finance": {
       "key": "finance",
@@ -88,7 +88,7 @@
         "max": 20.0
       },
       "sentimentScore": 35,
-      "overheatingScore": 22,
+      "overheatingScore": 82,
       "summary": "Belastetes Sektorbild nach dem Fed-Zinsschritt auf 4.00%–4.25%: Interactive Brokers (IBKR) gibt heute -3,63% auf $75,14 ab, liegt aber mit -23,9% Abstand zum Hoch noch vor GS (-33,0%, KGV 11.13x) und MS (-31,9%, KGV 12.55x), während JPM (KGV 12.18x) bei hohem Volumen (1,83x) konsolidiert.",
       "sectorAnalysis": {
         "badge": "XLF · Broker & Großbanken",
@@ -111,7 +111,7 @@
       "calmMilestones": [
         "FOMC-Entscheid"
       ],
-      "overheatingNote": "Unter Druck · Banken testen 52W-Tiefs"
+      "overheatingNote": "Hoher News- & Abgabedruck · Banken testen 52W-Tiefs"
     }
   }
 }

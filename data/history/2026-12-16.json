@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "snapshotAt": "2026-12-16T10:39:38+00:00",
+  "snapshotAt": "2026-12-16T12:00:51+00:00",
   "fxEurUsd": 1.074,
   "portfolio": {
     "currency": "EUR",
@@ -94,7 +94,7 @@
         "max": 28.0
       },
       "sentimentScore": 38,
-      "overheatingScore": 28,
+      "overheatingScore": 76,
       "stories": {
         "past": "Im Herbst 2026 erreichten KI-Infrastruktur- und Speicherwerte (AVGO $495, MU $1.255, STX $1.145) zyklische Höchststände, bevor steigende Renditen und Bewertungsdisziplin eine breite Konsolidierung auslösten.",
         "current": "Nach der Fed-Zinserhöhung am 09.12.2026 auf 4,00%–4,25% handeln die Sektor-Titel 29%–55% unter ihren 52W-Hochs; Broadcom ($349,95, +0,53%) und Alphabet (KGV 13,52x, $258,92) stehen an wichtigen Marken, während Micron ($743,26) vor dem 17.12. im Fokus steht.",
@@ -110,7 +110,7 @@
         "max": 20.0
       },
       "sentimentScore": 35,
-      "overheatingScore": 22,
+      "overheatingScore": 82,
       "stories": {
         "past": "US-Großbanken markierten im Sommer 2026 ihre 52W-Hochs (GS $1.153,99, JPM $366,50, MS $232,25) und gaben im Zuge höherer Refinanzierungskosten und zäher Inflation einen Teil der Gewinne ab.",
         "current": "Bei Leitzinsen von 4,00%–4,25% testen GS ($773,76 nahe 52W-Tief $770,09) und MS ($158,24 nahe 52W-Tief $152,80) zentrale Unterstützungen zu KGVs um 11x–12,6x, während IBKR ($75,14, -3,63%) kurzfristig konsolidiert.",
