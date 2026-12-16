@@ -1,7 +1,7 @@
 {
   "date": "2026-12-16",
-  "snapshotAt": "2026-12-16T10:22:01+00:00",
-  "fxEurUsd": 1.077,
+  "snapshotAt": "2026-12-16T10:26:17+00:00",
+  "fxEurUsd": 1.074,
   "portfolio": {
     "currency": "EUR",
     "totalBudget": 28600,
@@ -88,7 +88,7 @@
     "technology": {
       "headline": "Technology",
       "etfTicker": "XLK",
-      "dailyChangePct": -0.78,
+      "dailyChangePct": -0.85,
       "healthyPeRange": {
         "min": 18.0,
         "max": 28.0
@@ -97,14 +97,14 @@
       "overheatingScore": 28,
       "stories": {
         "past": "Im Herbst 2026 erreichten KI-Infrastruktur- und Speicherwerte (AVGO $495, MU $1.255, STX $1.145) zyklische Höchststände, bevor steigende Renditen und Bewertungsdisziplin eine breite Konsolidierung auslösten.",
-        "current": "Nach der Fed-Zinserhöhung am 09.12.2026 auf 4,00%–4,25% handeln die Sektor-Titel 30%–54% unter ihren 52W-Hochs; Broadcom ($35,4 Mrd. Q4-Umsatz) und Alphabet (KGV 13,92x) zeigen relative Stärke, während Micron vor dem 17.12. im Fokus steht.",
+        "current": "Nach der Fed-Zinserhöhung am 09.12.2026 auf 4,00%–4,25% handeln die Sektor-Titel 29%–55% unter ihren 52W-Hochs; Broadcom ($349,95, +0,53%) und Alphabet (KGV 13,52x, $258,92) stehen an wichtigen Marken, während Micron ($743,26) vor dem 17.12. im Fokus steht.",
         "outlook": "Entscheidend für Q1 2027 sind Microns HBM-Margenausblick, Seagates HAMR-Hochlauf Ende Januar sowie Alphabets Cloud- und CapEx-Prognose Anfang Februar."
       }
     },
     "finance": {
       "headline": "Finance",
       "etfTicker": "XLF",
-      "dailyChangePct": -1.58,
+      "dailyChangePct": -1.71,
       "healthyPeRange": {
         "min": 11.0,
         "max": 20.0
@@ -113,7 +113,7 @@
       "overheatingScore": 22,
       "stories": {
         "past": "US-Großbanken markierten im Sommer 2026 ihre 52W-Hochs (GS $1.153,99, JPM $366,50, MS $232,25) und gaben im Zuge höherer Refinanzierungskosten und zäher Inflation einen Teil der Gewinne ab.",
-        "current": "Bei Leitzinsen von 4,00%–4,25% testen GS ($778,32 nahe 52W-Tief $772,74) und MS ($160,43) zentrale Unterstützungen zu KGVs um 11x–13x, während Interactive Brokers (+1,10%) direkt vom Zinsumfeld profitiert.",
+        "current": "Bei Leitzinsen von 4,00%–4,25% testen GS ($773,76 nahe 52W-Tief $770,09) und MS ($158,24 nahe 52W-Tief $152,80) zentrale Unterstützungen zu KGVs um 11x–12,6x, während IBKR ($75,14, -3,63%) kurzfristig konsolidiert.",
         "outlook": "Ab dem 14. Januar (JPM, MS) und 19. Januar (GS, IBKR) liefert die Q4-Berichtssaison den entscheidenden Impuls für Nettozinsmargen und M&A-Aktivität 2027."
       }
     }
@@ -151,7 +151,7 @@
       "pe": 13.52,
       "epsTtm": 19.15,
       "marketCapB": 3189.22,
-      "analystRating": "Strong buy",
+      "analystRating": "Sell",
       "analystTarget": 392.16,
       "fundScore": 94,
       "signal": "Beobachten",
@@ -189,7 +189,7 @@
       "pe": 26.83,
       "epsTtm": 19.04,
       "marketCapB": 117.23,
-      "analystRating": "Buy",
+      "analystRating": "Sell",
       "analystTarget": 950.0,
       "fundScore": 78,
       "signal": "Warten",

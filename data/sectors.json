@@ -5,9 +5,9 @@
     "regime": "Vorsichtig / Extreme Fear (Zins- & Inflationsdruck)",
     "fedFundsRange": "4.00% - 4.25%",
     "us10yYieldPct": 4.84,
-    "fxEurUsd": 1.077,
+    "fxEurUsd": 1.074,
     "macroLiquidity": "Die Fed hob am 09.12. den Leitzins einstimmig (12-0) um 25 Bp auf 4,00%–4,25% an (2027er Dot Plot: 4,6%); die 10J-US-Rendite notiert erhöht bei 4,84% und drückt Bewertungsmultiples.",
-    "riskAppetite": "Extreme Fear (Index ~18) bei erhöhtem VIX (25,39, +3,17%); Anleger agieren defensiv vor den morgigen Micron-Zahlen (17.12.) und Triple Witching (18.12.).",
+    "riskAppetite": "Extreme Fear (Index ~18) bei erhöhtem VIX (25,39, +3,17%); Anleger agieren defensiv vor den Micron-Zahlen am 17.12. und Triple Witching am 18.12.",
     "summary": "Erhöhte Nervosität (VIX 25,39, 10J-Rendite 4,84%) und breite Abgaben (S&P 500 -1,30%, NASDAQ -0,87%) belasten Tech und Banken; disziplinierte gestaffelte Einstiege an klaren 1W-Supports haben Priorität.",
     "dailyChangePct": -1.3,
     "fromHighPct": -6.5,
@@ -15,9 +15,9 @@
     "calmDays": 4,
     "calmNote": "Erwartet nach FOMC & OpEx-Verfall",
     "calmMilestones": [
-      "Heute (Retail Sales & PMIs)",
-      "Morgen (MU Earnings)",
-      "Fr (OpEx)"
+      "16.12. (Retail Sales & PMIs)",
+      "17.12. (MU Earnings)",
+      "18.12. (OpEx)"
     ],
     "indices": [
       {
@@ -51,10 +51,10 @@
       },
       "sentimentScore": 38,
       "overheatingScore": 28,
-      "summary": "Massive Bewertungskompression trotz starker Gewinndynamik: GOOG (-35% v. Hoch, KGV 13.9x) und MU (-41% v. Hoch, KGV 10.0x) handeln auf Value-Multiples, während AVGO (-29.7% v. Hoch) nach Q4-Zahlen Stabilität sucht und STX (-54.1% v. Hoch) noch Boden bildet.",
+      "summary": "Massive Bewertungskompression trotz starker Gewinndynamik: GOOG (-36,0% v. Hoch, KGV 13.52x) und MU (-40,8% v. Hoch, KGV 10.02x) handeln auf Value-Multiples, während AVGO (-29,3% v. Hoch) nach Q4-Zahlen Stabilität sucht und STX (-55,4% v. Hoch) noch Boden bildet.",
       "sectorAnalysis": {
         "badge": "XLK · KI, Cloud & Storage",
-        "relativeStrength": "Deutliche Sektor-Korrektur von den Sommerhochs 2026 (-29.7% bis -54.1%). AVGO hält sich strukturell am stabilsten; GOOG testet die Jahrestief-Zone ($259); MU und STX bleiben hochvolatil.",
+        "relativeStrength": "Deutliche Sektor-Korrektur von den Sommerhochs 2026 (-29,3% bis -55,4%). AVGO (+0,53%) und MU (+0,49%) halten sich stabil; GOOG testet das 52W-Tief ($258,81); STX bleibt schwach (-2,86%).",
         "typicalSwings": "Ø Sektor-ADR ~3.6%. Makro-Daten (FOMC 4.00%–4.25%, CPI) und Halbleiter-Earnings (MU 17.12.) lösen regelmäßig Swings von ±3% bis ±9% aus.",
         "drivers": [
           "Fed-Zinspfad (4.00%–4.25%, 2027 Dot Plot 4.6%)",
@@ -65,10 +65,10 @@
       },
       "stories": {
         "past": "Im Herbst 2026 erreichten KI-Infrastruktur- und Speicherwerte (AVGO $495, MU $1.255, STX $1.145) zyklische Höchststände, bevor steigende Renditen und Bewertungsdisziplin eine breite Konsolidierung auslösten.",
-        "current": "Nach der Fed-Zinserhöhung am 09.12.2026 auf 4,00%–4,25% handeln die Sektor-Titel 30%–54% unter ihren 52W-Hochs; Broadcom ($35,4 Mrd. Q4-Umsatz) und Alphabet (KGV 13,92x) zeigen relative Stärke, während Micron vor dem 17.12. im Fokus steht.",
+        "current": "Nach der Fed-Zinserhöhung am 09.12.2026 auf 4,00%–4,25% handeln die Sektor-Titel 29%–55% unter ihren 52W-Hochs; Broadcom ($349,95, +0,53%) und Alphabet (KGV 13,52x, $258,92) stehen an wichtigen Marken, während Micron ($743,26) vor dem 17.12. im Fokus steht.",
         "outlook": "Entscheidend für Q1 2027 sind Microns HBM-Margenausblick, Seagates HAMR-Hochlauf Ende Januar sowie Alphabets Cloud- und CapEx-Prognose Anfang Februar."
       },
-      "dailyChangePct": -0.78,
+      "dailyChangePct": -0.85,
       "calmDays": 3,
       "calmMilestones": [
         "AVGO Earnings",
@@ -89,10 +89,10 @@
       },
       "sentimentScore": 35,
       "overheatingScore": 22,
-      "summary": "Zweigeteiltes Bild nach dem Fed-Zinsschritt auf 4.00%–4.25%: Interactive Brokers (IBKR) zeigt mit +1.10% und geringstem Abstand zum Hoch (-21.0%) klare relative Stärke, während die Großbanken GS (-32.6%, KGV 11.2x), JPM (KGV 12.3x) und MS (KGV 12.7x) historisch günstig konsolidieren.",
+      "summary": "Belastetes Sektorbild nach dem Fed-Zinsschritt auf 4.00%–4.25%: Interactive Brokers (IBKR) gibt heute -3,63% auf $75,14 ab, liegt aber mit -23,9% Abstand zum Hoch noch vor GS (-33,0%, KGV 11.13x) und MS (-31,9%, KGV 12.55x), während JPM (KGV 12.18x) bei hohem Volumen (1,83x) konsolidiert.",
       "sectorAnalysis": {
         "badge": "XLF · Broker & Großbanken",
-        "relativeStrength": "IBKR führt den Sektor deutlich an; GS, JPM und MS notieren -19.8% bis -32.6% unter ihren 2026er Hochs, bieten aber KGV-Niveaus um 11x–12.7x.",
+        "relativeStrength": "JPM (-20,8% v. Hoch) und IBKR (-23,9% v. Hoch) zeigen mittelfristig die geringsten Abschläge; GS (-33,0%) und MS (-31,9%) notieren nahe ihrer 52W-Tiefs zu KGVs um 11,1x–12,6x.",
         "typicalSwings": "Ø Sektor-ADR ~2.5%. Arbeitsmarktdaten (NFP), Fed-Sitzungen und der Banken-Auftakt Mitte Januar (14.–19.01.) bewegen Titel um ±2% bis ±6%.",
         "drivers": [
           "Leitzinsniveau 4.00%–4.25% & Nettozinserträge (NII)",
@@ -103,10 +103,10 @@
       },
       "stories": {
         "past": "US-Großbanken markierten im Sommer 2026 ihre 52W-Hochs (GS $1.153,99, JPM $366,50, MS $232,25) und gaben im Zuge höherer Refinanzierungskosten und zäher Inflation einen Teil der Gewinne ab.",
-        "current": "Bei Leitzinsen von 4,00%–4,25% testen GS ($778,32 nahe 52W-Tief $772,74) und MS ($160,43) zentrale Unterstützungen zu KGVs um 11x–13x, während Interactive Brokers (+1,10%) direkt vom Zinsumfeld profitiert.",
+        "current": "Bei Leitzinsen von 4,00%–4,25% testen GS ($773,76 nahe 52W-Tief $770,09) und MS ($158,24 nahe 52W-Tief $152,80) zentrale Unterstützungen zu KGVs um 11x–12,6x, während IBKR ($75,14, -3,63%) kurzfristig konsolidiert.",
         "outlook": "Ab dem 14. Januar (JPM, MS) und 19. Januar (GS, IBKR) liefert die Q4-Berichtssaison den entscheidenden Impuls für Nettozinsmargen und M&A-Aktivität 2027."
       },
-      "dailyChangePct": -1.58,
+      "dailyChangePct": -1.71,
       "calmDays": 2,
       "calmMilestones": [
         "FOMC-Entscheid"

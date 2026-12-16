@@ -30,18 +30,18 @@
       "risk": "Mittel",
       "riskType": "medium",
       "businessModel": "Custom-AI-XPUs/ASICs, Ethernet-Switches & Infrastructure Software (VMware).",
-      "fundamentalStrength": "EPS TTM $9.31 (+95.58% YoY), Dividendenrendite 0.74%, Analysten-Konsens: Strong Buy.",
+      "fundamentalStrength": "EPS TTM $9.31 (+95.58% YoY), Dividendenrendite 0.75%, Analysten-Konsens: Strong Buy.",
       "opportunities": [
         "Starke Q4-Zahlen (09.12.) bestätigen KI-Pipeline",
         "Relative Stärke im Sektorvergleich (-29.7% vs. -41%/-54%)"
       ],
       "risks": [
-        "Höchstes KGV in der Watchlist (37.39x vs. Sektor-Ø 22.2x)",
+        "Höchstes KGV in der Watchlist (37.58x vs. Sektor-Ø 21.99x)",
         "Zinsdruck bei 4.6% Dot-Plot-Ausblick 2027"
       ],
       "chartAnalysis": {
         "weekly1W": "Übergeordnete Korrektur vom Jahreshoch ($495.00); über $325–$335 bildet sich eine mittelfristige Unterstützungszone aus.",
-        "daily1D": "Nach den Q4-Earnings (09.12.) Konsolidierung um $348 bei leicht negativem Tagesimpuls (-0.76%); noch kein dynamischer Ausbruch über $365."
+        "daily1D": "Nach den Q4-Earnings (09.12.) Stabilisierung bei $349.95 (+0.53%, Rel. Vol 1.01x); noch kein dynamischer Ausbruch über $365."
       },
       "supports": [
         {
@@ -101,10 +101,10 @@
       "pe": 13.52,
       "epsTtm": 19.15,
       "epsGrowthYoYPct": 88.96,
-      "divYieldPct": 0.32,
+      "divYieldPct": null,
       "marketCapB": 3189.22,
       "relVol": 0.93,
-      "analystRating": "Strong buy",
+      "analystRating": "Sell",
       "analystTarget": 392.16,
       "fundScore": 94,
       "chartPhase": "Test Jahrestief",
@@ -113,18 +113,18 @@
       "risk": "Niedrig",
       "riskType": "low",
       "businessModel": "Google Search, YouTube, Google Cloud & eigene TPU-KI-Infrastruktur.",
-      "fundamentalStrength": "Extrem günstiges KGV 13.92x bei EPS TTM $19.15 (+88.96% YoY), Konsens: Strong Buy.",
+      "fundamentalStrength": "Sehr günstiges KGV 13.52x bei EPS TTM $19.15 (+88.96% YoY), Market Cap $3,189.22 Mrd.",
       "opportunities": [
         "Historisch niedriges KGV (13.92x) bietet hohe Sicherheitsmarge",
         "Direkt über 52W-Tief ($259.08) für erste Tranche interessant"
       ],
       "risks": [
-        "Bruch des 52W-Tiefs ($259.08) könnte Stop-Welle auslösen",
+        "Bruch des 52W-Tiefs ($258.81) könnte Stop-Welle auslösen",
         "Hoher KI-CapEx & regulatorischer Druck"
       ],
       "chartAnalysis": {
-        "weekly1W": "Abwärtsbewegung vom 52W-Hoch ($404.47) direkt in die zentrale 1W-Unterstützungszone um das 52W-Tief ($259.08).",
-        "daily1D": "Kurs notiert mit $263.04 unmittelbar über dem Jahrestief; für ein Kaufsignal fehlt noch eine klare Umkehrkerze über $272."
+        "weekly1W": "Abwärtsbewegung vom 52W-Hoch ($404.47, -36.0%) direkt auf das frische 52W-Tief ($258.81).",
+        "daily1D": "Kurs notiert bei $258.92 (-1.57%) unmittelbar am Jahrestief ($258.81); für ein Kaufsignal fehlt noch eine klare Umkehrkerze über $272."
       },
       "supports": [
         {
@@ -196,18 +196,18 @@
       "risk": "Hoch",
       "riskType": "high",
       "businessModel": "Hochbandbreiten-Speicher (HBM) für KI-Rechenzentren sowie DRAM & NAND.",
-      "fundamentalStrength": "KGV 9.97x bei EPS TTM $74.21 (+878.77% YoY), Analysten-Konsens: Strong Buy.",
+      "fundamentalStrength": "KGV 10.02x bei EPS TTM $74.21 (+878.77% YoY), Analysten-Konsens: Strong Buy.",
       "opportunities": [
         "Einstelliges KGV (9.97x) nach über 41% Korrektur vom Hoch ($1,255)",
         "Bestätigte Q1-Zahlen am 17.12. als unmittelbarer Katalysator"
       ],
       "risks": [
-        "Hohe Earnings-Volatilität in 48 Stunden (17.12. AMC)",
+        "Hohe Earnings-Volatilität am 17.12. AMC",
         "Zyklische Margenangst bei Standard-DRAM"
       ],
       "chartAnalysis": {
         "weekly1W": "Starke Korrektur vom 52W-Hoch ($1,255.00); übergeordnet in breiter Bodenbildungszone zwischen $680 und $760.",
-        "daily1D": "Tagesverlust (-2.26%) auf $739.65 im Vorfeld der Q1-Zahlen am 17.12.; Abwarten der Earnings-Reaktion zwingend ratsam."
+        "daily1D": "Leichtes Plus (+0.49%) auf $743.26 bei 1.11x Rel. Vol im Vorfeld der Q1-Zahlen am 17.12.; Abwarten der Earnings-Reaktion zwingend ratsam."
       },
       "supports": [
         {
@@ -267,10 +267,10 @@
       "pe": 26.83,
       "epsTtm": 19.04,
       "epsGrowthYoYPct": 144.35,
-      "divYieldPct": 1.15,
+      "divYieldPct": null,
       "marketCapB": 117.23,
       "relVol": 1.13,
-      "analystRating": "Buy",
+      "analystRating": "Sell",
       "analystTarget": 950.0,
       "fundScore": 78,
       "chartPhase": "Tiefe Korrektur",
@@ -286,11 +286,11 @@
       ],
       "risks": [
         "Noch keine abgeschlossene Bodenbildung im 1W-Chart",
-        "KGV 27.62x teurer als GOOG (13.9x) oder MU (10.0x)"
+        "KGV 26.83x deutlich teurer als GOOG (13.52x) oder MU (10.02x)"
       ],
       "chartAnalysis": {
-        "weekly1W": "Steiler Rückgang vom 52W-Hoch ($1,145.00) um -54.1%; im Wochenchart noch ohne bestätigte höhere Tiefs.",
-        "daily1D": "Schwache Seitwärts-/Abwärtsdrift um $525; Kaufinteresse erst bei Rückeroberung von $560 oder Test von $480."
+        "weekly1W": "Steiler Rückgang vom 52W-Hoch ($1,145.00) um -55.4%; im Wochenchart noch ohne bestätigte höhere Tiefs.",
+        "daily1D": "Abwärtsdruck (-2.86%, Rel. Vol 1.13x) auf $510.69; Kaufinteresse erst bei Rückeroberung von $560 oder Test von $480."
       },
       "supports": [
         {
@@ -368,12 +368,12 @@
         "Fed-Zinsniveau (4.00%–4.25%) stützt Nettozinserträge auf Kundengelder"
       ],
       "risks": [
-        "Höchstes Sektor-KGV (29.82x vs. Banken ~11–12.7x)",
+        "Höchstes Sektor-KGV (28.74x vs. Banken ~11.1x–12.6x)",
         "Abhängig von anhaltender Handelsaktivität (DARTs)"
       ],
       "chartAnalysis": {
         "weekly1W": "Relativ stärkster Titel im Finanz-Basket nach dem August-Allzeithoch ($98.75); konstruktive Konsolidierung über $73–$75.",
-        "daily1D": "Tagesgewinn (+1.10%) auf $77.97 zeigt Käuferinteresse gegen den schwachen Gesamtmarkt; Ausbruch über $80.50 bestätigt Trendfortsetzung."
+        "daily1D": "Rücksetzer um -3.63% auf $75.14 (Rel. Vol 1.05x) testet die obere Unterstützungszone $73–$75; Ausbruch über $80.50 bestätigt Trendfortsetzung."
       },
       "supports": [
         {
@@ -445,18 +445,18 @@
       "risk": "Mittel",
       "riskType": "medium",
       "businessModel": "Globales Investmentbanking (M&A, IPOs), FICC/Equities-Trading und Asset/Wealth Management.",
-      "fundamentalStrength": "Günstigstes KGV im Basket (11.19x) bei starkem EPS-Wachstum (+41.27% YoY, EPS TTM $69.55), Dividende 2.27%.",
+      "fundamentalStrength": "Günstigstes KGV im Basket (11.13x) bei starkem EPS-Wachstum (+41.27% YoY, EPS TTM $69.55), Dividende 2.31%.",
       "opportunities": [
         "Niedrigstes Sektor-KGV (11.19x) trotz +41.3% Gewinnwachstum",
         "2.27% Dividendenrendite als Puffer in der Bodenbildung"
       ],
       "risks": [
         "Falkenhafter Fed-Pfad (4.6%) kann M&A-/IPO-Deals verzögern",
-        "Noch -32.6% unter dem Juli-Hoch ($1,153.99)"
+        "Notiert -33.0% unter dem Juli-Hoch ($1,153.99) nahe 52W-Tief ($770.09)"
       ],
       "chartAnalysis": {
         "weekly1W": "Korrektur vom Juli-Hoch ($1,153.99) sucht im Bereich $740–$770 nach einem belastbaren Wochen-Boden.",
-        "daily1D": "Tagesrückgang (-1.79%) auf $778.32; für ein direktes Kaufsignal fehlt noch die Rückeroberung der $805-Zone."
+        "daily1D": "Leichter Rückgang (-0.59%) auf $773.76 nahe dem 52W-Tief ($770.09); für ein direktes Kaufsignal fehlt noch die Rückeroberung der $805-Zone."
       },
       "supports": [
         {
@@ -528,18 +528,18 @@
       "risk": "Niedrig",
       "riskType": "low",
       "businessModel": "Größte US-Universalbank (Consumer, Commercial, Corporate & Investment Banking).",
-      "fundamentalStrength": "EPS TTM $23.84 (+18.06% YoY), KGV 12.34x, Dividende 2.03%, Konsens: Buy.",
+      "fundamentalStrength": "EPS TTM $23.84 (+18.06% YoY), KGV 12.18x, Dividende 2.09%, Konsens: Buy.",
       "opportunities": [
         "Geringer Abstand zum 52W-Hoch (-19.8%) bei KGV 12.34x",
         "Starke Bilanzfestung als Branchenprimus"
       ],
       "risks": [
-        "Heutiger Abverkauf (-2.91%) mit erhöhtem Volumen (Rel. Vol 1.90x)",
+        "Abverkauf (-1.25%) mit erhöhtem Volumen (Rel. Vol 1.83x)",
         "Steigende Einlagenzinsen bei Fed 4.00%–4.25%"
       ],
       "chartAnalysis": {
         "weekly1W": "Relativ moderater Rücksetzer vom 52W-Hoch ($366.50); über $285–$290 verläuft eine wichtige mittelfristige Unterstützung.",
-        "daily1D": "Heutiger Rückgang (-2.91%) bei 1.90x relativem Volumen testet die $290–$294-Zone; erst Stabilisierung abwarten."
+        "daily1D": "Rückgang (-1.25%) auf $290.41 bei 1.83x relativem Volumen testet die $285–$290-Zone; erst Stabilisierung abwarten."
       },
       "supports": [
         {
@@ -611,18 +611,18 @@
       "risk": "Mittel",
       "riskType": "medium",
       "businessModel": "Führendes globales Wealth Management kombiniert mit Investment Banking und Institutional Securities.",
-      "fundamentalStrength": "EPS TTM $12.61 (+29.45% YoY), KGV 12.72x, höchste Dividende im Basket (2.65%).",
+      "fundamentalStrength": "EPS TTM $12.61 (+29.45% YoY), KGV 12.55x, höchste Dividende im Basket (2.68%).",
       "opportunities": [
         "2.65% Dividendenrendite bei KGV 12.72x",
         "Nahe 52W-Tief ($152.80) mit hohem Erholungspotenzial bei Deal-Belebung"
       ],
       "risks": [
-        "Nur ~5% über dem 52W-Tief ($152.80)",
+        "Nur ~3.6% über dem 52W-Tief ($152.80)",
         "Empfindlich für schwächere Kapitalmarkt-Emissionen"
       ],
       "chartAnalysis": {
         "weekly1W": "Korrektur vom Juli-Hoch ($232.25) bis nahe an die untere Jahresspanne ($152.80).",
-        "daily1D": "Notiert bei $160.43 (-1.07%) mit wenig Abstand zum 52W-Tief ($152.80); noch kein klares Umkehrsignal."
+        "daily1D": "Notiert bei $158.24 (-1.37%) nur ~3.6% über dem 52W-Tief ($152.80); noch kein klares Umkehrsignal."
       },
       "supports": [
         {
